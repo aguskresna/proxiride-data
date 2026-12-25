@@ -50,8 +50,11 @@ String indexFile(Map<String, String> files, String date) {
 
 /// What is wrong with [now], in plain words; empty when it may be published. [was]: the files
 /// published before, to see that not far less is in the new ones ([accept]: skip that part).
-List<String> faults(Map<String, String> now, {Map<String, String>? was, bool accept = false}) {
+/// [date]: their day, which must have come: phones take no older set than the one they have, so
+/// after a day in the future they would never update again.
+List<String> faults(Map<String, String> now, {Map<String, String>? was, bool accept = false, String? date, DateTime? at}) {
   final out = <String>[];
+  if (date != null && date.compareTo(update.fetchedDay([at ?? DateTime.now()])) > 0) out.add('Their day, $date, has not come yet.');
   List<List<String>> rows(Map<String, String> files, String name) =>
       [for (final l in const LineSplitter().convert(files[name] ?? '')) if (l.isNotEmpty && !l.startsWith('#')) l.split('|')];
   void least(String what, int Function(Map<String, String> files) count, {required int atLeast, required double share}) {
@@ -156,7 +159,7 @@ Future<void> main(List<String> args) async {
     stdout.writeln('\nNothing new: the published timetables stay as they are.');
     return output('changed', 'false');
   }
-  final wrong = faults(now, was: was, accept: accept);
+  final wrong = faults(now, was: was, accept: accept, date: date);
   if (wrong.isNotEmpty) {
     stdout.writeln('\nNot published:');
     for (final w in wrong) {
