@@ -19,7 +19,7 @@ concurrency:
 jobs:
   timetables:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
@@ -31,8 +31,12 @@ jobs:
         id: make
         run: |
           set -o pipefail
-          make() { dart run tool/publish_data.dart ${{ inputs.accept && '--accept' || '' }} | tee "$GITHUB_STEP_SUMMARY"; }
-          make || { sleep 120; make; }
+          # data.gov.my does not always answer: again after 10 and after 20 more minutes.
+          for wait in 0 600 1200; do
+            sleep $wait
+            dart run tool/publish_data.dart ${{ inputs.accept && '--accept' || '' }} | tee "$GITHUB_STEP_SUMMARY" && exit 0
+          done
+          exit 1
       - name: Keep what changed
         if: steps.make.outputs.changed == 'true'
         run: |
