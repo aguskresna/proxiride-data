@@ -1,0 +1,12 @@
+# The name is the app's, so that its timetable tools run here unchanged.
+name: proxiride
+description: Makes the timetable files of the Proxiride app from the open data of data.gov.my.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  archive: ^4.7.1
+  crypto: ^3.0.0
+  http: ^1.2.2

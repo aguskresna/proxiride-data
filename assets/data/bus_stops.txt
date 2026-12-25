@@ -1,0 +1,6169 @@
+# Bus stop names and codes as on their signs, and the stops of every route in bus.txt.
+# Source: Prasarana GTFS static feeds via api.data.gov.my, CC BY 4.0, accessed December 2026. Names in readable letters (tool/stop_names.dart).
+# S|code|name   numbered from 0      B|code|feed|direction|stop numbers (zigzag varint, first absolute then differences)
+S|PJ368|MRT Surian Pintu B
+S|PJ795|Dataran Sunway Timur
+S|PJ796|The Strand Timur
+S|PJ797|Pangsapuri Dedap Blok 10
+S|PJ83|SRK Seksyen 11
+S|PJ662|D'Villa Avenue
+S|PJ81|AEON Big KD
+S|PJ798|Pangsapuri Dedap Blok 1
+S|PJ86|The Strand Barat
+S|PJ663|Dataran Sunway Barat
+S|PJ540|1Powerhouse
+S|PJ541|SMK Bandar Utama Barat
+S|PJ542|SMK Bandar Utama Damansara 2
+S|PJ543|Centre Point Bandar Utama
+S|PJ803|Kuarters Guru Bandar Utama
+S|PJ836|Westpoint
+S|PJ804|Masjid Bandar Utama
+S|PJ842|Perumahan BU 12/7
+S|PJ805|Mutiara Tropicana (1)
+S|PJ515|SMK Tropicana
+S|PJ516|Bayu Puteri Apartment
+S||LRT BU 11
+S|PJ522|Merchant Square
+S|PJ523|Asrama Tropicana
+S|PJ525|Komersial Mutiara Tropicana
+S|PJ837|Mutiara Tropicana (2)
+S|PJ838|Perumahan BU 11/12
+S|PJ839|Masjid Bandar Utama (Opp)
+S|PJ840|Perumahan BU 11/7
+S|PJ841|Perumahan BU 11/1
+S|PJ780|Masjid Kayu Ara
+S|PJ781|Pangsapuri Pelangi
+S|PJ782|SK Bandar Utama Damansara 2
+S|PJ783|SMK Bandar Utama Utara
+S|PJ539|1Powerhouse (Opp)
+S|KL2264|Komersial Burhanuddin (1)
+S|KL2265|Komersial Burhanuddin (2)
+S|KL2266|Villa Flora Condo
+S|KL2267|Kiara Park Condo
+S|KL2349|Maskiara Residences
+S|KL2350|Masjid Jamek Kg. Sg. Penchala
+S|KL2332|Kg Sg Penchala (1)
+S|KL1447|Kg Sg Penchala (2)
+S|KL1445|Kg Sg Penchala (3)
+S|KL2351|Petronas Sg. Penchala
+S|PJ537|First Avenue
+S|PJ823|MRT Phileo Damansara Pintu A
+S|PJ240|Tiara Damansara (Utara)
+S|PJ241|Tiara Damansara (Selatan)
+S|PJ236|UIA PJ (Barat)
+S|PJ237|UIA PJ (Selatan)
+S|PJ245|SMK Sultan Abd Samad (Timur)
+S|PJ247|Mahsa University (Timur)
+S|KL1105|Fakulti Perniagaan Dan Perakaunan
+S|KL1109|Perpustakaan UM
+S|KL1108|Pusat Asasi Sains (Dari Stn)
+S|KL2342|Institut Pengajian Siswazah
+S|KL2343|Kolej Kediaman Kelima
+S|KL2344|Pusat Sukan UM
+S|KL2345|Kolej Kediaman Kesepuluh
+S|KL2346|Fakulti Sains Komputer
+S|KL2347|Fakulti Pengajian Melayu
+S|KL2348|Kolej Kediaman Keempat
+S|KL2137|Fakulti Undang-Undang
+S|KL1103|Kolej Kediaman Pertama
+S|KL1104|Fakulti Kejuruteraan (Utara)
+S|PJ260|Mahsa University (Barat)
+S|PJ263|SMK Sultan Abd Samad (Barat)
+S|PJ239|Pusat Asasi Mahallah Aisyah UIA
+S|PJ619|Eastin Hotel
+S|PJ620|Kg Seri Damansara
+S|PJ709|Damansara Intan
+S|PJ710|Bomba SS2
+S|PJ347|Pusat Perniagaan SS2 (Selatan)
+S|PJ712|Balai Polis Seapark
+S|PJ348|Jejantas SS2/24 (Utara)
+S|PJ349|Komersial SS19/8
+S|PJ210|Hotel Lisa De Inn
+S|PJ216|Pasar Seksyen 17
+S|PJ217|Padang SRK Sri Damai
+S|PJ219|Happy Mansion Apartment
+S|PJ220|Happy Apartment Gate A
+S|PJ233|Shell 17/22
+S|PJ235|Perumahan Seksyen 16
+S|KL2420|MRT Pusat Bandar Damansara Pintu A
+S|KL1138|BSC (Selatan)
+S|KL1148|SMK Bukit Bandaraya
+S|KL1149|Kondo Bangsar Indah
+S|KL1150|Junc Jln Limau Besar
+S|KL1151|Bangsar Park (Utara)
+S|KL1152|Bangsar Park (Selatan)
+S|KL1141|Premise No 83
+S|KL2335|Petron
+S|KL2148|Mid Valley South Court
+S|KL1134|Komersial Telawi (Selatan)
+S|KL1135|Komersial Telawi (Utara)
+S|KL1160|Bukit Bandaraya
+S|KL1136|BSC (Utara)
+S|KL1137|Kondo Sri Penaga
+S|KL1162|DC Mall
+S|KL2340|MRT Semantan Pintu A
+S|KL1681|Desa Sri Hartamas
+S|KL2338|Plaza Crystelville
+S|KL1485|Plaza Prisma Ville
+S|KL1904|Pusat Sains Negara (Timur)
+S|KL1905|Teknologi Pendidikan (Timur)
+S|KL1171|Plaza Damansara (Timur)
+S|KL1906|Masjid Saidina Umar (Timur)
+S|KL1174|MRT Semantan Pintu B
+S|KL1175|HP Tower
+S|KL2424|Damanlela Carpark
+S|KL1917|Masjid Saidina Umar (Barat)
+S|KL1170|Plaza Damansara (Barat)
+S|KL1919|Teknologi Pendidikan (Barat)
+S|KL1918|Pusat Sains Negara (Barat)
+S|KL1807|SMK Seri Hartamas
+S|KL1480|Desa Sri Hartamas (1)
+S|KL2337|Desa Sri Hartamas (2)
+S|KL2397|Spg Jln Teruntong
+S|KL2398|Spg Lorong Bruas
+S|KL2399|Spg Pers Bruas
+S|KL2400|Spg Lorong Basong
+S|KL2401|SK Bukit Damansara
+S|KL1172|Aman Beringin
+S|KL2402|Beringin Residence
+S|KL1173|Menara Manulife
+S|KL1177|UOA Damansara
+S|KL1178|Wisma Damansara (Timur)
+S|KL1015|Lembaga Peperiksaan
+S|KL1016|Publika
+S|KL2554|Arte Mont Kiara
+S|KL1021|Matrade
+S|KL1892|Matrade (Barat)
+S|KL2488|Menara MITI
+S|KL1895|Kompleks Mahkamah Kuala Lumpur
+S|KL1026|Wisma Hasil
+S|KL1036|Stadium Hoki Tun Razak
+S|KL1507|High Commission Of India (Old)
+S|KL1916|Wisma Damansara (Barat)
+S|KJ764|MRT Bandar Tun Hussein Onn Pintu B
+S|KJ153|Mahkota Residence
+S|KJ244|Mahkota Walk
+S|KJ563|Komersial Sek. 9 (Selatan)
+S|KJ768|Perumahan Sek. 6 (Selatan)
+S|KJ564|Perumahan Sek. 6 (Utara)
+S|KJ871|Perumahan Sek. 8
+S|KJ565|Dewan Sebaguna Sek. 8
+S|KJ1007|Artech Home Deco
+S|KJ566|Bandar Mahkota Cheras Sek 3
+S|KJ752|Perumahan Mahkota Cheras (Opp)
+S|KJ567|AEON Mahkota Cheras
+S|KJ568|Mahkota Residence
+S|KL756|MRT Taman Mutiara Pintu B
+S|KL757|Cheras Leisure Mall
+S|KL917|Petronas Taman Segar (Selatan)
+S|KL1708|Flat Taman Segar
+S|KL2355|Sek. Keb. Taman Segar
+S|KL1710|Dewan Sebaguna DBKL Taman Segar
+S|KL2368|Taman Supreme (Timur)
+S|KL2356|Taman Supreme (Barat)
+S|KL131|Cheras Business Center (Barat)
+S|KL132|Hospital Pantai Cheras
+S|KL927|Taman Cheras
+S|KL921|Taman Rakyat
+S|KL922|Ketumbar Hill (Timur)
+S|KL923|Ketumbar Hill (Utara)
+S|KL133|Taman Cheras Utama (Utara)
+S|KL2318|Madrasatul Amaliah
+S|KL2320|Surau Manba'ul Taqwa
+S|KL2322|Kg. Cheras Baru (Timur)
+S|KL1792|MRT Taman Connaught Pintu A
+S|KL758|Taman Connaught (Barat)
+S|KL759|Ikon Connaught
+S|KL2168|Desa Tun Razak (Utara)
+S|KL1784|Apartment Desa Tun Razak
+S|KL1786|DTR Apartment
+S|KL152|LRT Bandar Tasik Selatan
+S|KL1785|Apartment Desa Tun Razak
+S|KL751|Ikon Connaught (Opp)
+S|KL752|Taman Connaught (Barat)
+S|KL918|Taman Connaught (Utara)
+S|KL753|UCSI University
+S|KL2222|Taman Taynton View (Barat)
+S|KL754|Taman Taynton View (Timur)
+S|KL2587|Persimpangan Mutiara Raya
+S|KL1791|MRT Taman Connaught Pintu B
+S|KJ712|Cheras Zen Park
+S|KJ23|Markas P.G.A
+S|KJ22|Masjid Al-Amin
+S|KJ18|S.K. Taman CUEPACS (Opp)
+S|KJ15|Taman CUEPACS (Utara)
+S|KJ13|Taman Ferngrove (Utara)
+S|KJ34|Segar Perdana 7 (Utara)
+S|KJ7|Komersial Cheras Awana
+S|KJ10|Hab Taman Awana Cheras
+S|KJ33|Segar Perdana 7 (Selatan)
+S|KJ14|Taman Ferngrove (Selatan)
+S|KJ16|Taman CUEPACS (Selatan)
+S|KJ20|S.K. Taman CUEPACS
+S|KJ21|Masjid Al-Amin (Opp)
+S|KJ24|Markas P.G.A (Opp)
+S|KJ711|Maktab PDRM K.L
+S|KL755|Taman Bukit Hijau
+S|KJ37|MRT Taman Suntex Pintu A
+S|KJ38|Taman Suntex
+S|KJ39|S.R.K. Batu 9 Cheras (Opp)
+S|KJ40|Balai Polis Batu 9 Cheras
+S|KJ53|Pejabat Pos (Caw. Serahan) Batu 9
+S|KJ54|Klinik Kesihatan Batu 9
+S|KJ55|Taman Sri Melaka Batu 9
+S|KJ56|Kg. Bkt. Raya
+S|KJ57|Sek. Keb. Bukit Raya
+S|KJ819|Simpang Kemacahaya 1
+S|KJ820|Flat RPR Kemacahaya 5
+S|KJ821|Asia Metropolitan University
+S|KJ912|Suria Residence
+S|KJ913|Venice Hill Tower 10
+S|KJ882|Sek. Keb. Taman Puteri
+S|KJ914|Taman Mudun
+S|KJ30|Taman Mudun (Selatan)
+S|KJ28|Sunway Cheras
+S|KJ25|Taman Alam Jaya (Utara)
+S|KJ31|Taman Alam Jaya (Selatan)
+S|KJ915|Taman Sri Mujur
+S|KJ818|MRT Sri Raya Pintu A
+S|KJ43|Masjid Besar Bt. 9
+S|KJ44|Flat Taman Kota Cheras
+S|KJ260|Taman Damai Jaya
+S|KJ261|Taman Kota Cheras Fasa 3
+S|KJ264|Taman Putri Jaya
+S|KJ283|Taman Lagenda Mas
+S|KJ288|Pangsapuri Lagenda Mas
+S|KJ291|Pangsapuri Wira
+S|KJ292|SRA Tmn Tun Perak
+S|KJ297|Pangsapuri Sri Mesra
+S|KJ298|Pangsapuri Waja
+S|KJ892|Komersial Suadamai (Opp)
+S|KJ306|Perumahan Suasana 4 (Opp)
+S|KJ307|Perumahan Suasana 5
+S|KJ308|Sek. Keb. BTHO
+S|KJ309|Taman Desa Wangsa
+S|KJ893|Desa Wangsa Apartment
+S|KJ271|Apartment Taman Megah Cheras 3
+S|KJ272|Surau Nurul Hidayah
+S|KJ273|Simpang Megah 12A
+S|KJ767|Simpang Sri Cheras. Taman Murni
+S|KJ45|Taman Kota Cheras Fasa 1
+S|KJ755|MRT Batu 11 Cheras Pintu A
+S|KJ341|Plaza Kasturi (Opp)
+S|KJ665|Cheras Selatan 118
+S|KJ666|Jejantas Taman Sri Indah
+S|KJ667|Susur Cheras Jaya
+S|KJ733|Perindustrian Cheras Jaya (1)
+S|KJ734|Perindustrian Cheras Jaya (2)
+S|KJ343|Perindustrian Cheras Jaya (3)
+S|KJ351|Sek. Keb Cheras Jaya (Opp)
+S|KJ352|Taman Cheras Jaya Fasa 5
+S|KJ869|Taman Cheras Jaya Fasa 7
+S|KJ353|Taman Cheras Jaya Fasa 3 (Opp)
+S|KJ762|Taman Cheras Jaya Fasa 2B
+S|KJ357|Taman Cheras Jaya Fasa 1 2A/2B
+S|KJ736|Taman Cheras Jaya Peringkat 1
+S|KJ674|Komersial Dutamas Cheras
+S|KJ693|Jejantas AEON Cheras Selatan
+S|KJ336|Plaza Kasturi
+S|KL2365|MRT Taman Connaught Pintu C
+S|KL414|Flat Bukit Cheras
+S|KL2585|Shell Bukit Cheras
+S|KL2586|Petronas Alam Damai (Sri Damai)
+S|KL2374|Flat Taman Bukit Anggerik
+S|KL2375|Taman Bukit Anggerik (Utara)
+S|KL2376|Taman Bukit Anggerik (Selatan)
+S|KL2377|Dewan Serbaguna Alam Damai (Opp)
+S|KL421|Komersial Damai Perdana
+S|KL2378|Pangsapuri Seri Perindu
+S|KL2379|Flat Taman Desa Cheras Blok 9
+S|KL2380|Flat Taman Desa Cheras Blok 5
+S|KL2381|Sek. Men. Alam Damai
+S|KL2382|Damai Bestari
+S|KL2383|Desa Damai
+S|KL2384|Damai Murni
+S|KL2385|Damai Kasih
+S|KL2386|Damai Rasa
+S|KL2387|Damai Jaya
+S|KL2388|Damai Niaga
+S|KL2565|SMK Orchid Desa
+S|KL2566|Mandarina Court (Opp)
+S|KL2567|Maxim Alam Damai
+S|KL413|Prima Alam Damai
+S|KL892|MRT Cochrane Pintu A
+S|KL891|Wisma Indah
+S|KL366|Warisan City View (Opp)
+S|KL367|Sunway Velocity Residence
+S|KL869|MRT Maluri Pintu D
+S|KL1702|Stadium Badminton Cheras
+S|KL1703|Kompleks Darul Puteri
+S|KL279|Velodrom KL
+S|KL2589|Hospital Rehabilitasi Cheras (JPR)
+S|KL280|Klinik Kesihatan Cheras
+S|KL281|S.M. Teknik KL (Opp)
+S|KL282|Pusat Perubatan UKM
+S|KL283|Kelab Renang Cheras (Opp)
+S|KL284|Pusat Belia Antarabangsa KL (Opp)
+S|KL1843|Tmn Jaya (Utara)
+S|KL1893|Tmn Midah (Barat)
+S|KL1913|SK Tmn Midah
+S|KL1969|Pusat Komersial Tmn Midah
+S|KL1971|Tmn Midah (Timur)
+S|KL1972|Bandar Tun Razak (Timur)
+S|KL345|Tmn Midah (Selatan)
+S|KL346|Perindustrian Kilang Midah
+S|KL1676|Balai Bomba Tun Razak
+S|KL287|Pusat Penjaja Jln Jujur 3
+S|KL288|Madrasah Makarimul Akhlak
+S|KL289|Kawasan Perindustrian B.T.R
+S|KL292|Simpang Mewah 12
+S|KL294|Simpang Bangsawan
+S|KL295|Simpang Ikhlas 5
+S|KL296|Flat Sri Kota
+S|KL297|Flat Taman Mulia (1)
+S|KL1976|Flat Taman Mulia (2)
+S|KL1974|Taman Mulia
+S|KL1960|Masjid Saidina Othman Bin Affan
+S|KL2390|Apartment Desa Bangsawan
+S|KL347|Flat Sri Labuan
+S|KL348|Institut Latihan DBKL
+S|KL349|Pusat Belia Antarabangsa KL
+S|KL350|Stadium Bola Sepak KL
+S|KL351|S.M. Teknik KL
+S|KL352|Klinik Kesihatan Cheras
+S|KL353|Velodrom KL
+S|KL354|Kompleks Darul Puteri
+S|KL355|Stadium Badminton Cheras
+S|KL361|MRT Maluri Pintu B
+S|KL874|AEON Maluri 1 (Opp)
+S|KL362|Jab. Kesihatan & Alam Sekitar DBKL
+S|KL2391|Queen's Avenue
+S|KL322|Flat Sri Sabah
+S|KL331|Flat Sri Pulau Pinang Blok 13
+S|KL332|Indah Mas Apartment
+S|KL1999|Flat Sri Pulau Pinang Blok 1
+S|KL330|Masjid Azzubair Ibnul Awwam (Opp)
+S|KL328|Pasar Besar Cheras
+S|KL324|Flat Sri Melaka (Timur)
+S|KL325|Flat Sri Melaka Blok 26
+S|KL326|Flat Sri Melaka (Barat)
+S|KL1998|Pej. DBKL Zon 1
+S|KL329|Masjid Azzubair Ibnul Awwam
+S|KL2583|Residensi Akasia (Opp)
+S|KL333|SMK Seri Permaisuri
+S|KL1986|Bah. Teknologi Pendidikan Negeri W.P
+S|KL2392|Plaza Dwitasik
+S|KL2393|Pusat Perniagaan Danau Lumayan
+S|KL1679|Wisma Zelan
+S|KL1980|Taman Tasik Permaisuri
+S|KL334|Unit Berkuda DBKL (Utara)
+S|KL1978|Vista Amani Condominium
+S|KL302|Cendana Apartment
+S|KL315|Dataran Dwitasik
+S|KL316|Queensville
+S|KL1985|Laman Tasik Condominium
+S|KL317|Vista Tasik
+S|KL2584|Residensi Akasia
+S|KL1687|Balai Polis Sri Permaisuri
+S|KL1689|Seri Puteri Condominium
+S|KL1690|LRT Cheras
+S|KL2394|Bintang Mas Condominium
+S|KL1991|Kondo Seri Mas
+S|KL327|Flat Sri Melaka (Barat)
+S|KL1699|Flat Sri Melaka Blok 26
+S|KL1700|Flat Sri Melaka (Timur)
+S|KL1698|Pasar Besar Cheras
+S|KL318|Flat Sri Johor Blok 3
+S|KL319|Indah Mas Apartment
+S|KL320|Flat Sri Pulau Pinang Blok 13 (Opp)
+S|KL321|Flat Sri Sabah
+S|SA1020|MRT Kwasa Sentral Pintu A
+S|SA1021|Kompleks Surau Darus Salim
+S|SA1022|Petronas Seksyen U3
+S|SA743|Subang 2 (Utara)
+S|SA744|Komersial Apollo U5/189 (Timur)
+S|SA959|Komersial Apollo U5/192 (Utara)
+S|SA745|Komersial Bulan U5/J (Utara)
+S|SA736|Komersial Bulan U5/164 (Utara)
+S|SA725|Subang Idaman (Selatan)
+S|SA726|Pangsapuri Mentari
+S|SA727|Pangsapuri Opal
+S|SA728|Surau Al Raudhah. Tmn Nusa Subang
+S|SA729|Subang Idaman (Utara)
+S|SA1023|Perumahan Subang Bestari
+S|SA677|Pangsapuri Sri Galaxy (Utara)
+S|SA1024|Komersial Subang Bestari
+S|SA1025|Perumahan Nova U5/75 (Opp)
+S|SA713|S.K Subang Bestari (2)
+S|SA715|Dewan Bunga Matahari U5
+S|SA696|Pangsapuri Seri Bintang (Opp)
+S|SA697|Pangsapuri Mutiara Subang
+S|SA704|Perumahan Mutiara Subang (Opp)
+S|SA721|Hab Subang Suria
+S|SA707|Pangsapuri Utarid Subang
+S|SA708|Pangsapuri Mutiara Subang (Opp)
+S|SA709|Pangsapuri Seri Bintang
+S|SA710|Dewan Bunga Matahari U5 (Opp)
+S|SA712|S.K Subang Bestari (2) (Opp)
+S|SA1059|Perumahan Nova U5/75
+S|SA1026|Help University
+S|SA746|Pangsapuri Sri Galaxy (Selatan)
+S|SA738|Komersial Bulan U5/164 (Selatan)
+S|SA740|Komersial Bulan U5/J (Selatan)
+S|SA958|Komersial Apollo U5/192 (Selatan)
+S|SA741|Pdg Apollo U5/189
+S|SA742|Subang 2 (Selatan)
+S|SA1027|Pusat Komersial Star Avenue
+S|SA650|Perumahan Subang Perdana (Utara)
+S|SA645|Flat Subang Perdana
+S|SA670|Dewan MBSA Subang Perdana
+S|SA672|Komersial Subang Perdana (Barat)
+S|SA673|U5 (Barat)
+S|SA674|U5 (Selatan)
+S|SA1028|Galeri Perabot
+S|SA904|Subang Skypark Terminal (Opp)
+S|SA1081|Airbus Helicopters
+S|SA1082|Galaxy Aerospace
+S|SA1083|Masjid Subang Airport (Opp)
+S|SA905|Petronas Subang Airport
+S|SA907|Oasis Ara Damansara (Auto City)
+S|SA908|Oasis Ara Damansara (Selatan)
+S|SA906|Bulatan Subang Airport
+S|SA899|Aerotree
+S|SA901|Subang Airport
+S|SA1029|Weststar
+S|SA604|U5 (Selatan)
+S|SA603|U5 (Barat)
+S|SA1079|Komersial Subang Perdana
+S|SA675|Komersial Subang Perdana (Selatan)
+S|KL1707|Ibu Pejabat PERHILITAN (Opp)
+S|AJ318|Meranti Apartment
+S|AJ319|Cengal Apartment
+S|AJ320|Flat Taman Bukit Segar
+S|AJ443|Bayu Mas
+S|AJ321|The Mark Cheras
+S|KJ2|Cemara Apartment
+S|KJ35|Tmn Bkt Segar Jaya 2
+S|KJ46|Tmn Segar Perdana (Utara)
+S|KJ6|Perdana Square
+S|KJ987|Perumahan Taman Awana Cheras
+S|KJ5|Perdana Square
+S|KJ4|Tmn Segar Perdana (Utara)
+S|KJ3|Tmn Bkt Segar Jaya 2
+S|KJ1|Cemara Apartment
+S|AJ313|The Mark Cheras (Opp)
+S|AJ314|Bayu Mas
+S|AJ315|Flat Taman Bukit Segar
+S|AJ316|Cengal Apartment
+S|AJ441|Meranti Apartment (Opp)
+S|KL915|Ibu Pejabat PERHILITAN
+S|KL2369|Petronas Taman Segar (Opp)
+S|KL1723|Cheras Leisure Mall
+S|SA641|Komersial Subang Perdana
+S|SA654|Taman Subang Perdana (Selatan)
+S||Flat Subang Perdana (Opp)
+S|SA690|Apartment Jasmin (Opp)
+S|SA691|Pangsapuri Merak
+S|SA694|Perumahan Subang Galaksi
+S|SA695|Taman Desa Subang (Opp)
+S|SA1061|Perumahan Jalan Nova U5/206
+S|SA1062|Sek. Keb. Subang Bestari (Barat)
+S|SA716|S.M.K Subang Bestari (Opp)
+S|SA1063|Perumahan Laman Permai U5 (Utara)
+S|SA701|Perumahan Nova U5/57
+S|SA703|Komersial Mutiara Subang (Opp)
+S|SA698|Komersial Mutiara Subang
+S|SA699|Pasar Malam Jln Utarid (Opp)
+S|SA1064|Perumahan Laman Permai U5 (Selatan)
+S|SA717|S.M.K Subang Bestari
+S|SA1065|Sek. Keb. Subang Bestari (Timur)
+S|SA1066|Perumahan Jalan Nova U5/91
+S|SA685|Taman Desa Subang
+S|SA1067|Komersial Subang Pelangi (Utara)
+S|SA1068|Komersial Subang Impian
+S|SA686|Pangsapuri Sri Pelangi
+S|SA687|Pangsapuri Merak (Opp)
+S|KL2403|Spg Jln Setiabistari
+S|KL1883|Perumahan
+S|KL1885|Plaza Damas
+S|KL2552|Puncak Prima Condominium
+S|KL1887|Wisma KDN
+S|KL2553|Kami Residences Mont Kiara
+S|KL1889|Solaris Mont Kiara
+S|KL1891|Lumina Kiara Condominium (Opp)
+S|KL2406|Mont Kiara Meridin (Opp)
+S|KL2407|Mont Kiara Banyan
+S|KL2408|Mont Kiara International School
+S|KL2409|Arcoris
+S|KL2410|Shoplex Mont Kiara
+S|KL2411|1 Mont Kiara
+S|KL2404|Spg Jln Setiajaya
+S|KJ704|Susur U-Turn Cheras Jaya
+S|KJ705|Symphony Tower
+S|KJ411|Komersial Desa Ria (Opp)
+S|KJ413|Apartment Meranti
+S|KJ414|Apartment Flora (Opp)
+S|KJ415|Apartment Rakyat(Opp)
+S|KJ737|Taman Industri Balakong Jaya
+S|KJ763|Taman Impian Ehsan 3
+S|KJ766|Dewan Tmn Impian Ehsan
+S|KJ815|One Industrial Park
+S|KJ860|Kilang Plastik Ekspedisi Emas (Opp)
+S|KJ877|Pdg Permainan (Opp)
+S|KJ878|Flat Tmn Desa Karun Mas
+S|KJ879|Spg Jln Karun Mas 3
+S|KJ880|Padang Permainan
+S|KJ881|Kilang Plastik Ekspedisi Emas
+S|KJ883|Spg Jln Alpha Impian 3
+S|KJ738|Dewan Tmn Impian Ehsan (Opp)
+S|KJ739|Taman Setia
+S|KJ418|Apartment Rakyat
+S|KJ419|Apartment Flora
+S|KJ420|Apartment Serindit
+S|KJ421|Komersial Desa Ria
+S|KJ698|Taman Taming Jaya
+S|KJ699|Komersial Taming Jaya
+S|KJ673|Kg. Baru Balakong
+S|KJ703|Susur U-Turn Cheras Jaya (Opp)
+S|KL870|PGRM (Opp)
+S|KL871|BSN
+S|AJ469|LRT Pandan Jaya
+S|AJ269|Kedai Newton Leather
+S|AJ270|Rest Nanyang
+S|AJ271|Tadika Bakti Nusa
+S|AJ272|7 Eleven
+S|AJ273|SK Pandan Perdana
+S|AJ275|Spg Safari Park
+S|AJ276|Pandan Height
+S|AJ277|Pandan Vista
+S|AJ278|Pandan Perdana Deluxe
+S|AJ470|Perdana Villa
+S|AJ279|Pandan Warta
+S|AJ280|Pandan Court
+S|KL880|Petron
+S|KL881|Tmn Shamelin
+S|KL882|Toyota Servis
+S|AJ281|Perdana Court
+S|AJ446|Warta Perdana
+S|AJ282|Perdana Villa
+S|AJ283|Pandan Perdana Deluxe
+S|AJ284|Pandan Vista
+S|AJ285|Pandan Height
+S|AJ286|Pandan Safari
+S|AJ287|SK Pandan Perdana (Opp)
+S|AJ288|7 Eleven
+S|AJ289|Tadika Bakti Nusa
+S|AJ290|Wisma Dirgahayu
+S|AJ291|Terminal Maju Jaya
+S|AJ292|Caltex
+S|AJ447|LRT Pandan Jaya
+S|KL872|BSN
+S|PJ395|MRT Kota Damansara Pintu A
+S|PJ117|Emporis Kota Damansara
+S|PJ785|Kompleks Muhibbah (Barat)
+S|PJ786|Sunsuria Technology Centre (Utara)
+S|PJ787|Sunsuria Technology Centre (Barat)
+S|PJ788|Selangor Science Park
+S|PJ392|SM Sri KDU
+S|PJ354|Jejantas Apt Seroja
+S|PJ660|Persimpangan Sepah Puteri 5/2
+S|PJ92|Apt Siantan (Timur)
+S|PJ90|Apt Carmila (Utara)
+S|PJ790|Sek Rendah Agama Seksyen 5
+S|PJ665|Masjid Kota Damansara
+S|PJ89|Apt Carlina (Selatan)
+S|PJ91|Apt Siantan (Barat)
+S|PJ666|Komersial Sepah Puteri 5/1B
+S|PJ362|Apt Semarak Block 3
+S|PJ359|SMK Sek 4 KD
+S|PJ789|D'Shire Villa
+S|SA1016|MRT Kg Selamat Pintu B
+S|SA1017|Premise 196
+S|SA779|Deret Kedai Jln Perkhidmatan
+S|SA780|SJKC Sg Buloh (Opp)
+S|SA781|IPD Sg Buloh
+S|SA1018|Pangsapuri Medan Mas
+S|SA1019|RHB Kg Baru Sg Buloh
+S|KJ2341|MRT TTDI
+S|PJ722|SMK Damansara Utama
+S|PJ631|Jejantas LDP SS 20 Selatan
+S|PJ630|Jejantas LDP SS 21 Utara
+S|PJ208|Komersial SS 21/56B
+S|PJ142|Komersial SS 21/1A
+S|PJ726|Jejantas Sprint SS 21 Timur
+S|PJ723|Jejantas Sprint SS 22 Barat
+S|PJ818|SMK Damansara Jaya (Opp)
+S|PJ819|Pos Damansara Jaya
+S|PJ489|Atria
+S|PJ510|KDU
+S|PJ728|Tropicana Mall
+S|KL2352|MRT TTDI Pintu B
+S|KL1457|Komersial Tun Fuad (2)
+S|KL1458|Komersial Tun Fuad (3)
+S|KL1459|Perumahan Zaaba
+S|KL1467|SMK TTDI
+S|KL1468|Perumahan TTDI
+S|KL1475|TTDI (Timur)
+S|KL2414|Spg Jln Athinahapan 1
+S|KL2415|Spg Jln Athinahapan 4
+S|KL2416|Spg Lorong Burhanuddin Helmi 8
+S|KL2417|Perumahan Burhanuddin Helmi 2 (Selatan)
+S|KL2418|Perumahan Burhanuddin Helmi 2 (Timur)
+S|KL1466|TM TTDI (Utara)
+S|KL1450|Masjid At-Taqwa
+S|KL1451|Perumahan Abang Hj Openg
+S|KL1456|Komersial Wan Kadir
+S|KJ769|MRT Bukit Dukung Pintu A
+S|KJ304|Institut Pengurusan Veterinar
+S|KJ330|Taman Rakan (Barat)
+S|KJ331|Taman Rakan (Timur)
+S|KJ329|Shell Jln. Sg. Long
+S|KJ1003|Forest Green Condominium
+S|KJ361|Bdr Sg. Long 7 (Barat)
+S|KJ403|Bdr Sg. Long 7 (Timur)
+S|KJ756|SMK. Bandar Sg. Long
+S|KJ757|Garden Park Condo
+S|KJ758|Taman Ikhlas
+S|KJ759|Palm Walk 3
+S|KJ760|Palm Walk 1 &2 (Opp)
+S|KJ761|Green Acre Condo
+S|KJ1004|Residensi Sg Long/Taman Puncak Indah
+S|KJ438|Sg. Long Club House
+S|KJ1005|Perumahan Seksyen 2 Bdr Sg. Long
+S|KJ477|Hab UTAR
+S|KJ560|Shell Jln. Sg. Long (Opp)
+S|KJ299|Taman Rakan (Timur)
+S|KJ300|Taman Rakan (Barat)
+S|KJ303|Institut Pengurusan Veterinar (Opp)
+S|KJ722|Persimpangan Sg. Long
+S|KJ185|Simpang Jln. Sarjan Mat
+S|KJ186|Premis Lot 4291
+S|KJ187|Masjid Kg Sg Sekamat
+S|KJ777|Premis Lot 4711
+S|KJ778|Kg. Sg. Balak (1)
+S|KJ779|Kedai Basikal Kg Sg. Balak
+S|KJ780|Taman Cheras Prima (1)
+S|KJ781|Apartment Teratai
+S|KJ782|Surau Taman Sutera (Opp)
+S|KJ765|Perumahan Sutera 3
+S|KJ783|Sutera Residences
+S|KJ784|Flat Cheras Prima
+S|KJ785|Taman Cheras Prima (2)
+S|KJ786|SRA. Kg. Sg. Balak
+S|KJ787|Kg. Sg. Balak (2)
+S|KJ179|Tmn Delima
+S|KJ180|Masjid Kg Sg Sekamat
+S|KJ181|Premis Lot 4291 (Opp)
+S|KL2421|MRT Taman Midah Pintu B
+S|KL797|Xiao En Center
+S|KL798|Madrasatul Islamiah
+S|KL2220|Taman Sri Bahtera (Timur)
+S|KL2221|Taman Sri Bahtera. Spg Jln Semerah Padi
+S|KL2323|Kg Cheras Baru (Timur)
+S|KL2321|Surau Manbaul Taqwa
+S|KL2319|Masjid Madrasatul Amaliah
+S|KL2317|Kg Cheras Baru (Barat)
+S|AJ259|Glenview Villa Condominium
+S|AJ260|Dataran Mestika
+S|AJ265|Taman Muda Selatan
+S|AJ427|Taman Seraya (Barat)
+S|AJ334|Taman Seraya (Timur)
+S|AJ244|Taman Seraya (Utara)
+S|AJ335|Taman Melor (Barat)
+S|AJ246|Paragon Point (Selatan)
+S|AJ428|Paragon Point (Utara)
+S|AJ155|SMK Pandan Mewah
+S|AJ156|Hospital Ampang (Opp)
+S|AJ337|Pandan Mewah Height Condominium
+S|AJ430|Flat Bayu Murni
+S|AJ424|Sekolah Kebangsaan Ampang Campuran
+S|AJ312|Ampang Avenue
+S|AJ55|SMK Bandar Baru Ampang
+S|AJ52|Hab Bandar Baru Ampang
+S|AJ54|Hab Bandar Baru Ampang
+S|AJ56|Ampang Avenue
+S|AJ129|SK Ampang Campuran
+S|AJ130|Flat Bayu Murni
+S|AJ157|Pandan Mewah Height
+S|AJ158|Flat Pandan Indah
+S|AJ159|Surau Madrasatul Sofwa
+S|AJ160|Bunga Raya Apartmen
+S|AJ233|Pandan Indah
+S|AJ234|Taman Lembah Maju (Utara)
+S|AJ235|Flat Lembah Maju
+S|AJ236|Taman Lembah Maju (Selatan)
+S|AJ237|Sekolah Kebangsaan Taman Muda
+S|AJ230|Taman Muda (Barat)
+S|AJ231|Taman Muda (Timur)
+S|AJ242|Taman Mawar
+S|AJ249|Paragon Point (Selatan)
+S|AJ254|Taman Seraya (Timur)
+S|AJ255|Taman Seraya (Barat)
+S|AJ261|Dataran Mestika
+S|AJ263|Glenview Villa Condominium
+S|KL2316|Kg Cheras Baru (Barat)
+S|KL2218|Taman Sri Bahtera. Spg Lorong Bukit A8 (Opp)
+S|KL2219|Taman Sri Bahtera (Barat)
+S|KL796|Madrasatul Islamiah
+S|KL799|MRT Taman Midah Pintu A
+S|KL801|Velodrom Business Park
+S|KL800|Rumah Kanak-Kanak Tengku Budriah
+S|KL1983|HUKM
+S|KL310|JPJ Sri Permaisuri
+S|KL309|LRT Salak Selatan
+S|KL312|Bayu Tasik Condominium
+S|KL313|Villa Laman Tasik
+S|KL1684|Queensville
+S|KL337|Dataran Dwitasik
+S|KL1682|Cendana Apartmen (Opp)
+S|KL1958|Vista Amani Condominium (Opp)
+S|KL1981|Suasana Lumayan Condominium
+S|KL335|Wisma Zelan
+S|KL1982|Sekolah Menengah Sains Selangor
+S|KL341|Sekolah Kebangsaan Taman Midah
+S|KL2422|Perumahan Taman Midah
+S|KL2423|Pangsapuri Jasmine
+S|KL2413|Tesco Extra Cheras
+S|KJ510|MRT Kajang Pintu A
+S|KJ511|Kedai Motor Suzuki (Opp)
+S|KJ512|Taman Reko Jaya (Opp)
+S|KJ676|Taman Kajang Sentral
+S|KJ795|Kuarters Guru Kajang Utama
+S|KJ796|SMK Kajang Utama
+S|KJ797|Flat Kajang Utama
+S|KJ798|Flat Citra
+S|KJ799|Apartment Suria
+S|KJ800|Perumahan Seksyen 2
+S|KJ1008|Residensi Prima Kajang Utama
+S|KJ801|Perumahan Seksyen 3
+S|KJ802|Apartment Cemara
+S|KJ803|Apartment Sutera
+S|KJ804|Taman Bukit Mewah Fasa 8A
+S|KJ805|Komersial Taman Bukit Mewah
+S|KJ806|Taman Kajang Utama
+S|KJ677|Seksyen 1 Taman Kajang Utama
+S|KJ807|Taman Bangi
+S|KJ467|Taman Sri Reko
+S|KJ468|Taman Hijau
+S|KJ469|Kuil
+S|KJ205|Taman Sri Langat 2 (Opp)
+S|KJ206|Saville Kajang (Opp)
+S|KJ207|Reko Sentral (Opp)
+S|KJ808|Komersial Seksyen 4 Tambahan
+S|KJ809|Seksyen 4 Tambahan
+S|KJ436|Pusat Komersial Sek 7 (Utara)
+S|KJ810|Surau Al-Ukhuwah Seksyen 8 (Barat)
+S|KJ811|Seri Wirani Seksyen 8 (Barat)
+S|KJ812|Taman Desa Surada
+S|KJ432|Seksyen 8 Fasa 2 (Barat)
+S|KJ813|Kg. Sg. Ramal Dalam (Barat)
+S|KJ814|D'8 Bandar Baru Bangi (Utara)
+S|KJ433|D'8 Bandar Baru Bangi (Selatan)
+S|KJ535|Persimpangan Jln Dato Dagang
+S|KJ536|Kompleks PKNS Bangi
+S|KJ872|3B Curve Business Park
+S|KJ873|Komersial Medan PB
+S|KJ874|Hospital Pakar An Nur
+S|KJ534|Kompleks Pentadbiran Daerah Hulu Langat (Opp)
+S|KJ875|Puncak Bangi (Opp)
+S|KJ876|Komersial Seksyen 6
+S|KJ430|Surau Al-Amin Seksyen 8
+S|KJ888|Kg. Sg. Ramal Dalam (Timur)
+S|KJ431|Seksyen 8 Fasa 2 (Timur)
+S|KJ889|Taman Seri Mutiara
+S|KJ890|Seri Wirani Seksyen 8 (Timur)
+S|KJ891|Surau Al-Ukhuwah Seksyen 8 (Timur)
+S|KJ439|Pusat Komersial Sek 7 (Selatan)
+S|KJ816|Seksyen 4 Tambahan (Opp)
+S|KJ817|Komersial Seksyen 4 Tambahan (Opp)
+S|KJ450|Reko Sentral
+S|KJ464|Reko Sentral
+S|KJ465|Saville Kajang
+S|KJ466|Taman Sri Langat 2
+S|KJ884|Uline Tyre (Opp)
+S|KJ885|SMK Jalan Empat (Pintu Depan)
+S|KJ886|SMK Jalan Empat (Pintu Belakang)
+S|KJ887|Jalan 4/9G
+S|KJ916|Spg Jln 4/7M (Opp)
+S|KJ917|Jln 4/9C
+S|KJ918|SK Jalan Empat
+S|KJ919|Spg 4/8E
+S|KJ920|Jln 4/2
+S|KJ921|Pangsapuri Anggun
+S|KJ922|Petronas Unikeb 2 (Hub)
+S|KJ923|Jln 4/3
+S|KJ924|Flat Jubli Perak Seksyen 4
+S|KJ925|Spg 4/8E (Opp)
+S|KJ926|SK Jln Empat (Opp)
+S|KJ927|Jln 4/9 C (Opp)
+S|KJ928|Spg Jln 4/7
+S|KJ929|Perumahan Jln 4/6
+S|KJ930|SMK Jalan Empat (Opp)
+S|KJ931|Uline Tyre
+S|PJ809|MRT Mutiara Damansara Pintu B
+S|PJ534|IKEA (Timur)
+S|PJ628|Empire City
+S|PJ810|Bukit Lanjan (Selatan)
+S|PJ811|Bukit Lanjan (Utara)
+S|PJ875|D'Vine Residences
+S|PJ812|PJ Trade Centre
+S|PJ813|Empire Damansara
+S|PJ380|Neo Damansara
+S|PJ381|Tesco Mutiara Damansara
+S|PJ814|MRT Mutiara Damansara Pintu C
+S|PJ815|Deret Kedai PJU 7/7A
+S|PJ816|Komersial PJU 7/16
+S|PJ872|Desa Mutiara
+S|PJ873|Surian Residences
+S|PJ876|Neo Damansara (Opp)
+S|PJ373|Ritze Perdana 2
+S|PJ874|Komersial PJU 8
+S|PJ375|Perdana Shopping Centre
+S|PJ817|Perdana Exclusive Condo
+S|PJ845|Armanee Terrace
+S|PJ377|Metropolitan Square
+S|PJ822|Oasis Bandar Utama
+S|PJ530|1 Utama Bus Terminal
+S|PJ721|1 Utama
+S|PJ532|1 Utama - LDP
+S|PJ533|IKEA (Barat)
+S|KJ822|MRT Stadium Kajang Pintu A
+S|KJ823|Masjid Jamek Kajang (Opp)
+S|KJ824|SRA. Sg. Kantan (Opp)
+S|KJ825|Simpang Jln. Ghazaly
+S|KJ826|Lot 3082
+S|KJ827|Simpang Jln. Melor 6
+S|KJ828|Surau Al Hidayah Sg. Kantan
+S|KJ197|Desa Sri Jenaris
+S|KJ829|Tadika Kemas Desa Sri Jenaris
+S|KJ830|Taman Puncak Saujana
+S|KJ831|Mutiara Avenue
+S|KJ970|Ivory Residence
+S|KJ977|Akoya Residence
+S|KJ971|Oasis Residence
+S|KJ972|Ameera Residence
+S|KJ973|Ivory Residence (Opp)
+S|KJ832|Flat Sri Saujana
+S|KJ833|Perumahan Prima Saujana
+S|KJ834|Komersial Prima Saujana
+S|KJ194|Kolej Komuniti Hulu Langat
+S|KJ196|Desa Sri Jenaris
+S|KJ835|Simpang Jln. Melati 2
+S|KJ836|Surau Al Hidayah (Opp)
+S|KJ837|Spg Jln. Melati 1
+S|KJ838|Lot 1087
+S|KJ839|Simpang Jln. Ghazaly (Opp)
+S|KJ840|SRA. Sg. Kantan
+S|KJ841|Kg. Sg. Kantan
+S|KJ643|Kajang Plaza
+S|KJ508|Bandar Kajang
+S|KJ471|Maybank Pekan Kajang
+S|KJ842|Menara MPKj
+S|KJ472|Komersial Bandar Kajang
+S|KJ473|Hospital Kajang
+S|KJ479|Sek. Men. Tinggi Kajang
+S|KJ480|Persimpangan Sg. Jelok
+S|KJ481|Kawasan Perniagaan Nilam
+S|KJ482|Taman Restu 7
+S|KJ953|Taman Ria
+S|KJ954|Taman Sri Jelok
+S|KJ955|KAFA Al-Asmah
+S|KJ956|Perumahan Taman Sri Jelok
+S|KJ957|Pangsapuri Perdana Impian
+S|KJ958|TTDI Grove 2 @ Lili
+S|KJ854|Kompleks Penjara Kajang
+S|KJ853|Deret Kedai Taman Indah
+S|KJ852|Deret Kedai Taman Kajang Baru
+S|KJ846|Taman Kajang Baru
+S|KJ847|Taman Berlian (1)
+S|KJ848|Desa Mutiara Apartment
+S|KJ849|Taman Megah
+S|KJ850|Taman Berlian (2)
+S|KJ851|Apartment Indah
+S|KJ855|Taman Sentosa
+S|KJ856|Deret Kedai Tmn Bukit Cantik
+S|KJ857|Kuarters JKR Sg. Jelok
+S|KJ505|Metro Point Kajang
+S|KJ506|Pejabat Air Selangor
+S|KJ507|Komersial Bandar Kajang
+S|KJ858|Metro Avenue (Opp)
+S|KJ859|Sentosa Avenue
+S|KJ483|Kolej Vokasional Kajang
+S|KJ894|Komersial Taman Kajang Prima
+S|KJ895|Sek. Keb. Taman Jasmin
+S|KJ896|Sek. Keb. Taman Jasmin Gate 2
+S|KJ897|Padang Bola Taman Jasmin
+S|KJ898|Simpang Jasmin 20
+S|KJ899|Flat Bukit Mewah
+S|KJ861|Deret Kedai Bukit Mewah 47
+S|KJ862|Simpang Bukit Mewah 49
+S|KJ863|Taman Bukit Mewah Fasa 7
+S|KJ864|Taman Bukit Mutiara
+S|KJ865|Flat Taman Bukit Mutiara
+S|KJ866|Taman Permai
+S|KJ503|Taman Zamrud
+S|KJ504|Taman Lembah Mewah
+S|KJ484|Kajang Prima
+S|KJ485|Taman Maju Kajang
+S|KJ486|Klinik Kesihatan Kajang
+S|KJ490|Komersial Bandar Teknologi
+S|KJ900|Apartment Seri Baiduri
+S|KJ491|Surau Al-Hidayah
+S|KJ492|Perumahan Sek. 3 (Barat)
+S|KJ494|Perindustrian Sek. 4 (Selatan)
+S|KJ901|Perindustrian Sek. 4 (Barat)
+S|KJ902|Hill Park 1
+S|KJ985|Residensi Damai
+S|KJ986|Residensi Aman & Permai
+S||Perumahan Hillpark 1
+S|KJ903|Hillview Residence
+S|KJ904|Flat Blok M
+S|KJ905|Taman Harmoni
+S|KJ906|Perindustrian Sek. 6
+S|KJ907|Perindustrian Sek. 4 (Timur)
+S|KJ908|Perindustrian Sek. 4
+S|KJ495|Perumahan Sek. 3 (Timur)
+S|KJ496|Simpang Jln 3/20
+S|KJ909|Pangsapuri Vista Perdana
+S|KJ910|Symphony Residence
+S|KJ911|Mydin Mall
+S|KJ498|Klinik Kesihatan Kajang
+S|KJ499|Taman Maju Kajang
+S|KJ500|Kajang Prima
+S|KJ501|Kolej Vokasional Kajang
+S|KJ502|Taman Restu 7
+S|SA995|MRT Sungai Buloh
+S|SL552|Stellars Grocer
+S|SL553|SMK Sierramas (Opp)
+S|SL554|Hospital Sg Buloh Pintu D (Opp)
+S|SL555|Hospital Sg Buloh Pintu B (Opp)
+S|SL556|Kolej Sains Bersekutu Kesihatan (Opp)
+S|SL614|Pusat Kusta Negara
+S|SL557|UiTM Sg Buloh
+S||Masjid Hospital Sungai Buloh
+S|SL559|UiTM Sg Buloh (Opp)
+S|SL560|Kolej Sains Bersekutu Kesihatan
+S|SL561|Hospital Sg Buloh Pintu B
+S|SL562|Hospital Sg Buloh Pintu D
+S|SL563|SMK Sierramas
+S|SL564|Stellars Grocer (Opp)
+S|SL565|SK Sg Buloh (Opp)
+S|SL566|Kg Melayu Bt 13 (1)
+S|SL567|Kg Melayu Bt 13 (2)
+S|SL568|Kg Melayu Bt 13 (3)
+S|SL569|Kg Melayu Bt 13 (4)
+S|SL570|Dataran Villa Putra
+S|SL571|Perindustrian BRP 8
+S|SL572|Perumahan BRP 7
+S|SA996|Perumahan BRP 6
+S|SA1056|Perumahan BRP 5
+S|SA1057|BRP 4 Putra Utama
+S|SA1058|BRP 4 Putra Jati
+S|SA1072|Ascott Hill (Opp)
+S|SA1084|Suria Putra
+S|SA1073|Taman Tasik BBSB
+S|SA1074|Dewan Meranti
+S|SA1002|Perumahan 1C/4
+S|SA1003|Perumahan 1D/1
+S|SA1004|Surau Al-Ikhwan
+S|SA998|Perumahan 1A/6
+S|SA1005|Pasar Dan Bazar BBSB
+S|SA896|Pusat Komersial TSB
+S|SA897|SME Aerospace
+S|SA639|Depot Simpanan Pertahanan
+S|SA640|Kuarters Depot Simpanan Pertahanan
+S|SA605|SMK Bandar Baru Sg Buloh (Opp)
+S|SA606|Kuarters ATM Kem Paya Jaras (Opp)
+S|SA607|Kuarters JKR Unit Tentera (Opp)
+S|SA608|Balairaya Kg Paya Jaras (Opp)
+S|SA609|Simpang Jln Rahidin
+S|SA1006|SRA Paya Jaras
+S|SA1007|Pinggiran Sg. Buloh
+S|SA1008|Simpang Y Kubu Gajah
+S|SA1009|Rumah Lot 2876 (Opp)
+S|SA1010|Taska Permata Kemas
+S|SA1060|Simpang Gajah 23
+S|SA1030|Simpang Gajah 16
+S|SA1031|Simpang Gajah 14 (Barat)
+S|SA1032|Lot 1771
+S|SA1033|Kompleks Perniagaan Simpang Gajah 12
+S|SA1034|Simpang Gajah 21
+S|SA1035|Masjid Kg Kubu Gajah (Utara)
+S|SA1036|Simpang Gajah 3
+S|SA1037|Simpang Lorong 10 (Utara)
+S|SA1038|Simpang Lorong 6
+S|SA1039|Masjid Kg Merbau Sempak
+S|SA624|Persimpangan Jln. Merbau Sempak
+S|SA1051|Komersial Aman Putri (Timur)
+S|SA1052|Perumahan Aman Suria (Selatan)
+S|SA1040|Kawasan Rekreasi Aman Putri
+S|SA1053|Perumahan Aman Suria (Utara)
+S|SA1054|Komersial Aman Putri (Barat)
+S|SA1055|Bt. 17 Kg. Merbau Sempak
+S|SA1041|S.R.A Merbau Sempak
+S|SA1042|Simpang Lorong 5
+S|SA1043|Simpang Lorong 10 (Selatan)
+S|SA1044|Simpang Gajah 6
+S|SA1045|Masjid Kg Kubu Gajah (Selatan)
+S|SA1046|Simpang Gajah 9
+S|SA1047|Simpang Gajah 11
+S|SA1048|Lot 1770
+S|SA1049|Simpang Gajah 14 (Timur)
+S|SA1050|Simpang Gajah 15
+S|SA1011|Kg Kubu Gajah
+S|SA1012|Balairaya Kg Paya Jaras Hilir (Opp)
+S|SA1013|Rumah Lot 2876
+S|SA1014|Simpang FFM
+S|SA1015|U19 Tmn Sri Buloh
+S|SA631|Persimpangan Jln Kg Kubu Gajah
+S|SA632|Kem Paya Jaras
+S|SA633|Balairaya Kg Paya Jaras
+S|SA634|Kuarters JKR Unit Tentera
+S|SA635|Kuarters ATM Kem Paya Jaras
+S|SA636|SMK Bandar Baru Sg Buloh
+S|SA637|Kuarters Depot Simpanan Pertahanan (Opp)
+S|SA638|Bandar Baru Sungai Buloh
+S|SL573|Surau Zahidiah Jalan Kusta
+S|SL574|Klinik Kesihatan Sg. Buloh
+S|SL575|Makmal Kesihatan Awam Kebangsaan
+S|SL576|Taman Anjung Damai
+S|SL577|Lorong Melor. Kg Melayu
+S|SL578|Kg Sri Indah B (Timur)
+S|SL579|Persimpangan Sri Indah 9B (Opp)
+S|SL580|Simpang 4 Jln Kusta (Timur)
+S|SL581|Medan Selera Kaw. Industri Putra
+S|SL582|Persimpangan MP 2 (Opp)
+S|SL583|Surau Darul Ulum (Opp)
+S|SL584|Persimpangan MP 37 (Opp)
+S|SL585|Persimpangan MP 43 (Opp)
+S|SL608|Saujana Akasia (Opp)
+S|SL609|Taman Sri Putra
+S|SL610|Apartment Seri Mawar (Opp)
+S|SL611|Apartment Sri Putra Fasa 2
+S|SL612|Apartment Seri Mawar
+S|SL613|Komersial Sri Putra
+S|SL586|Komersial Saujana Akasia
+S|SL587|Apartment Impian Indah
+S|SL588|Taman Impian Indah
+S|SL589|Persimpangan MP 58
+S|SL590|Persimpangan MP 43
+S|SL591|Persimpangan MP 36
+S|SL592|Surau Darul Ulum
+S|SL593|Persimpangan MP 3
+S|SL594|Kawasan Perindustrian Putra
+S|SL595|Perindustrian BRP 9
+S|SL596|Persimpangan BRP 8/2
+S|SL597|Kompleks Kilang Daikin
+S|SL598|Taman Villa Putra
+S|SL599|Simpang 4 Jln Kusta (Barat)
+S|SL600|Persimpangan Sri Indah 9B
+S|SL601|Kg Sri Indah B (Barat)
+S|SL602|Lot 129 Kg Melayu (Opp)
+S|SL603|Taman Anjung Damai (Opp)
+S|SL604|Makmal Kesihatan Awam Kebangsaan (Opp)
+S|SL605|Klinik Kesihatan Sg. Buloh (Opp)
+S|SL606|Surau Zahidiah Jalan Kusta (Opp)
+S|SL607|Sek. Keb. Sg. Buloh
+S|PJ387|MRT Surian Pintu A
+S|PJ799|St Joseph's Institution
+S|PJ824|Tropicana Avenue
+S|PJ825|Menara Lien Hoe
+S|PJ826|Damansara Lagenda
+S|PJ881|LRT Damansara Idaman Pintu A
+S|PJ827|Idaman Villas
+S|PJ828|Taipan 1 (Opp)
+S|PJ829|Winchester
+S||Pusat Dagangan NZX (Opp)
+S|PJ671|LRT Lembah Subang
+S|PJ672|Pusat Dagangan NZX
+S|PJ673|Winchester (Opp)
+S|PJ400|Ara Permata
+S|PJ830|Balai Polis Ara Damansara
+S|PJ877|Maya Green Residence
+S|PJ680|H20 Residences (Opp)
+S|PJ401|Oasis Corporate Park
+S|PJ18|Oasis Ara Damansara
+S|PJ775|Lotus Ara Damansara
+S|PJ878|Ara Greens Residences
+S|PJ19|Ara Vista
+S|PJ832|Ara Putra (Opp)
+S|PJ20|Maisson Condo
+S|PJ833|Taipan 1
+S|PJ882|LRT Damansara Idaman Pintu A (Opp)
+S|PJ835|Damansara Lagenda (Opp)
+S|PJ511|Tropicana Golf Club
+S|PJ806|Tropicana Grande
+S|PJ807|Casa Tropicana
+S|PJ800|Sunway Sutera
+S|PJ808|Cita Damansara
+S|KL2359|MRT Tun Razak Exchange Pintu B
+S|KL267|Menara RHB (Opp)
+S|KL2546|Wisma Kebudayaan SGM
+S|KL268|Dorsett Residence KL
+S|KL1663|PPR Perkasa
+S|KL888|Institut Kemahiran Baitulmal
+S|KL2360|Flat Taman Maluri (Opp)
+S|KL2361|Petron Taman Maluri
+S|KL2362|Simpang Jalan Pria 1
+S|KL2363|Pertiwi Indah Condo (Opp)
+S|KL244|Simpang Jalan Wirawati 8
+S|KL245|Simpang Jalan Wirawati 5
+S|KL2364|I.K.M. KL
+S|KL258|Flat Desa Pandan Blok B2
+S|KL259|Flat Desa Pandan Blok B14
+S|KL2370|Komersial Desa Pandan (Timur)
+S|KL219|Apartment Desa Pandan Blok G2
+S|KL1839|Sek. Keb. Desa Pandan
+S|KL2371|Apartment Desa Pandan Blok J4
+S|KL2372|Kuarters Kerajaan Jln U-Thant (Opp)
+S|KL1842|G Village
+S|KL2373|Komersial Desa Pandan (Selatan)
+S|KL223|Flat Desa Pandan Blok B14 (Opp)
+S|KL239|Klinik Kesihatan Kg Pandan
+S|KL246|Pusat Perdagangan Kg. Pandan
+S|KL247|Kelab Royal Selangor
+S|KL248|Petronas Taman Maluri
+S|KL250|S.M.K. Aminuddin Baki (Selatan)
+S|KL887|Kompleks Belia & Sukan Kg. Pandan
+S|KL399|Bulatan Kg. Pandan
+S|KJ509|Gudang KTM
+S|KJ208|Shell (Opp)
+S|KJ209|Plaza Perabot (Opp)
+S|KJ461|Terminal Reko
+S|KJ211|Kg Sg Tangkas
+S|KJ212|Rest Umi
+S|KJ215|Rest Namera
+S|KJ932|Pintu Masuk UKM
+S|KJ216|Pintu Masuk UKM
+S|KJ217|Kolej Mas
+S|KJ219|Dewan Gemilang
+S|KJ220|Kolej Rahim Kajai
+S|KJ222|Tun Hussein Onn
+S|KJ223|Fakulti Sains. Sosial & Kemanusiaan. UKM
+S|KJ224|Pej Mahasiswa Anak. UKM
+S|KJ225|Perpustakaan TS Lanang
+S|KJ226|Fakulti Ekonomi & Pengurusan. UKM
+S|KJ227|Bgn Sains Kimia. UKM
+S|KJ228|Kolej Ungku Omar. UKM (Barat)
+S|KJ229|Pusat Kesihatan
+S|KJ242|Kajian Bahasa
+S|KJ243|Fakulti Kejuruteraan
+S|KJ232|Kolej Zaaba Blok C
+S|KJ230|Masjid
+S|KJ457|Pintu Utama UKM
+S|KJ727|Panggung Seni UKM
+S|KJ728|Pintu Belakang UKM
+S|KJ458|Kedai Tayar Dunlop
+S|KJ459|Rest Umi (Opp)
+S|KJ460|Kg Sg Tangkas
+S|KJ462|Plaza Perabot
+S|KJ463|Shell
+S|KJ470|Gudang KTM (Opp)
+S|KJ423|Simpang Pintu Masuk UKM
+S|KJ933|Wisma Unikeb
+S|KJ934|Almashoor
+S|KJ935|C Banner Print
+S|KJ936|Ria Tomyam
+S|KJ424|Klinik Bangi & Surgery (Opp)
+S|KJ937|Akademi Cukai
+S|KJ938|LHDN Bangi
+S|KJ681|Bangi Gateway (Opp)
+S|KJ939|Petronas Persiaran Pekeliling
+S|KJ514|Perumahan Teres Seksyen 16
+S|KJ517|Petronas Unikeb 1
+S|KJ940|Pasar Awam Seksyen 1
+S|KJ941|Padang Spg 1/9C
+S|KJ516|Petronas Seksyen 16 (Opp)
+S|KJ520|Perumahan Seksyen 6
+S|KJ255|Bangi Gateway Mall
+S|KJ945|LHDN Bangi (Opp)
+S|KJ946|KPTM Bangi
+S|KJ425|Kg Teras Jernang
+S|KJ948|Perumahan Teras Jernang
+S|KJ950|Kedai Seri Melati
+S|KJ952|Wisma Unikeb (Opp)
+S|PJ791|Taman Industri Sg Buloh (Timur)
+S|PJ350|Bestari De Kota (Selatan)
+S|PJ351|Bestari De Kota (Timur)
+S|PJ74|Perumahan Jln Nuri
+S|PJ78|Pangsapuri Kasia
+S|PJ79|Komersial Nuri 7A
+S|PJ779|Komersial Pekaka
+S|PJ801|Kasturi Idaman
+S|PJ802|S.M.K Seksyen 8 Kota Damansara (Opp)
+S|PJ820|Perumahan Pekaka 8/1B
+S|PJ821|Perumahan Pekaka 8/16
+S|PJ843|Surau Al-Ulum. Sek. 9
+S|PJ844|Perumahan Rimba Riang 9/4
+S|PJ879|Mahogany Residences
+S|PJ80|S.M.K Seksyen 10 Kota Damansara
+S|PJ880|Sunway D'Hill Residences
+S|PJ792|Komersial Sek 6 (Timur)
+S|PJ793|Surau Al-Falah Sek 6
+S|PJ103|Pangsapuri Tanjung Sek 6
+S|PJ104|Pangsapuri Cempaka Sek 6
+S|PJ106|Komersial Sek 6 (Barat)
+S|PJ658|Taman Industri Sg Buloh (Utara)
+S|PJ69|Pangsapuri Ixora
+S|SA655|Pekan Baru Subang
+S|SA656|Kg Melayu Subang (Selatan)
+S|SA657|Kg Baru Subang (Utara)
+S|SA658|Spg Jalan 2D. Kg Baru Subang
+S|SA753|Pusat Perdagangan Subang Permai
+S|SA714|Desa Subang Permai
+S|SA756|Denai Alam (Timur)
+S|SA757|E-Boulevard. Denai Alam
+S|SA1076|Tulip Residences
+S|SA1077|Petronas Bukit Subang U16
+S|SA759|Cendana Apartmen. Taman Bukit Subang
+S|SA761|Pangsapuri Teratai. Taman Bukit Subang
+S|SA762|Pangsapuri Melati. Taman Bukit Subang
+S|SA763|Taman Bukit Subang (Timur)
+S|SA764|Pangsapuri Lili. Taman Bukit Subang
+S|SA775|E-Boulevard. Denai Alam
+S|SA1078|Komersial Denai Alam (Timur)
+S|SA776|Denai Alam (Timur)
+S|SA750|Desa Subang Permai
+S|SA751|Pusat Perdagangan Subang Permai
+S|SA659|Econsave Pekan Subang (Opp)
+S|SA660|Kg Baru Subang (Utara)
+S|SA668|Kg Melayu Subang
+S|SA669|Pekan Baru Subang
+S|PJ858|MRT Sri Damansara Barat Pintu A
+S|PJ859|Ativo Plaza
+S|PJ39|Sri Damansara Courts
+S|PJ40|Masjid Al-Mukarramah
+S|PJ41|Perumahan Saga SD 8
+S|PJ645|Apartment Paradesa Tropika (Opp)
+S|PJ860|Meranti 13 Residence
+S|PJ647|SD Apartment 2
+S|PJ28|Pangsapuri Sri Meranti
+S|PJ31|Komersial Bandar Sri Damansara 12
+S|PJ861|Sri Bestari International School (Opp)
+S|PJ862|Margosa Residency
+S|PJ863|Komersial Bandar Sri Damansara
+S|PJ864|SD Apartment
+S|PJ865|Amanah Ikhtiar Malaysia
+S|PJ866|MRT Sri Damansara Sentral Pintu A
+S|PJ867|Perumahan Jati SD 4
+S|PJ640|Flat Sri Cemara (Opp)
+S|SL546|Apartment Aman Dua
+S|SL209|Taman Wangsa Permai
+S|SL616|Mas Kipark Damansara
+S|SL617|Komersial KIP
+S|SL618|Taman Perindustrian KIP
+S|SL619|Taman Perindustrian KIP 2
+S|SL620|Kawasan Perindustrian Togo
+S|PJ868|Pusat Dagangan Sri Damansara (Opp)
+S|PJ869|Perindustrian SD5
+S|PJ870|Komersial Jalan Emas SD 5
+S|KL551|Taman Bukit Maluri (Selatan)
+S|KL552|Komersial Taman Bukit Maluri
+S|KL553|SMK Taman Bukit Maluri (Timur)
+S|KL554|SMK Taman Bukit Maluri (Utara)
+S|KL556|Taman Bukit Maluri (Utara)
+S|KL557|Taman Bukit Maluri (Barat)
+S|KL558|SMKA KL (Opp)
+S|KL2425|Wisma Fiamma
+S|KL2426|Kepong Village Mall
+S|KL2427|Kaw. Pusat Bandar Manjalara Jln 11
+S|KL2428|Kaw. Pusat Bandar Manjalara
+S|KL512|Taman Menjalara (Utara)
+S|KL2429|Pusat Komuniti Menjalara
+S|KL514|Menara Menjalara
+S|KL2430|Villa Manja
+S|KL2431|TM Kepong Menjalara
+S|KL1552|Perumahan Menjalara 62B
+S|KL550|SK Menjalara
+S|PJ10|Komersial Angsana SD2
+S|PJ11|Perumahan Dagang SD2
+S|PJ871|Komersial Dagang SD2
+S|KL513|Perumahan Menjalara 62&62C (Opp)
+S|KL2432|Levenue
+S|KL2433|Waterfront Parkcity
+S|KL2434|Nadia Parkfront
+S|KL2435|Plaza Arkadia (Faraday)
+S|KL2436|Plaza Arkadia (Davidson)
+S|KL2487|The Breezeway
+S|KL2437|Southlake Terrace
+S|KL2438|Zenia Parkhome
+S|KL2439|The Westside Condo
+S|KL2440|Adora Parkcity
+S|KL2441|Levenue (Opp)
+S|KL509|Perumahan Menjalara 62 & 62C
+S|KL511|Sek. Men. Agama K.L
+S|KL1758|MRT Sri Damansara Timur
+S|SL541|BHP Desa Jaya
+S|SL4|Desa Jaya (Barat)
+S|SL5|Pusat Komuniti Taman Ehsan
+S|SL6|Taman Ehsan (Timur)
+S|SL7|Taman Ehsan (Selatan)
+S|SL621|Perindustrian Ehsan Jaya
+S|SL622|Bukit Desa Utama (Selatan)
+S|SL623|Sek. Keb. Desa Amanpuri
+S|SL624|Apartment Desa Satu
+S|SL1|Apartment Desa Dua
+S|SL2|Desa Aman Puri (Utara)
+S|SL545|Desa Aman Puri (Selatan)
+S|PJ16|Flat Sri Cemara
+S|PJ637|Perumahan Mahogani SD1/6
+S|PJ9|KAFA Integrasi Al Muhajirin (Opp)
+S|PJ638|S.K. Bandar Baru Sri Damansara (Opp)
+S|KL451|MRT Metro Prima Pintu A
+S|KL2458|Taman Usahawan Kepong
+S|KL2459|Residensi Kepongmas (Opp)
+S|SL522|Taman Daya
+S|SL16|FRIM
+S|SL634|Kuarters FRIM
+S|SL523|S.K. Selayang Utama
+S|SL635|Perumahan Selayang Utama 50
+S|SL516|Shell Taman Bidara
+S|SL17|Taman Bidara (Utara)
+S|SL18|Pangsapuri Merak (Opp)
+S|SL313|Casa Mila
+S|SL19|IPD Gombak
+S|SL636|Idaman Hills
+S|SL529|One Sierra
+S|SL281|Majlis Peperiksaan Malaysia
+S|SL282|Pej. JKR Daerah Gombak (Opp)
+S|SL283|Dataran Bandar Baru Selayang
+S|SL278|Majlis Peperiksaan Malaysia (Opp)
+S|SL530|One Sierra (Opp)
+S|SL637|Perdana Residence
+S|SL20|IPD Gombak (Opp)
+S|SL462|Casa Venicia (Opp)
+S|SL21|Pangsapuri Merak
+S|SL22|Taman Bidara (Utara)
+S|SL515|Surau Al-Firdaus Tmn Bidara
+S|SL638|Komersial Selayang Utama
+S|SL517|Taman Selayang (Barat)
+S|SL639|Paragon Utama
+S|SL518|Taman Kepong Indah
+S|KL2444|Taman Warisan FRIM
+S|KL1987|Apartment Hijau Ria
+S|KL2460|Residensi Kepongmas
+S|KL2454|Residensi Fortune Perdana
+S|KL2461|MRT Kepong Baru Pintu B
+S|KL490|Perumahan Jln Api Kiri 1
+S|KL491|Perumahan Jln Api Api
+S|KL2462|Perumahan Jln Bidara
+S|KL2463|Perumahan Jln Bangau
+S|KL2464|Persimpangan Jln Bubut
+S|KL822|Persimpangan Jln Pelanduk
+S|KL495|Komersial Jln Helang Belalang
+S|KL1642|Komersial Kepong Baru Tambahan
+S|KL2465|Taman Kepong Baru Tambahan
+S|KL2466|S.K Seri Kepong
+S|KL500|Taman Sri Sinar (Barat)
+S|KL501|Balai Polis Segambut
+S|KL1639|Pangsapuri Angsa
+S|KL547|S.K Taman Sri Sinar
+S|KL548|Plaza Sinar
+S|KL2467|Kondominium Mulberi
+S|KL1561|Kaw. Industri Kepong Baru
+S|KL1717|Perumahan Jln Helang (Timur)
+S|KL2468|Perumahan Jln Helang (Barat)
+S|KL2469|Perumahan Jln Beberek
+S|KL2470|Perumahan Pers Mergastua
+S|KL492|Perumahan Jln Antoi Kiri 1
+S|KL488|Perumahan Jln Antoi Kiri
+S|KL2475|MRT Jinjang Pintu B
+S|KL481|Komersial Kepong Usaha
+S|KL2476|TSI Business Industrial Park
+S|KL2477|Kaw. Perusahaan Kepong
+S|KL1879|Taman Pusat Kepong
+S|KL1877|Taman Sri Segambut
+S|KL1041|Komersial Sri Segambut
+S|KL1042|Taman Sri Segambut (Selatan)
+S|KL1043|Masjid Al-Qurtubi
+S|KL2478|SRA Al-Qurtubi (Opp)
+S|KL802|Mariamman Temple (Opp)
+S|KL2479|Taman Pusat Kepong (Selatan)
+S|KL2480|Taman Pusat Kepong (Utara)
+S|KL2481|Depoh Bas MRT Jinjang
+S|PJ847|MRT Damansara Damai Pintu B
+S|PJ848|Komersial Saujana Damansara
+S|PJ849|Seasons Square
+S|PJ62|Apt Lestari (Opp)
+S|PJ784|Prima Damansara
+S|PJ850|The Zizz
+S|PJ49|Apt Lestari
+S|PJ50|Plaza Park Avenue
+S|PJ851|Apartment Saujana
+S|PJ852|Desa Riang
+S|PJ853|Sutera Square
+S|PJ854|JAKOA Damansara Damai
+S|PJ855|Apartment Indah
+S|PJ52|Apt Idaman
+S|PJ53|Apt Impian
+S|PJ54|Apt Permai
+S|PJ55|Residensi Suasana Damai (Opp)
+S|PJ856|Terminal Bas Wan's Central
+S|PJ857|Komersial Saujana Damansara (Opp)
+S|KL607|MRT Sentul Barat Pintu C
+S|KL2496|The Tamarind (Opp)
+S|KL1591|Perumahan Awam Seri Negeri Sembilan
+S|KL648|LRT Sentul Timur
+S|KL1593|Sky Meridien (Opp)
+S|KL2062|S.R.A Ibnu Hajar Al-Asqalani
+S|KL2497|Taman Dato Senu (Selatan)
+S|KL2498|Taman Dato Senu
+S|KL2499|Sky Awani 5 Residence
+S|KL1005|Padang Taman Dato Senu
+S|KL1007|Komersial Dato Senu
+S|KL1009|Masjid Raudhatul Muttaqin
+S|KL649|Pangsapuri Blok 83 B.B.S (Opp)
+S|KL2058|Pangsapuri Blok 77 B.B.S (Opp)
+S|KL650|SMK Bandar Baru Sentul
+S|KL651|UTC Sentul (Opp)
+S|KL2500|Masjid Amru Ibn Al'as B.B.S
+S|KL652|Institut Latihan MAKPEM
+S|KL663|LRT Sentul
+S|KL1595|Pangsapuri Blok 57 (Opp)
+S|KL2065|Capers Sentul
+S|KL2501|The Saffron Sentul
+S|KL1580|MRT Sentul Barat Pintu B
+S|KL580|Rivercity 3rd Mile
+S|KL605|Taman Million
+S|KL606|Riverwalk Village (Opp)
+S|SP398|MRT Cyberjaya Utara
+S|SP405|Skypark Cyberjaya
+S|SP399|MKN Embassy Techzone (Opp)
+S|SP344|Kolej iCOOP
+S|SP343|Masjid Fisabilillah (Opp)
+S|SP18|MMU Entrance A
+S|SP400|McD Edusphere
+S|SP401|Lakefront Villa (Opp)
+S|SP402|Lakepoint Residence
+S|SP431|SJK(C) Union
+S|SP403|Mutiara Ville Residence
+S|SP380B|Gem In Mall
+S|SP79|SK Cyberjaya 1
+S|SP80|SMK Cyberjaya
+S|SP404|Cyberia Crescent 1
+S|SP406|Cristal Serin Residence
+S|SP407|Serin Residency
+S|SP408|Wisma Mustapha Kamal (Opp)
+S|SP66|D'Melor Residence (Opp)
+S|SP340|MMU Entrance B (Opp)
+S|SP78|Cyberia Smart Homes (Opp)
+S|SP83|The Arc Cyberjaya
+S|SP409|University Of Cyberjaya
+S|SP19|Majlis Perbandaran Sepang
+S|SP342|Masjid Fisabilillah
+S|SP345|Telekom Malaysia (1)
+S|SP437B|Kompleks TM Cyberjaya
+S|SP410|Radius
+S|SP30|MKN Embassy Techzone
+S|SP411|Skypark Cyberjaya (Opp)
+S|SP398B|MRT Cyberjaya Utara
+S|SP29|Limkokwing University (Barat)
+S|SP412|DXN Cyberville
+S|SP399B|MKN Embassy Techzone (Opp)
+S|SP437|Kompleks TM Cyberjaya
+S|SP346|Kolej Unikop (Barat)
+S|SP24|Wisma Lestari Emkay (Opp)
+S|SP25|Glomac Cyberjaya (Barat)
+S|SP73|Quill 3
+S|SP75|Cyberjaya Transport Terminal
+S|SP78B|Cyberia Smart Homes (Opp)
+S|SP377|Tamarind Square
+S|SP378|Autoville Cyberjaya
+S|SP413|Taman Pinggiran Cyber
+S|SP379|Hospital Cyberjaya
+S|SP380|Gem In Mall
+S|SP85|Cyberia Smart Homes
+S|SP438|MMU
+S|SP86|MMU Entrance B
+S|SP439|Malakat Mall
+S|SP20|D'Pulze
+S|SP21|Quill 2
+S|SP22|Quill 18
+S|SP23|Wisma Lestari Emkay
+S|SP397|Kolej iCOOP (Timur)
+S|SP30B|MKN Embassy Techzone
+S|SP432|DXN Cyberville (Opp)
+S|SP32B|Limkokwing University (Opp)
+S|SP414|MRT Cyberjaya City Centre
+S|SP415|NTT MSC
+S|SP34|Coplace 13
+S|SP51|Cottage Walk
+S|SP52|Tech Mahindra
+S|SP418|Bomba Cyberjaya (Barat)
+S|SP59|Ibu Pejabat LHDN Malaysia
+S|SP416|DXC Technology
+S|SP417|Kenwingston Business Centre
+S|SP435|Sejati Lakeside (Opp)
+S|SP419|Masjid Cyberjaya 10
+S|SP436|Aspire Residence
+S|SP420|Setia Safiro
+S|SP434|Sejati Lakeside
+S|SP421|Mulia Residences
+S|SP423|Kompleks Kediaman Kakitangan Awam Cyberjaya
+S|SP424|Apartment Prima One
+S|SP56|Magic Centre
+S|SP422|Prima 9
+S|SP68|Mercu MQA
+S|SP425|Cybersquare
+S|SP69|Prima Avenue
+S|SP27|Glomac Cyberjaya (Timur)
+S|SP410B|Radius
+S|SP30C|MKN Embassy Techzone
+S|SP432B|DXN Cyberville (Opp)
+S|SP414B|MRT Cyberjaya City Centre
+S|SP426|Kanvas
+S|SP395|Primera Suite
+S|SP72|JPJ Bah. Teknologi Digital
+S|SP73B|Quill 3
+S|SP75B|Cyberjaya Transport Terminal
+S|SP427|Plaza Crystalville
+S|SP63|Komersial Neo Cyber
+S|SP433|The Domain @ Neo Cyber
+S|SP60|Ibu Pejabat LHDN (Barat)
+S|SP55|Balai Polis Cyberjaya
+S|SP56B|Magic Centre
+S|SP57|Bomba Cyberjaya
+S|SP42|Sekolah Seri Puteri
+S|SP43|Perdana Lakeview West
+S|SP44|Perdana Lakeview East
+S|SP45|Cyberview Garden Villa
+S|SP46|Shaftsbury Square
+S|SP49|Century Square
+S|SP50|MDEC
+S|SP27B|Glomac Cyberjaya (Timur)
+S|SP428|NTT MSC (Opp)
+S|SP28|Limkokwing University
+S|SP429|Garden Plaza
+S|SP430|Cassia Garden Residence
+S|SP33|Limkokwing University (Timur)
+S|PPJ254|MRT Putrajaya Sentral
+S|PPJ88|Apartment Putra Harmoni (Selatan)
+S|PPJ89|Pangsapuri Putra Harmoni P9
+S|PPJ151|Perumahan P9 Fasa 11
+S|PPJ157|Perumahan P9 Fasa 8 (Utara)
+S|PPJ158|Perumahan P9 Fasa 8 (Selatan)
+S|PPJ159|Perumahan P9 Fasa 7
+S|PPJ169|MACC (Opp)
+S|PPJ347|Suasana PjH
+S|PPJ348|Presint 2 (Selatan)
+S|PPJ181|Kompleks KPDNHEP
+S|PPJ183|SK Putrajaya Presint 18 (Opp)
+S|PPJ278|Wisma Putra 2 (Utara)
+S|PPJ280|Hentian Wisma Putra
+S|PPJ281|Wisma Putra 2 (Selatan)
+S|PPJ184|Kompleks Taman Warisan
+S|PPJ227|SK Putrajaya Presint 16 (2)
+S|PPJ229|Komersial Presint 16
+S|PPJ230|Presint 16E Residence
+S|PPJ231|Surau Ar-Rahman Presint 16 (Opp)
+S|PPJ232|D'Mutiara Residence
+S|PPJ233|PPAM Saderi
+S|PPJ234|Alamanda (Selatan)
+S|PPJ276|Kompleks Parcel E (Utara)
+S|PPJ187|Kompleks Parcel E (Barat)
+S|PPJ188|Dataran Pahlawan
+S|PPJ189|Kompleks Kerajaan Parcel D
+S|PPJ236|Kompleks Taman Warisan
+S|PPJ349|SK Putrajaya Presint 18
+S|PPJ180|Menara KPDN
+S|PPJ244|Monumen Milenium (Selatan)
+S|PPJ245|Jambatan Seri Wawasan P2
+S|PPJ85|MACC
+S|PPJ160|Perumahan P9 Fasa 7
+S|PPJ161|Perumahan P9 Fasa 8 (Selatan)
+S|PPJ162|Perumahan P9 Fasa 8 (Utara)
+S|PPJ163|Perumahan P9 Fasa 10
+S|PPJ167|SK Putrajaya Presint 9 (2)
+S|PPJ168|Cenderawasih P9A
+S|SJ884|MRT Putra Permai Pintu A
+S|SJ883|Pusat Bandar Putra Permai (Opp)
+S|SJ866|Taman Kota Perdana (Timur)
+S|SJ867|Taman Kota Perdana (Utara)
+S|SJ868|Taman Kota Perdana (Barat)
+S|SJ869|Taman Kota Perdana 3
+S|SJ870|Perumahan LEP 1/4
+S|SJ871|Paragon 202
+S|SJ872|Paragon 3 Condo
+S|SJ873|Pangsapuri Seri Angsana
+S|SJ874|Taman LEP 7
+S|SJ875|Surau Al-Mustaqim LEP 7
+S|SJ876|Surau Sabas LEP 4
+S|SJ877|Perumahan LEP 4/15
+S|SJ878|Taman LEP 5 (Selatan)
+S|SJ879|Perumahan LEP 1/11
+S|SJ880|Perumahan LEP 3
+S|SJ881|Taman Kota Perdana 3 (Opp)
+S|SJ865|MRT Putra Permai Pintu B
+S|SJ1|MRT Serdang Raya Utara Pintu A
+S|SJ758|Pusat Hemodialisis Serdang Raya
+S|SJ759|Perindustrian Serdang Raya 7
+S|SJ760|Perindustrian Bukit Serdang (Barat)
+S|SJ761|Megaria Apartment
+S|SJ762|32 Avenue Bukit Serdang
+S|SJ763|Perumahan BS 9
+S|SJ764|Apartment Vista Serdang (Opp)
+S|SJ765|Perumahan BS 11
+S|SJ766|Pangsapuri Orkid (Opp)
+S|SJ767|Villa Park Condominium
+S|SJ768|The Sanderson
+S|SJ769|Laman Serdang
+S|SJ770|Perumahan Bukit Serdang 10
+S|SJ771|Apartment Vista Serdang
+S|SJ772|Perumahan BS 10
+S|SJ773|Komersial BS 10
+S|SJ774|Perindustrian Bukit Serdang (Timur)
+S|SJ775|Flat Bukit Serdang
+S|SJ776|SR Court Apartment
+S|KL1218|MRT Kuchai
+S|KL1262|ILP Kuala Lumpur (Opp)
+S|KL1263|SK Seri Setia (Opp)
+S|KL1264|SMK Seri Sentosa (Opp)
+S|KL2534|Taman Lian Hoe (Opp)
+S|KL1266|Taman Goodwood
+S|KL1277|Scott Garden
+S|KL1185|Balai Bomba Taman Desa
+S|KL1201|Pangsapuri Teratak Muhibbah
+S|KL1534|Danau Idaman Condo
+S|KL2521|Danau Permai Condo
+S|KL2522|Danau Villa
+S|KL1194|SMK Desa Perdana (Opp)
+S|KL1195|Changkat Desa
+S|KL1196|Taman Bukit Desa (Selatan)
+S|KL1197|Desarina Condo
+S|KL1198|Wisma TM Taman Desa
+S|KL1199|Faber Heights (Opp)
+S|KL1200|Perumahan Taman Desa
+S|KL2520|Casa Desa
+S|KL1210|Taman Desa Medical Centre
+S|KL1750|Scott Garden (Opp)
+S|KL1212|Pasar Batu 41/2 Jln Klang Lama
+S|KL1213|SJK(C) Choong Wen
+S|KL1214|Taman Lien Hoe
+S|KL1215|SMK Seri Sentosa
+S|KL1216|SK Seri Setia
+S|KL1217|ILP Kuala Lumpur
+S|KL1220|Komersial Kuchai Maju 14
+S|KL1221|Sri Desa Condominium (Opp)
+S|KL1222|Kuchai Business Park
+S|KL1223|Flat Taman Gembira
+S|KL2525|Perumahan Jiran
+S|KL2526|Apartment One Mesraria
+S|KL1243|SK Seri Mega
+S|KL1245|Taman Yarl (Timur)
+S|KL1246|Taman OUG (Barat)
+S|KL2527|Persimpangan Hujan Emas 5
+S|KL2150|Perumahan Hujan Emas
+S|KL2528|Perumahan Manisan
+S|KL1240|Zon P1. BBSP
+S|KL1742|Zon N. BBSP (Utara)
+S|KL1241|Pusat Penjaja Taman Gembira
+S|KL2529|Taman Serangkai
+S|KL1230|Seri Gembira Avenue
+S|KL2530|Gembira Residen
+S|KL1258|The Riyang Happy Garden
+S|KL1259|Selesa Apartment
+S|KL1260|Sri Desa Condominium
+S|KL1261|Kuchai Dynasty Centre
+S|KL789|Plaza Sg Besi
+S|KL2531|Residensi Vyne
+S|KL1812|Midfields Square
+S|KL1813|Taman Salak Jaya (Opp)
+S|KL2532|Midfields 2 Condo
+S|KL2533|Midfields Square
+S|KL794|Komersial Taman Sg Besi
+S|KL761|Klinik Kesihatan Salak Selatan
+S|KL1739|Dewan Kg Baru Salak Selatan
+S|KL1734|Kg Baru Salak Selatan (Tengah)
+S|KL1735|Pasar & Pusat Penjaja Salak Selatan
+S|KL1736|Kg Baru Salak Selatan (Timur)
+S|KL1493|Kg Baru Salak Selatan (Selatan)
+S|KL1492|Desa Petaling (Utara)
+S|KL762|Vantage Point (Opp)
+S|KL763|Megan Salak Park (Opp)
+S|KL2535|Plaza Prima
+S|KL1267|Taman Skyline
+S|KL1268|Pearl Suria
+S|KL1269|Kompleks Bandar OUG
+S|KL1250|Plaza OUG
+S|KL2536|Taman United
+S|KL1251|Taman Gembira (Selatan)
+S|KL1252|Taman Gembira (Utara)
+S|KL1254|Taman Continental (Tengah)
+S|KL1531|Taman Continental (Utara)
+S|SJ604|MRT Taman Equine Pintu B
+S|SJ205|AEON Mall Taman Equine
+S|SJ208|Komersial LP 2A
+S|SJ214|Komersial Putra Permai 1A
+S|SJ839|Pangsapuri Sri Indah Blok 11
+S|SJ840|Apartment Lestari Perdana 7
+S|SJ841|Kinrara Uptown LP 7
+S|SJ842|Lestari Perdana 8
+S|SJ843|Pangsapuri Casa Riana
+S|SJ702|Taman Puncak Jalil PUJ 5
+S|SJ844|Perumahan PUJ 5
+S|SJ845|Perumahan PUJ 6 (Barat)
+S|SJ846|Perumahan PUJ 6 (Timur)
+S|SJ847|SMK Bandar Puncak Jalil
+S|SJ848|Perumahan PUJ 7/8
+S|SJ849|Perumahan PUJ 7/2
+S|SJ892|Perumahan Bandar Kinrara 7
+S|KL2556|Impiana Sky Residensi (Opp)
+S|KL2016|Pangsapuri LTAT
+S|KL2557|Condominium Akasia Bukit Jalil
+S|KL2558|Residensi Bukit Jalil
+S|KL2559|Residensi Aman Bukit Jalil
+S|KL2560|Residensi Bintang Bukit Jalil
+S|KL2561|Paragon Heights (Opp)
+S|KL2012|PPR Pinggiran Bukit Jalil
+S|KL2014|Apartment Seri Ceria
+S|KL2015|PPR Pinggiran Bukit Jalil
+S|KL2562|Paragon Heights
+S|KL2563|LTAT PPAM Pahlawan
+S|KL2564|Impiana Sky Residensi
+S|SJ850|Emerald Height PUJ 9 (Opp)
+S|SJ851|Pangsapuri Mayang
+S|SJ852|Surau Nurul Iman PUJ 9
+S|SJ853|Perumahan PUJ 9/1
+S|SJ854|Perumahan PUJ 2
+S|SJ855|Komersial PUJ 3 (Utara)
+S|SJ856|Komersial PUJ 3 (Barat)
+S|SJ703|Taman Puncak Jalil
+S|SJ857|Perumahan PUJ 2
+S|SJ858|SJKC Bukit Serdang
+S|SJ859|Lestari Mansions LP 6
+S|SJ860|Lestari Perdana 5
+S|SJ861|Komersial LP 3
+S|SJ862|Perumahan LP 2
+S|SJ863|Villa Perdana
+S|SJ864|Pusat Bandar Putra Permai
+S|SJ794|MRT UPM Pintu A
+S|SJ891|Fakulti Bioteknologi
+S|SJ151|Fakulti Pengajian Alam Sekitar
+S|SJ153|Central Parking UPM
+S|SJ154|Dewan Kompleks Akademik Pusat
+S|SJ824|Kolej Canselor
+S|SJ825|Kolej Tun Dr Ismail
+S|SJ161|Pusat Kesihatan Universiti
+S|SJ162|Kolej Tiga Belas
+S|SJ163|Kolej Serumpun Foodcourt
+S|SJ826|MTDC
+S|SJ827|Dewan Bankuet UPM
+S|SJ828|Farm Fresh @ UPM
+S|SJ829|Astana Putra UPM
+S|SJ882|Kafeteria Fakulti Pertanian
+S|SJ830|Fakulti Pertanian
+S|KJ983|De Centrum Mall/IUKL
+S|KJ984|UNITEN
+S|SJ831|Pusat Sukan UPM
+S|SJ164|Kolej 14
+S|SJ832|Institut Biosains
+S|SJ144|Fakulti Bahasa Moden & Komunikasi
+S|SJ155|Fakulti Sains Komputer & Teknologi Maklumat
+S|SJ159|Fakulti Sains
+S|SJ160|Perpustakaan Sultan Abdul Samad
+S|SJ186|S.K. Taman Universiti
+S|SJ795|S.R.A. Taman Universiti Indah
+S|SJ796|Persimpangan Indah 1/15
+S|SJ797|Apartment Excelsa
+S|SJ798|Perumahan Indah 1/3
+S|SJ188|Taman Universiti Indah (Timur)
+S|SJ799|Olive Hill Business Park
+S|SJ800|Pangsapuri Seri Pinang
+S|SJ801|Persimpangan BS 6/16 (Opp)
+S|SJ802|Persimpangan BS 6/9
+S|SJ803|Flat Taman Bukit Serdang
+S|SJ804|Perumahan Bukit Serdang 5
+S|SJ805|Sports Arena Bukit Serdang
+S|SJ806|Aman Heights Condominium
+S|SJ807|Cahaya Villa
+S|SJ808|Perumahan Bukit Serdang 5
+S|SJ809|Persimpangan BS 5/2
+S|SJ810|Komersial Taman Bukit Serdang
+S|SJ811|Persimpangan BS 6/9
+S|SJ812|Persimpangan BS 6/16
+S|SJ813|Pangsapuri Seri Pinang (Opp)
+S|SJ814|Pusat Perdagangan Seri Kembangan
+S|SJ815|Kuil Sri Maha Kaliamman
+S|SJ816|Komersial Serdang Jaya
+S|SJ817|Univ360 Place
+S|SJ818|Kawasan Industri Sri Serdang
+S|SJ819|Taman Sri Serdang Fasa IV
+S|SJ820|Fakulti Kejuruteraan Pintu A
+S|SJ171|Kolej Kediaman 11 UPM
+S|SJ120|SK Sri Serdang (Opp)
+S|SJ124|SMK Seri Indah (Opp)
+S|SJ123|Komersial Taman Sri Serdang
+S|SJ111|SMK Seri Serdang (Opp)
+S|SJ112|Tasik Seri Serdang (Opp)
+S|SJ821|Perumahan Sri Serdang Jln 18/11
+S|SJ822|Flat Sri Serdang Blok 4 (Flat Ikan)
+S|SJ823|KAFA Integrasi Manbaul 'Ulum
+S|KL2199|MRT Chan Sow Lin Pintu A
+S|KL2502|Percetakan Nasional (Barat)
+S|KL2512|Southgate Commercial Centre
+S|KL2206|Perindustrian Chan Sow Lin (Tengah)
+S|KL809|Percetakan Nasional
+S|KL2207|LRT Chan Sow Lin
+S|KL2503|Balai Polis Pudu
+S|KL1770|Balai Bomba Pudu
+S|KL2504|LRT Pudu (Opp)
+S|KL2216|SJK(T) Jalan San Peng
+S|KL2505|Kenanga Point Condominium
+S|KL2542|Komersial Kenanga
+S|KL2506|Balai Bomba Hang Tuah
+S|KL2507|Klinik Komuniti Hang Tuah
+S|KL1780|Perumahan Awam DBKL
+S|KL2508|Sub Stor Jab. Kesihatan DBKL
+S|KL2232|Balai Polis Kenanga
+S|KL2509|LRT Pudu
+S|KL1768|Komersial Pudu
+S|KL2200|Percetakan Nasional (Opp)
+S|KL2201|Perindustrian Chan Sow Lin (Tengah)
+S|KL2202|Kawasan Perindustrian Chan Sow Lin
+S|KL805|Perindustrian Chan Sow Lin (Utara)
+S|KL2513|Damai Residence
+S|KL811|Kawasan Perindustrian Salak Selatan
+S|KL1789|Razak Mansion (Opp)
+S|KL2514|Razak Mansion
+S|KL2549|Razak City Residences (Block A)
+S|KL1815|Kawasan Perindustrian Salak Selatan
+S|KL2515|Komersial Batu 3 1/2 Sg Besi
+S|KL2516|Kawasan Perindustrian Trisegi
+S|KL2517|The China Press
+S|KL2518|Wisma Trax
+S|KL807|Perindustrian Chan Sow Lin (Selatan)
+S|KL2205|Kawasan Perindustrian Chan Sow Lin
+S|KL2537|MRT Taman Naga Emas
+S|KL2551|8th & Stellar
+S|KL2538|Flat Salak South
+S|KL1528|Taman Salak Selatan (Timur)
+S|KL1529|Apartment Villa Mewah
+S|KL1530|Taman Salak Selatan (Selatan)
+S|KL2539|Canaan Church
+S|KL1308|Sri Petaling (Timur)
+S|KL1310|Endah Ria Condo
+S|KL1311|Endah Promenade Condo
+S|KL1312|Endah Parade
+S|KL1324|Komersial Bandar Baru Sri Petaling (Opp)
+S|KL2030|8 Petaling Condo
+S|KL1327|SMK Bandar Baru Seri Petaling
+S|KL1328|Bandar Baru Sri Petaling (Barat)
+S|KL1300|SMK Seri Saujana
+S|KL2540|Perumahan Zone N 149K (Utara)
+S|KL1301|Perumahan Zone N 149K (Selatan)
+S|KL1302|Perumahan 149J (Opp)
+S|KL1303|Komersial Radin Anum
+S|KL2541|Perumahan Merah Silu
+S|KL783|MRT Sungai Besi Pintu A
+S|KL784|Pangsapuri Permai
+S|KL785|Taman Castlefield (Utara)
+S|KL786|Taman Castlefield
+S|KL787|Pusat Industri Capital
+S|KL795|Komersial Taman Salak Selatan
+S|KL2550|Central Residences
+S|KL777|Kg. Malaysia Tambahan
+S|KL779|Terminal Bersepadu Selatan (TBS)
+S|KL780|Taman Castlefield (Selatan)
+S|KL781|MRT/LRT Sungai Besi
+S|KL2543|S.R.A Al-Syakirin (Opp)
+S|KL144|Flat Desa Tasik Fasa 6A (Blok 2)
+S|KL145|Apartment Desa Tasik Fasa 1A
+S|KL146|Komersial Desa Tasik (Utara)
+S|KL147|Perumahan Tasik Selatan 16
+S|KL148|Residensi Sateria
+S|KL2003|Tasik Heights Apartment (Opp)
+S|KL2588|PSV 2 Residences
+S|KL2544|Komersial Bandar Tasik Selatan
+S|KL670|S.K Desa Tasik
+S|KL139|Komersial Desa Tasik (Selatan)
+S|KL140|Perumahan PDRM Desa Tasik (Pintu 2)
+S|KL141|Perumahan PDRM Desa Tasik (Pintu 1)
+S|KL142|Bomba Sg. Besi
+S|SJ786|MRT Serdang Jaya Pintu A
+S|SJ624|Kg. Baru Seri Kembangan
+S|SJ177|Pasar Seri Kembangan
+S|SJ101|South City Plaza (Selatan)
+S|SJ640|The Mines
+S|SJ787|Komersial Taman Sg. Besi Indah
+S|SJ89|Flat Lama Sungai Besi Indah (Opp)
+S|SJ788|Perumahan SB Indah 1 (Opp)
+S|SJ789|Pusat Komuniti Rakyat (JKP Zon 24)
+S|KJ975|Pangsapuri Cempaka
+S|KJ390|Komersial Bukit Belimbing
+S|KJ978|Komersial Bukit Belimbing (Barat)
+S|KJ392|Taman Bukit Belimbing (Utara)
+S|KJ979|Pangsapuri Juara Suria
+S|KJ980|Cloudtree Residence
+S|KJ981|Perumahan Juara Jaya
+S|KJ410|Perumahan Bukit Belimbing
+S|KJ982|Komersial Bukit Belimbing (Timur)
+S|KJ976|Flat Tmn Harmoni Indah
+S|KJ672|Taman Taming Jaya
+S|KJ700|Shell Taming Jaya
+S|KJ701|Juta Mines Condominium
+S|SJ597|S.K. Taman Sg Besi Indah
+S|SJ598|The Mines (Opp)
+S|SJ790|Klinik Kesihatan Sri Kembangan
+S|SJ791|Taman Muhibbah (Selatan)
+S|SJ792|Flat Taman Muhibbah Blok A
+S|SJ793|Taman Muhibbah (Utara)
+S|SJ108|South City Plaza (Opp)
+S|PPJ83|Menara PjH
+S|PPJ49|Kementerian Kewangan
+S|PPJ50|Perbendaharaan 2 (Selatan)
+S|PPJ51|Lembaga Pembiayaan Perumahan (Selatan)
+S|PPJ52|Menara Usahawan
+S|PPJ53|Istana Kehakiman (Utara)
+S|PPJ54|Istana Kehakiman (Selatan)
+S|PPJ55|Kementerian Belia & Sukan
+S|PPJ376|Galeria PjH
+S|PPJ56|Motocross Circuit (Timur)
+S|PJ33|Kementerian Pembangunan Luar Bandar
+S|PPJ34|Dataran Gemilang
+S|PPJ35|Kementerian Wanita & Masyarakat
+S|PPJ5|Presint 5 (Barat)
+S|PPJ385|Heriot-Watt University
+S|PPJ327|Presint 5 (Barat)
+S|PPJ36|Kementerian Wanita & Masyarakat
+S|PPJ37|Dataran Gemilang
+S|PPJ38|Kementerian Pembangunan Luar Bandar (Opp)
+S|PPJ39|Motocross Circuit
+S|PPJ40|Galeria PjH
+S|PPJ41|Kementerian Pertanian
+S|PPJ42|Perbadanan Putrajaya (Selatan)
+S|PPJ43|Perbadanan Putrajaya (Utara)
+S|PPJ44|Jabatan Pendaftaran Negara
+S|PPJ45|Lembaga Pembiayaan Perumahan (Utara)
+S|PPJ46|Perbendaharaan 2 (Utara)
+S|PPJ47|Menara PERKESO
+S|PPJ57|Menara PERKESO (Barat)
+S|SJ603|Puchong Utama 1 (Presint10)
+S|SJ623|Flat Puchong Indah
+S|SJ302|Masjid Puchong Perdana (Opp)
+S|SJ267|LRT Puchong Perdana
+S|SJ885|Vista Millennium
+S|SJ886|Perumahan Tasik Prima 3
+S|SJ887|Lakeview Homes
+S|SJ888|Lakehaven Homes
+S|SJ889|Pangsapuri Seri Pelangi
+S|SJ890|Puchong Utama Court 2
+S|SJ252|Taman Puchong Utama Court 2
+S|SJ255|Taman Puchong Utama 10 (Barat)
+S|SJ256|SK Puchong Utama 1
+S|SJ259|Taman Puchong Utama 12
+S|SJ237|Terminal Puchong Utama
+S|SJ602|Bandar Bukit Puchong BP1
+S|SJ175|Klinik Kesihatan/Taman Muhibbah
+S|SJ599|Taman Sg Besi Indah (Selatan)
+S|KJ670|Wisma Tanjung Balai (Opp)
+S|KJ671|Taman Bukit Belimbing
+S|KJ697|Jejantas Kg Baru Balakong
+S|KJ740|Taman Bukit Belimbing (Opp)
+S|SJ107|Klinik Kerajaan Seri Kembangan
+S|SL100|Selayang Mall
+S|SL513|Taman Selayang Jaya
+S|SL514|Taman Selayang Jaya (Barat)
+S|SL98|SK Selayang Jaya
+S|SL92|Taman Selayang Jaya (Timur)
+S|SL93|Taman Seri Melati
+S|KL420|Dewan Desa Bakti (Opp)
+S|KL696|Flat Taman Wilayah Selayang
+S|KL697|Masjid Al-Zakirin (Opp)
+S|KL698|Pangsapuri Taman Sri Murni (Selatan)
+S|KL699|Pangsapuri Taman Sri Murni (Timur)
+S|KL2579|99 Wonderland Park
+S|KL2580|Pasar Borong KL
+S|KL2581|Lakepark Residence
+S|KL700|Pangsapuri Taman Sri Murni
+S|KL701|Pangsapuri Taman Sri Murni (Selatan)
+S|KL702|Masjid Al-Zakirin
+S|KL703|Flat Taman Wilayah Selayang
+S|KL704|Dewan Desa Bakti
+S|SL95|Taman Seri Melati
+S|SL96|Taman Selayang Jaya (Timur)
+S|SL97|SK Selayang Jaya (Opp)
+S|SL510|Taman Selayang Jaya
+S|KL1846|Taman Intan Baiduri (Barat)
+S|KL1851|Flat Taman Intan Baiduri
+S|KL1852|SMK St Mary KL
+S|KL1853|Padang Taman Intan Baiduri
+S|SL511|Selayang Mall (Opp)
+S|KL2582|Selayang Mall Smart Stop (Opp)
+S|KL475|MRT Sri Delima Pintu C
+S|KL2568|Lakeville Residence
+S|KL2569|Lakecity Gallery
+S|KL2570|PPR Taman Wahyu
+S|KL2571|Sri Utara Kipark
+S|KL2572|99 Residence
+S|KL2573|Lotus Selayang
+S|KL2574|Ecosky Residence
+S|KL2575|Baron Residence (Opp)
+S|KL2576|Aradia Residence (Opp)
+S|KL2577|Komersial Taman Wahyu
+S|KL2578|Perumahan Sibu
+S|SL640|Perindustrian Kg Jaya 1
+S|SL641|Perindustrian Kg Jaya 3
+S|SL642|Komersial Kg Jaya
+S|SL643|SK Bukit Rahman Putra
+S|SL644|Pinggiran Rahman Putra
+S|SL645|Taman Masgenuine
+S|SL332|Surau Kg Setia Kuang
+S|SL333|Taman Tasik Biru
+S|SL334|Kg Melayu Kundang
+S|SL335|Dewan Kg Melayu Kundang
+S|SL320|SK Seri Kundang
+S|SL321|Taman Rahmat Jaya Kundang
+S|SL322|Kundang Lakes Country Club
+S|SL646|Surau Kg Baru Kundang
+S|SL402|Pasar Kg Baru Kundang
+S|SL647|Perumahan Kundang Jaya 1A
+S|SL648|Scientex Kundang Jaya
+S|SL649|Perumahan Kundang Jaya
+S|SL650|Azalea Homes Kundang Jaya
+S|SL651|Funpark Gamuda Luge
+S|SL652|Pangsapuri PKNS Kuang
+S|SL653|Taman Kuang Raya
+S|SL654|Dewan Serbaguna Kuang (Opp)
+S|SL655|Kg Batu 20 Kuang
+S|SL656|Kampung Gombak
+S|SL657|Kampung Gombak Batu 19
+S|SL658|Kampung Gombak Kuang
+S|SL659|SRA Kuang (Opp)
+S|SL660|Komersial Masgenuine Square
+S|SL661|Pinggiran Rahman Putra
+S|SL662|SK Bukit Rahman Putra (Opp)
+S|SL663|Komersial BRP 7
+S|SL664|Komersial Kg Jaya (Opp)
+S|SL665|Perindustrian Kg Jaya 4
+S|SL666|Perindustrian Kg Jaya 2
+S|SL187|Pinewood Court
+S|SL667|Oakwood Court Apartment
+S|SL668|Komersial Lembah Hijau
+S|SL669|Rosewood Court Apartment
+S|SL670|Perumahan Blok 26/27A
+S|SL671|Pangsapuri Azalea (Opp)
+S|SL672|Simpang Tasik Puteri
+S|SL673|Kolam Batu Arang (Opp)
+S|SL674|Villa Damai (Opp)
+S|SL675|Idaman PKNS Kota Puteri 1
+S|SL676|Perumahan Kota Puteri 5
+S|SL677|Perumahan Kota Puteri 3 (Opp)
+S|SL678|Perumahan Kota Puteri 2
+S|SL679|Perumahan Kota Puteri 8 (Opp)
+S|KS308|Caledonia (Opp)
+S|KS373|Caledonia Avenue (Opp)
+S|KS374|Perindustrian Batu 22
+S|KS375|Daunan Worldwide (Opp)
+S|KS155|Perumahan Bandar Seri Coalfields
+S|KS38|Komersial Seri Coalfields
+S|KS376|Coalfields Retail Park
+S|KS43|Bandar Seri Coalfields (Selatan)
+S|KS39|Taman Desa Coalfields
+S|KS377|Kipmall Desa Coalfields (Opp)
+S|KS45|Perumahan Desa Coalfields 1
+S|SA620|Penjara Sg Buloh
+S|SA939|Desa Coalfields
+S|SA621|Pangsapuri Melawati U17
+S|SA623|SJKT Bukit Darah
+S|SA622|Kg Merbau Sempak Tambahan
+S|SA625|Perumahan Awam Ladang Baru
+S|SA626|Kg Sg Pelong (Barat)
+S|SA611|Taman Paya Jaras Permai
+S|SA629|Kolej Vokasional Sg Buloh
+S|SA630|Taman Seri Buloh
+S|SA610|Kolej Vokasional Sg Buloh (Opp)
+S|SA628|Taman Paya Jaras Permai
+S|SA612|Kg Sg Pelong (Selatan)
+S|SA613|Kg Sg Pelong (Barat)
+S|SA614|Perumahan Awam Ladang Baru
+S|SA1075|Perumahan Aman Putri
+S|SA615|Kg Merbau Sempak
+S|SA616|Kg Merbau Sempak Tambahan
+S|SA617|SJKT Bukit Darah (Opp)
+S|SA618|Pangsapuri Melawati U17
+S|SA940|Desa Coalfields
+S|SA619|Penjara Sg Buloh (Opp)
+S|KS46|Perumahan Desa Coalfields 1
+S|KS378|Kipmall Desa Coalfields
+S|KS40|Taman Desa Coalfields
+S|KS41|Bandar Seri Coalfields (Selatan)
+S|KS379|BSC Central
+S|KS42|Masjid At-Taufiqiah
+S|KS380|Daunan Worldwide
+S|KS310|Perindustrian Batu 22 (Utara)
+S|KS51|Ijok/Caledonia (Timur)
+S|SL680|Perumahan Kota Puteri 8
+S|SL681|Perumahan Kota Puteri 2 (Opp)
+S|SL682|Perumahan Kota Puteri 3
+S|SL683|Perindustrian Exsim Kota Puteri
+S|SL684|Idaman PKNS Kota Puteri 1 (Opp)
+S|SL685|Villa Damai
+S|SL686|Kolam Batu Arang
+S|SL190|Spg Tasik Puteri
+S|SL687|Pangsapuri Azalea
+S|KJ644|Winnie Plaza
+S|KJ988|Komersial Taman Majlis Jaya
+S|KJ989|Pangsapuri Taman Tasik Sg Chua (Opp)
+S|KJ990|Perindustrian Kg Bukit Angkat
+S|KJ1009|Taman Perindustrian Kidamai (Opp)
+S|KJ991|Pangsapuri Setia Impian
+S|KL992|Jadite Suites
+S|KJ993|Jade Square (Opp)
+S|KJ994|Eaton International School
+S|KJ995|Pangsapuri Gapura Bayu
+S|KJ996|Jade Square 2
+S|KJ997|Jade Square
+S|KL998|Setia Impian Residences
+S|KJ1010|Taman Perindustrian Kidamai
+S|KJ999|Perindustrian Kg Bukit Angkat
+S|KJ1000|Perusahaan Kg Bukit Angkat
+S|KJ1001|Pangsapuri Taman Tasik Sg Chua
+S|KJ1002|Komersial Taman Majlis Jaya
+S|KJ172|Winnie Plaza (Opp)
+S|AJ52|Hub Sri Nilam
+S||Perumahan Jln Wawasan 3/2
+S|AJ309|Ampang Waterfront 2
+S|AJ62|Ampang Waterfront 2 (Timur)
+S|AJ310|Taman Sri Ampang
+S|AJ431|Komersial Ampang
+S|AJ128|AEON Big Ampang (Opp)
+S||Renjana Ampang (Opp)
+S||Taman Dagang Jaya
+S||Kg Tasik Permai
+S||Spg Kg Tasik Permai
+S||Spg Taman Sri Bayu
+S||Pasar Tasek Tambahan
+S||Taman Tasik Tambahan
+S|AJ153|Taman Putra Ampang Barat
+S|AJ156|Hospital Ampang
+S|AJ337|Apartment Pandan Mewah
+S|AJ430|Flat Bayu Murni (Opp)
+S|AJ424|Kg Ampang Campuran
+S|AJ322|SMK Bandar Baru Ampang
+S|AJ279|Pandan Perdana (Barat)
+S||Plaza Pandan
+S||Stadium MPAJ
+S|AJ274|Komersial Pandan Perdana
+S|AJ331|Taman Kencana (Barat)
+S|AJ332|Taman Kencana (Timur)
+S|AJ168|Taman Kencana (Utara)
+S|AJ169|SMK Pandan Indah (Opp)
+S|AJ239|SK Pandan Indah
+S||Flat Lembah Maju
+S|AJ236|Taman Lembah Maju
+S|AJ237|SK Taman Muda
+S|AJ242|Komersial Taman Muda
+S|AJ157|Pandan Mewah Heights
+S|AJ158|Flat 610
+S|AJ160|Apartment Bunga Raya
+S|AJ161|Menara MPAJ
+S|AJ228|Midpoint Complex
+S|AJ179|Apartment Merpati
+S|AJ223|Apartment Merpati
+S|AJ423|Apartment Nuri Court
+S|AJ224|Apartment Kenari Court
+S|AJ225|Pangsapuri Dahlia
+S|AJ226|Pangsapuri Dahlia
+S||Komersial Pandan Indah
+S|AJ269|Taman Maju Jaya
+S|AJ270|Cheras Indah Night Market
+S|AJ271|Taman Cheras Indah
+S|AJ272|Pandan Perdana (Timur)
+S|AJ275|Pandan Perdana (Selatan)
+S|PJ445|LRT Taman Jaya
+S|PJ749|Wisma MCIS
+S|PJ437|LRT Asia Jaya
+S|PJ439|SK Sri Petaling (Opp)
+S|PJ278|Digital Mall Seksyen 14
+S|PJ302|Quill 9
+S|PJ716|Menara AmFirst
+S|PJ312|Medan Selera Seksyen 19
+S|PJ313|Komersial Seksyen 19
+S|PJ771|Komersial SS2 (Public Bank)
+S|PJ347|Komersial SS2 (Poh Kong)
+S||SS2
+S|PJ349|Medan Selera Seksyen 19
+S|PJ211|Flat Seksyen 17 (Selatan)
+S|PJ212|Jaya One Mall (Opp)
+S|PJ237|Pusat Asasi UIA (Selatan)
+S|PJ238|Masjid Kolej Islam
+S|PJ251|University Tower
+S|PJ252|SK Sultan Alam Shah 2
+S|PJ253|Gerak Budaya
+S|PJ443|Yayasan Cancerlink
+S|PJ343|LRT Taman Bahagia
+S|PJ186|Rumah No 57
+S||Petronas/Shell (Opp)
+S||Rumah No 28
+S||Kuarters PDRM
+S|PJ633|SMK Kelana Jaya
+S|PJ331|Highpark Suites
+S|PJ770|Pangsapuri PKNS (Opp)
+S||Dataran Glomac
+S|PJ506|Perumahan PDRM (Opp)
+S|PJ513|Wisma REHDA
+S||Rumah No 24
+S||7 Eleven
+S||Rumah No 159 (Opp)
+S||Rumah No 52
+S||Yayasan Taiwan Buddhist (Opp)
+S|PJ183|Perumahan SS 5B
+S|PJ202|Perumahan SS 3
+S|PJ203|SMK Sri Permata
+S|PJ340|Perumahan SS 1
+S|PJ341|Spg SS 1/32
+S|PJ342|SMK Taman Sea (Opp)
+S|PJ187|Rumah No 107
+S|PJ192|SMK Sri Permata (Opp)
+S|PJ194|Perumahan SS 3
+S|PJ195|Komersial SS 3
+S||Rumah No 1
+S|PJ559|PJ Eco Recycle Plaza
+S|PJ116|Pusat Komersial PJ21
+S|PJ334|Rumah No 9
+S|PJ335|Rumah No 35
+S|PJ111|Spg SS 1/1D
+S|PJ112|Wisma SKPPK
+S|PJ699|PBMM SJKC Sg Way (Opp)
+S|PJ113|SJKC Sungai Way
+S|PJ326|Seksyen 51A
+S|PJ327|Padang Permainan
+S|PJ318|Shell Seksyen 51A
+S|PJ291|SMK Sri Utama
+S|PJ720|Bangunan O'Connor (Opp)
+S|PJ747|Seksyen 51A (Utara)
+S|PJ296|SMK (P) Sri Aman
+S||Wisma Jafer Zaidi
+S||Galaxy Opticare
+S|PJ308|Shell Seapark
+S|PJ309|Herbaline Seapark
+S|PJ711|Petron Seapark (Opp)
+S|PJ718|Petron Seapark
+S|PJ530|Hentian Bandar Utama
+S|PJ532|One Utama LDP
+S||SMK Bandar Utama (Opp)
+S||Pelangi Utama Condominium
+S||Dataran Pelangi Utama
+S||Seterra Condominium
+S||Masjid Al-Mamuriah
+S|PJ726|Jejantas Damansara Utama
+S|PJ723|Jejantas SS 22
+S|PJ508|Atria (Opp)
+S|PJ509|Damansara Jaya (Tengah)
+S|PJ510|KDU College
+S|PJ627|KDU Damansara Jaya
+S|PJ581|Petron Seapark
+S|PJ626|BP Specialist Centre
+S|PJ484|KDU (Opp)
+S|PJ490|Atria
+S||SMK Damansara Jaya
+S||10 Boulevard
+S||BHP Kayu Ara
+S||Petron Kayu Ara
+S|PJ780|Masjid Kayu Ara (Opp)
+S||Seterra Condominium (Opp)
+S|PJ781|Pangsapuri Pelangi Ara (Opp)
+S|PJ783|SMK Bandar Utama
+S|PJ536|First Avenue (Opp)
+S|KJ461|Hentian Kajang
+S|KJ451|SJK (T) West Country
+S||Seng Heng
+S||Taska Bestari Sek 8
+S||99 Speedmart Sek 7 (Opp)
+S||Pintu 3 SK Sek 7
+S||JPJ Bangi (Opp)
+S||Rumah No 17
+S||Pangsapuri Seri Tanjung (Opp)
+S||Intana Ria (Opp)
+S||Surau Al Islah
+S||99 Speedmart Kjg Mewah
+S||Jing An Memorial Village
+S||Tmn Koperasi LLN (Opp)
+S||Tmn Kajang Indah
+S||Flat Sri Saga (Opp)
+S|KJ822|MRT Stadium Kajang
+S||SMJKC Yu Hua (Opp)
+S||Flat Sri Saga
+S||Pearl Avenue
+S||Tmn Koperasi LLN
+S||Tmn Sri Kejora
+S||99 Speedmart Kjg Mewah (Opp)
+S||Surau Al Islah (Opp)
+S||Intana Ria
+S||Pangsapuri Seri Tanjung
+S||JPJ Bangi
+S||Pintu 3 SK Sek 7 (Opp)
+S||99 Speedmart Sek 7
+S||Wisma CK Rahim
+S||Sek 4 Tambahan
+S|KJ208|Kajang 2/Shell (Opp)
+S||Komersial Bukit Mahkota
+S||Bukit Mahkota Clubhouse Seksyen 6
+S||Pintu A Perumahan Bukit Mahkota (Opp)
+S||Apartment Nuri (Opp)
+S||Seksyen 3 Bandar Bukit Mahkota
+S||Banyan Close
+S||Pusat Komersial Bandar Sri Putra
+S||Masjid Bandar Seri Putra
+S||SMK Bandar Seri Putra (Opp)
+S||Pangsapuri Seri Melati (Opp)
+S||Pangsapuri Acacia (Opp)
+S||SK Bandar Seri Putra (Opp)
+S||Apartment Camellia
+S||Taman Bangi Villa (Opp)
+S||Dewan Bangi
+S||Dewan Pekan Bangi
+S||SK Bangi
+S||KTM Bangi
+S||Pasar Bangi Lama
+S||Dewan Bangi (Opp)
+S||Taman Bangi Villa
+S||Taman Impian Putra
+S||SK Bandar Seri Putra
+S||Pangsapuri Acacia
+S||Pusat Perniagaan Sri Putra
+S||SMK Bandar Seri Putra
+S||Masjid Bandar Seri Putra (Opp)
+S||Apartment Nuri
+S||Seksyen 5 Bandar Bukit Mahkota
+S||Hong Leong PBD
+S||Hentian Banting
+S||Econsave Banting
+S||Stesen Bas Banting
+S||Spg Jln Kemboja 15
+S||IPD Kuala Langat (Opp)
+S||Pejabat MDKL
+S||Medan Selera MDKL
+S||Taman Kemuning
+S||Kg Sg Lang
+S||Sheng Leong Cycle
+S||Hospital Banting
+S||IPD Kuala Langat
+S||SJKC Choong Hua
+S||Restoran Nafih
+S||7 Eleven Banting
+S||Mycinema Banting
+S||Masjid At-Taqwa Banting
+S||Taman Mulia
+S||Taman Seri Putra
+S||Spg Jln Serdang Belah
+S||IKBN Kuala Langat (Opp)
+S||ILP Kuala Langat (Opp)
+S||SK Jugra (Opp)
+S||Bandar Banting Baru
+S||Kg Sg Raba
+S||Kolej Matrikulasi Selangor
+S||Kg Kathong
+S||Taman Desa Permatang Jaya
+S||Pekan Chodoi
+S||Taman Chodoi Bestari
+S||SM Sains Banting
+S||Kuarters TUDM
+S||Rejimen TUDM
+S||SK Jugra
+S||ILP Kuala Langat
+S||IKBN Kuala Langat
+S||Madina Seafood
+S||Klinik 1Malaysia Banting
+S||PPD Kuala Langat
+S||AEON Credit Banting
+S||Indah Pesona
+S||Menara Prasarana
+S||SK Batu Arang
+S||SMK Tuanku Abdul Rahman (Opp)
+S||SJKT Batu Arang
+S|SL190|Simpang Tasik Puteri
+S||Pangsapuri Azalea
+S|SL131|SMK Bandar Tasik Puteri
+S||SK Tasik Puteri 2 (Opp)
+S||Bandar Tasik Puteri 8
+S||Bandar Tasik Puteri 2 (Opp)
+S|SL400|Kg Baru Kundang
+S|SL324|Taman Rahmat Jaya Kundang
+S|SL327|SK Seri Kundang (Opp)
+S|SL328|Dewan Kg Melayu Kundang
+S|SL329|Kg Melayu Kundang
+S|SL330|Taman Tasik Biru
+S|SL331|Kg Setia Kuang
+S||Komersial Masgenuine Square
+S||Pinggiran Rahman Putra
+S||SK Bukit Rahman Putra (Opp)
+S||Komersial BRP 7
+S|SL596|Spg BRP 8/2
+S|SL597|Taman Perindustrian BRP 8/Daikin
+S|SL607|SK Sg Buloh
+S|SA995|MRT Sg Buloh
+S|SL553|SK Sg Buloh
+S|SL554|Hospital Sg Buloh Pintu C (Opp)
+S|SL555|Hospital Sg Buloh Utama (Opp)
+S|SL556|Kolej Sains Kesihatan (Opp)
+S|SL558|Masjid Sg Buloh
+S|SL560|Kolej Sains Kesihatan
+S|SL561|Hospital Sg Buloh Utama
+S|SL562|Hospital Sg Buloh Pintu C
+S|SL566|Kg Melayu Bt 13
+S|SL567|Kg Melayu Bt 13
+S|SL568|Kg Melayu Bt 13
+S|SL569|Kg Melayu Bt 13
+S|SL571|Perindustrian BRP 8/Yamaha
+S||SK Bukit Rahman Putra
+S||Taman Masgenuine
+S||Surau Kg Baru Kundang
+S||Pasar Kg Baru Kundang
+S||Bandar Tasik Puteri 2
+S|SL305|Bandar Tasik Puteri
+S|SL140|SK Tasik Puteri 2
+S||SMK Bandar Tasik Puteri
+S||Pinewood Court (Opp)
+S||Pangsapuri Azalea (Opp)
+S||Simpang Tasik Puteri
+S|SL133|Spg OC 8/9 Batu Arang
+S|SL149|Pejabat TM Batu Arang
+S||SMK Tuanku Abdul Rahman
+S|SL315|Kepong Industrial Park
+S|SL316|Taman Wangsa Permai/Cocomart
+S|SL312|Desa Aman Puri (Selatan)
+S|SL623|SK Amanpuri
+S|SL628|Padang Bola Taman Ehsan
+S|SL629|Pasar Moden Taman Ehsan
+S|SL630|Perumahan Taman Ehsan Jln E5/1
+S|SL631|Perumahan Taman Ehsan Jln E5/1
+S|SL632|Kg Kepong Ulu
+S|SL633|SMK Kepong (Opp)
+S|SL523|SK Selayang Utama
+S|SL99|Taman Selayang Jaya (Utara)
+S|SL24|Hospital Selayang
+S|SL25|Ideal Convention Centre
+S|SL524|Bomba Bandar Selayang
+S|SL266|Selayang 18 Residences
+S|SL282|Selayang 18 Residences (Opp)
+S|SL288|Bulatan Beringin Selayang
+S|SL26|Magna Ville Condominium
+S|SL27|Kompleks Selayang Capitol
+S|SL91|Taman Selayang Jaya
+S||SMK Kepong
+S||Kg Kepong Ulu
+S||Perumahan Taman Ehsan Jln E5/2
+S|SL209|Taman Wangsa Permai/Cocomart (Opp)
+S|KL2324|LRT Awan Besar
+S||Pavilion Bukit Jalil
+S||Komersial Bandar Baru Ampang
+S||Ampang Prima
+S|AJ48|Spectrum Mall (Opp)
+S|AJ103|Dewan Komuniti Ampang
+S||Plaza Ampang Jaya
+S||Mewah Court
+S||Metro Villa (Opp)
+S|AJ198|LRT Cahaya
+S||Spg Jln Cahaya 3
+S||Apartment Taman Nirwana (Opp)
+S|AJ440|Galaxy Ampang
+S||IPD Ampang Jaya
+S|AJ31|LRT Ampang (Opp)
+S|AJ32|Giatmara Ampang Jaya
+S|AJ61|Ampang Waterfront (Barat)
+S|AJ435|Ampang Waterfront (Timur)
+S||Perumahan Jln Wawasan 1/2
+S|SJ533|LRT Alam Megah
+S||SK HICOM
+S|SA50|Sri Ixora Apartment
+S|SA120|Taman Bukit Saga
+S|SA121|Proton HICOM (Timur)
+S|SA122|I-Parc
+S|SA124|Proton HICOM
+S||Methodist CAC
+S|SA178|Perumahan Anggerik (Utara)
+S|SA179|Surau An-Najihin
+S|SA180|Perumahan Anggerik (Timur)
+S|SA214|Pangsapuri Sri Kemuning (Barat)
+S|SA182|Pangsapuri Sri Nervilla
+S|SA183|Sri Nervillia
+S|SA188|Kota Kemuning Industrial Park
+S|SA189|Kemuning Greenville (Selatan)
+S|SA190|Greenville (Utara)
+S|SA191|Meranti Terrace
+S|SA193|SMK Kota Kemuning (Utara)
+S|SA199|Kota Kemuning Hills (Selatan)
+S|SA200|Meranti Terrace
+S|SA221|SJKC Chung Hua Kota Kemuning
+S||SK Bukit Rimau
+S||Shah Alam Buddhist Society
+S|SA169|Chinese Taipei School (Opp)
+S||AEON Big Bukit Rimau (Opp)
+S||Geo Bukit Rimau
+S||Pusat Komersial Bukit Rimau
+S||Gamuda Walk Mall (Opp)
+S|SA170|Canal Garden
+S|SA171|Kota Kemuning Business Park
+S|SA894|Kota Kemuning Central Lake
+S|SA130|Proton HICOM (Barat)
+S|SA137|Seksyen 26 (Timur)
+S|SA139|Proton HICOM (Timur)
+S|SA140|Taman Bukit Saga
+S||SK HICOM (Opp)
+S|KL1360|LRT Muhibbah
+S|KL1355|Komersial Taman Bukit OUG
+S|KL1356|Bukit OUG Condominium
+S|KL2163|Bukit OUG Condominium
+S|KL1745|Fortuna Court Condominium
+S||Union Heights Condo (Opp)
+S|KL1246|BHP (Opp)
+S|KL2149|Taman OUG (Utara)
+S|KL2151|Taman OUG (Selatan)
+S|KL2152|SJKC Yoke Nam
+S||Perumahan Hujan Emas 3
+S||Perumahan Hujan Emas 1
+S|KL1249|OUG Plaza (Opp)
+S|KL1272|Pearl Point
+S|KL1274|Rozel
+S|KL1267|Plaza Prima
+S|KL1268|Wisma Teoh Chin Kee
+S|KL1269|Pearl Point
+S|KL1250|OUG Plaza
+S||Komersial Hujan Emas 8
+S||Union Heights Condo
+S|KL1744|Fortuna Court Condominium
+S|KL2162|Kiara Residence 2
+S|KL1357|Bukit OUG Condominium (Opp)
+S|KL424|Arked Esplanade
+S|KL571|Taman Esplanade (Barat)
+S|KL572|Taman Esplanade (Timur)
+S||Covillea Condominium
+S|KL576|IMU Bukit Jalil
+S|KL151|LRT Bkt Jalil
+S|KL1320|Endah Villa Condominium
+S|KL2029|8 Petaling Condominium
+S|KL1327|SMK Sri Petaling
+S|KL1328|Bandar Baru Sri Petaling
+S|KL1240|Perumahan Jalan Perisa
+S|KL1241|Taman Bandaraya
+S|KL1242|Taman Bukit Indah
+S|KL1251|Taman Gembira
+S|KL1253|Taman Continental
+S|KL1266|Kuchai Business Park
+S|KL1276|Verve Suites
+S|KL1277|AmBank @Scottgarden
+S|KL1280|Taman Shanghai (Selatan)
+S|KL1281|Southbank Residence
+S|KL1282|3rd Miles Square
+S|KL1283|Shell (Opp)
+S|KL1284|Wisma Buddhist
+S|KL1395|Saville Residence (Opp)
+S|KL1179|Mazda
+S|KL1180|BHP
+S|KL1181|Shell
+S|KL1182|Tham Wah Wan
+S|KL1183|Avantas Residence
+S|KL1184|Taman Shanghai (Selatan)
+S|KL1750|The Scott Garden
+S|KL1212|Pasar Klang Lama
+S|KL1213|Kuchai Business Centre
+S|KL1214|Taman Lien Ho
+S|KL1751|Taman Continental
+S|KL1255|Komersial Taman Continental
+S|KL1256|Taman Gembira
+S|KL1257|Komersial Taman Gembira
+S|KL1226|Taman Bukit Indah
+S|KL1237|Perumahan Sri Petaling
+S|KL1238|Perumahan Sri Petaling
+S|KL2031|Komersial Sri Petaling
+S|KL149|LRT Bkt Jalil
+S|KL577|Vista Komanwel C/Hospital Columbia
+S|KL1288|Taman Esplanade
+S|KL1289|Taman Esplanade
+S|KL1290|Arked Esplanad (Opp)
+S||Lotus Rawang
+S|SL351|Kg BT16 Rawang (Timur)
+S||Dewan Taman Kanching
+S||Sam Rawang (Opp)
+S||Taman Mawar
+S||Pangsapuri Taman Tun Teja (Opp)
+S||Masjid Taman Tun Teja
+S|SL439|Pangsapuri Taman Tun Teja
+S|SL440|Taman Mawar
+S||Sam Rawang
+S||SK Tun Teja (Opp)
+S||Taman Muhibbah
+S||Pangsapuri Beringn (Opp)
+S||Surau Al-Radhiyah (Opp)
+S||Taman Bersatu
+S||Taman Bersatu Fasa 4
+S||Medan Selera Rawang Perdana (Opp)
+S||Klinik Kesihatan Rawang Perdana
+S||Rawang Perdana 10
+S|SL455|Taman Bukit Rawang Jaya
+S|SL458|Bukit Rawang Jaya
+S|SL459|Flat Bukit Rawang Jaya (Opp)
+S|SL460|SK Bukit Rawang Jaya (Opp)
+S|SL361|Rawang Mutiara Business Centre
+S|SL362|Bandar Baru Rawang
+S|SL365|Terminal Bas Rawang
+S|SL360|Rawang Mutiara Business Centre
+S|SL451|SK Bukit Rawang Jaya
+S|SL452|Flat Bukit Rawang Jaya
+S|SL453|Bukit Rawang Jaya
+S|SL454|Taman Bukit Rawang Jaya
+S||Rawang Perdana 11
+S|SL449|Klinik Kesihatan Rawang (Opp)
+S||Medan Selera Rawang Perdana
+S|SL367|SRJKC San Yuk Rawang
+S||Surau Al-Radhiyah
+S||Pangsapuri Beringin
+S|SL445|SK Tun Teja
+S|SL372|Kg BT16 Rawang
+S|AJ468|Hub Pandan Indah
+S|AJ162|Hospital Pantai Ampang
+S|AJ163|Balai Polis Pandan Indah (Opp)
+S|AJ164|SK Pandan Indah
+S|AJ165|SMK Pandan Indah
+S|AJ166|Taman Kencana (Timur)
+S|AJ511|Pandan Perdana Business Centre
+S|AJ268|Flat Pandan Perdana
+S|AJ486|Pandan Jaya
+S|AJ487|Flat Pandan Jaya (Timur)
+S|AJ488|Flat M3 Pandan Jaya
+S|KL394|Casaria
+S|KL395|Kompleks Maluri (Opp)
+S|KL379|Wisma Sistem
+S|KL372|Kompleks Kediaman Awam
+S|KL380|Kuarters MRT (Opp)
+S|KL381|Plaza Elektronik
+S|KL2228|Kompleks E-Mart (Opp)
+S|KL1771|LRT Pudu/Majestic
+S|KL1772|BBCC/Menara Eco World
+S|KL2197|SMK (P) Bandaraya
+S|KL2198|Imbi (Utara)
+S|KL123|Monorail Bukit Bintang/Sg Wang
+S|KL86|MRT Bukit Bintang/HSBC
+S|KL9|Wisma Boustead
+S|KL11|The Weld
+S|KL12|Menara KL
+S|KL13|Wisma Budiman
+S|KL14|Menara Olympia
+S|KL1826|Muzium Telekom
+S|KL118|Menara Maybank
+S|KL119|Hospital Tung Shin
+S|KL120|Hotel Citizen M
+S|KL866|Furama
+S|KL867|LRT Pudu/Majestic (Opp)
+S|KL382|Kompleks E-Mart
+S|KL383|Plaza Elektronik
+S|KL389|Mytown
+S|KL390|Kuarters MRT
+S|KL374|SPRM KL
+S|KL376|Pusat Perdagangan Maluri
+S|KL377|Wisma Sistem
+S|KL391|Wisma Maluri
+S|KL392|Kompleks Maluri
+S|KL393|Casaria (Opp)
+S|AJ483|Perumahan Pandan Jaya
+S|AJ484|Flat Pandan Jaya M14
+S|AJ505|Flat Pandan Perdana (Opp)
+S|AJ170|SK Pandan Indah
+S|AJ171|Komersial Pandan Indah
+S|AJ172|Menara Maxisegar
+S|AJ173|RHB Pandan Indah
+S|AJ174|Pangsapuri Sri Inai
+S|AJ175|Perumahan Pandan Indah 4
+S|AJ177|Stor MPAJ
+S|AJ434|Pandan Indah Autocity
+S|AJ191|Hentian Taman Dagang
+S|AJ436|Flat Taman Dagang (Timur)
+S|AJ192|Flat Taman Dagang (Barat)
+S|AJ193|Galaxy Ampang (Timur)
+S|AJ206|Flat Taman Nirwana
+S|AJ207|Taman Nirwana
+S|AJ208|Kg Pandan Dalam (Timur)
+S|AJ437|Masjid Al Hidayah
+S|AJ202|Kg Pandan Dalam (Barat)
+S|AJ406|Kg Pandan Luar (Timur)
+S|AJ407|Kg Pandan Luar (Barat)
+S|KL883|Flat Desa Pandan (Barat)
+S|KL884|Taman Permainan Desa Pandan
+S|KL885|SRA Al-Suyuti (Opp)
+S|KL886|Dewan Pandan Baiduri
+S|KL239|Flat Desa Pandan (Timur)
+S|KL246|Pusat Dagang Kg Pandan
+S|KL249|SMK Aminuddin Baki (Utara)
+S|KL250|SMK Aminuddin Baki (Selatan)
+S|KL887|Kompleks Belia Sukan
+S|KL399|Bulatan Kg Pandan
+S|KL890|Petronas Jln Cochrane
+S|KL877|Apartment Ixora
+S|KL878|Komersial TREC
+S|KL253|Kompleks Belia Sukan (Opp)
+S|KL254|SMK Aminuddin Baki (Utara)
+S|KL257|Pusat Perdagangan Kg Pandan
+S|KL258|Flat Desa Pandan (Timur)
+S||Masjid Ar-Rahimah Kg Pandan
+S|KL224|Flat Desa Pandan (Barat)
+S|KL225|TNB Desa Pandan
+S|AJ405|Kg Pandan Luar (Barat)
+S|AJ438|Kg Pandan Luar (Timur)
+S|AJ203|Kg Pandan Dalam (Barat)
+S|AJ439|Masjid Al Hidayah (Opp)
+S|AJ209|Kg Pandan Dalam (Timur)
+S|AJ204|Taman Nirwana
+S|AJ205|Flat Blok Mawar
+S|AJ324|Galaxy Ampang (Selatan)
+S|AJ188|Flat Taman Dagang (Barat)
+S|AJ189|Flat Taman Dagang (Timur)
+S|KL1785|Apartment Desa Tun Razak (Opp)
+S|KL1784|Komersial Desa Tun Razak
+S|KL1786|Pangsapuri Desa Tun Razak
+S|KL2001|Tasik Heights Apartment
+S|KL137|Royal Squadron Regimen
+S|KL138|Bandar Tasik Selatan (Utara)
+S|KL139|Desa Tasik
+S|KL140|Flat Desa Tasik (Utara)
+S|KL141|Perumahan Polis Desa Tasik (Selatan)
+S|KL1672|SK Pengkalan Tentera Darat
+S|KL144|Pangsapuri Desa Tasik
+S|KL145|Flat Desa Tasik (Utara)
+S|KL146|Komersial Desa Tasik
+S|KL147|Bandar Tasik Selatan (Utara)
+S|KL148|Royal Squadron Regimen
+S|KL2003|Tasik Heights Apartmen (Opp)
+S|AJ108|Ampang Point (Opp)
+S|AJ183|PPR Hiliran Ampang
+S|AJ184|RISDA Estates
+S|AJ467|Taman Angsana Hilir
+S|AJ448|Pusat Komersial Taman City
+S|AJ214|Kg Pandan Dalam (Utara)
+S|AJ215|Kg Pandan Dalam (Selatan)
+S|AJ195|Flat Taman Bakti/LRT Pandan Indah (Opp)
+S|AJ196|Axis Atrium (Opp)
+S|AJ210|Surau Al-Falah (Opp)
+S|AJ211|Kg Pandan Dalam
+S|AJ212|Kg Pandan Dalam (Selatan)
+S|AJ471|Pusat Komersial Taman City
+S|AJ466|Taman Angsana Hilir
+S|AJ185|Kiara Duta Kondominium
+S|AJ186|Dagang Avenue
+S|AJ325|Flat Taman Dato Ahmad Razali
+S|AJ107|Apartment Cempaka (Opp)
+S|KL170|LRT Wangsa Maju
+S|KL2104|SK Wangsa Jaya (Opp)
+S|KL1616|Petronas Wangsa Melawati
+S|AJ489|Melawati Mall
+S|AJ491|Zoo Negara
+S|AJ494|Saudi School
+S|AJ495|SK Hulu Kelang (Opp)
+S|AJ509|Flat Taman Al-Ridhuan
+S|AJ14|Bengkel Ally Azran (Opp)
+S|AJ15|Dewan Bahasa Pustaka (Opp)
+S|AJ16|Transformer (Opp)
+S|KL841|Menara Jentayu
+S|KL842|Kelumpuk Tempua
+S|KL2193|SRA Al-Tabrani (Opp)
+S|AJ475|AU3 (Selatan)
+S|AJ19|Flat PKNS AU3
+S|AJ295|Pusat Geologi Petronas (Utara)
+S|AJ476|Pusat Geologi Petronas
+S|AJ301|SR Stella Maris
+S|AJ503|Kuala Ampang
+S|AJ507|KPJ Ampang Puteri
+S|AJ181|KPJ Ampang Puteri
+S|AJ506|Ampang Point (Barat)
+S|AJ504|Kuala Ampang
+S|AJ502|Pusat Methodist Ampang
+S|AJ513|Jejantas SR Stella Maris (Opp)
+S|AJ477|Pusat Geologi Petronas (Opp)
+S|AJ7|Geologi Petronas
+S|AJ8|Flat PKNS AU3 (Opp)
+S|AJ452|AU3 (Selatan)
+S|KL845|Kelumpuk Kuang
+S|KL838|Menara Jentayu (Opp)
+S|AJ11|Transformer
+S|AJ12|Dewan Bahasa Pustaka
+S|AJ13|Bengkel Ally Azran
+S|AJ508|Masjid Ar-Ridhuan
+S|AJ496|SK Hulu Kelang
+S|AJ493|Saudi School (Opp)
+S|AJ492|Komersial Melawati/Zoo Negara
+S|AJ490|Komersial Taman Permata/Melawati Mall
+S|KL1325|Wangsa Melawati
+S|KL1279|SMK Wangsa Melawati
+S|KL167|TAR College (Opp)
+S|KL168|Taman Bunga Raya (Timur)
+S|KL169|TAR Villa
+S|PPJ58|Perumahan Penjawat Awam P8 8R2 (Barat)
+S|PPJ257|Tamara Residence Presint 8
+S|PPJ61|Apartment Presint 8 Fasa 4C
+S|PPJ62|SK Putrajaya Presint 8 (2) (Barat)
+S|PPJ63|P8N5 Shell P8
+S|PPJ64|Aura Residence P8 (Barat)
+S|PPJ66|Dewan Serbaguna Presint 8
+S|PPJ67|Kompleks Sekolah Putrajaya Presint 8
+S|PPJ68|Kelab Tasik Putrajaya
+S|PPJ185|Taman Botani Putrajaya
+S|PPJ186|Taman Putra Perdana (Timur)
+S|PPJ190|Kompleks B/Laman Perdana (Timur)
+S|PPJ77|Kelab Tasik Putrajaya
+S|PPJ78|P8N8 SMK Putrajaya P8 (Opp)
+S|PPJ79|P8N6 Komersial P8
+S|PPJ80|Aura Residence P8
+S|PPJ81|P8N4 Shell P8
+S|PPJ82|SK Putrajaya P8 2
+S|PPJ33|Kementerian Pembangunan Luar Bandar
+S|PPJ93|Perumahan Rajawali P9B
+S|PPJ90|Perumahan P9 Fasa 5&6 (Selatan)
+S|PPJ98|Perumahan P9 Fasa 5&6 (Timur)
+S|PPJ136|P9N7 Komersial P9G/7
+S|PPJ137|PPA P9 Fasa 2 (Opp)
+S|PPJ138|P9N9 Perumahan P9G/1
+S|PPJ140|P9N11 PPA Fasa 3 P9
+S|PPJ147|SK Putrajaya P9 (1) (Timur)
+S|PPJ141|P9N12 PPA Fasa 3 P9 (Opp)
+S|PPJ143|P9N10 Perumahan P9G/1
+S|PPJ144|PPA P9 Fasa 2
+S|PPJ145|P9N8 Perumahan P9G/5
+S|PPJ146|Perumahan P9G
+S|PPJ91|Perumahan P9 Fasa 5&6 (Selatan)
+S|PPJ92|Perumahan Tempua P9B
+S|PPJ132|Apartment Presint 11B
+S|PPJ266|Perumahan Presint 11 (Zon 6B)
+S|PPJ101|Perumahan Presint 11H
+S|PPJ102|Saujana Aster Condominium
+S|PPJ103|Perumahan P11/1
+S|PPJ104|Pusat Integrasi Genius (Opp)
+S|PPJ105|Pangsapuri Putra Damai
+S|PPJ106|Prima Presint 11
+S|PPJ111|Perumahan Presint 11C (Barat)
+S|PPJ112|Perumahan Presint 11C (Timur)
+S|PPJ114|Balai Polis Presint 11 (Opp)
+S|PPJ128|Perumahan P11A 1/3
+S|PPJ129|Perumahan P11A 1/1
+S|PPJ74|Perumahan P10/9
+S|PPJ75|Kompleks Seri Perdana
+S|PPJ76|Kompleks Lanai
+S|PPJ69|Kompleks Lanai
+S|PPJ70|Presint 10 (Barat)
+S|PPJ71|Kompleks Seri Perdana (Barat)
+S|PPJ130|Presint 11A5
+S|PPJ131|Presint 11A2
+S|PPJ191|Kompleks Parcel F
+S||Sekolah Sultan Alam Shah
+S|PPJ6|Heriot-Watt University P5 (Opp)
+S|PPJ7|Kementerian Pelancongan
+S|PPJ8|Apartment 5R1 P5 (Opp)
+S|PPJ9|Presint 6 (Selatan)
+S|PPJ11|Kementerian Pengajian Tinggi
+S|PPJ19|Heriot-Watt University P5
+S|PPJ48|Putra Square
+S|KL2080|PPR Sungai Bonus
+S|KL2081|Pasar Air Panas (Opp)
+S|KL706|Kg Baru Air Panas
+S|KL2083|SK/SMK Air Panas (Opp)
+S|KL707|Apt Resource Springs
+S|KL708|Catholic Church
+S|KL2084|Taman Air Panas (Barat)
+S|KL690|Courts Megastore Setapak (Opp)
+S|KL691|Guan Ying Ting (Opp)
+S|KL692|SRJKC Chong Hwa (Opp)
+S|KL693|Titiwangsa (Barat)
+S|KL694|SJKC Chiao Nan (Opp)
+S|KL275|LRT Titiwangsa
+S|KL2249|Perkim
+S|KL50|Damai Hospital
+S|KL52|Monorail Chowkit
+S|KL53|Grand Seasons Hotel
+S|KL54|HKL (Opp)
+S|KL668|Hospital Tawakal
+S|KL670|Titiwangsa (Barat)
+S|KL671|SJK(C) Chong Hwa
+S|KL673|Guan Ying Ting
+S|KL674|Courts Megastore Setapak
+S|KL675|Taman P.Ramlee
+S|KL2072|Taman Air Panas (Barat)
+S|KL2073|Medan Selera Air Panas
+S|KL709|Surau Aljamiyyiah (Opp)
+S|KL2074|SK/SMK Air Panas
+S|KL2075|Kg Baru Air Panas
+S|KL2077|Pasar Air Panas
+S|KL2078|PPR Seri Semarak
+S|SA786|Hentian Bandar Seksyen 14
+S|SA855|Wisma MBSA (Opp)
+S|SA854|Kompleks PKNS Shah Alam
+S|SA6|SIRIM
+S|SA967|SMK Seksyen 2
+S|SA7|Hub Seksyen 2
+S|SA374|Hotel UiTM (Opp)
+S|SA571|Depoh Bas Cityliner (Opp)
+S|SA574|Pangsapuri Anggerik Indah (Opp)
+S|SA577|Pasar MBSA Seksyen 16
+S|SA578|Alam D16 (Utara)
+S|SA579|SMK Seksyen 16 (Opp)
+S|SA580|Alam Residentials (Barat)
+S|SA589|UiTM Seksyen 17
+S||Terminal Seksyen 17
+S|SA560|UiTM Seksyen 17
+S|SA561|Alam Residentials (Barat)
+S|SA564|SMK Seksyen 16
+S|SA565|Alam D16 (Utara)
+S|SA566|Pasar MBSA Seksyen 16 (Opp)
+S|SA569|Pangsapuri Anggerik Indah
+S|SA570|Depoh Bas Cityliner
+S|SA344|Hotel UiTM
+S|SA14|Hub Seksyen 2
+S|SA968|SMK Seksyen 2 (Opp)
+S|SA15|Taman Tasik Shah Alam
+S|SA16|Kompleks PKNS (Opp)
+S|SA856|Wisma MBSA
+S|SJ595|KTM Komuter Serdang (Opp)
+S|KJ706|Komersial Taman Desa Serdang
+S|KJ368|Flat Desa Serdang
+S|KJ369|SMK Desa Serdang
+S|KJ371|Perumahan Desa Serdang
+S|KJ372|Apartment Desa Serdang
+S|KJ374|Apartment Seri Pulai
+S|KJ379|Apartment Seri Pulai (Opp)
+S|KJ381|Komersial Taman Budiman
+S|KJ383|Perusahaan Taming Jaya
+S|KJ384|Taman Industri Taming Jaya
+S|KJ385|Taman Industri Selesa Jaya
+S|KJ386|Komersial Taming Jaya
+S|KJ701|Wisma Tanjung Balai
+S|SJ597|SK Taman Sg Besi Indah
+S|AJ76|Hentian Taman Mulia Jaya
+S|AJ77|Flat Taman Mulia Jaya
+S|AJ90|Kg Indah Permai (Selatan)
+S|AJ91|Kg Indah Permai (Utara)
+S|AJ92|Taman Seri Intan
+S|AJ93|SRA Lembah Jaya (Opp)
+S|AJ94|Taman Industri Lembah Jaya
+S|AJ95|Kg Lembah Jaya Selatan
+S|AJ96|Simpang Lembah Jaya
+S|AJ97|Komersial Ampang
+S|AJ98|Ampang Waterfront 3
+S|AJ100|Ampang Waterfront 2 (Timur)
+S|AJ101|Ampang Waterfront (Barat)
+S|AJ102|Komersial Bandar Baru Ampang
+S|AJ104|Ampang Waterfront 1
+S|AJ426|SJKT Ampang
+S|AJ106|LRT Ampang
+S|KL2291|Bangunan RISDA
+S|KL2297|3 Towers KL
+S|KL893|Gleneagles (Opp)
+S|KL2289|Great Eastern
+S|KL2270|PERKESO
+S|KL2281|Ampwalk
+S|KL611|Rozel (Opp)
+S|KL91|UOB Bank/Intercontinental Hotel
+S|KL93|Menara Atlan
+S|KL94|KLCC (Utara)
+S|KL97|Wisma Selangor Dredging (Opp)
+S|KL98|Menara BSN
+S|KL99|Berjaya Central Park
+S|KL25|LRT Dang Wangi
+S|KL26|SMK Convent Bukit Nanas
+S|KL27|Menara AIA
+S|KL1937|LRT Masjid Jamek
+S|KL117|BSN Lebuh Ampang
+S|KL30|Amanahraya
+S|KL31|Hentian Munshi Abdullah
+S|KL32|Capsquare
+S|KL2308|Kolej Rima
+S|KL2303|LRT Dang Wangi
+S|KL2298|Renaissance Hotel
+S|KL2300|Hotel Maya
+S|KL2301|KLCC (Opp)
+S|KL2302|Hotel Corus
+S|KL2306|LRT Ampang Park
+S|KL1543|Rozel
+S|KL2280|Apartment Sucasa
+S|KL2305|Institut Penyelidikan Getah
+S|KL2279|Gleneagles
+S|KL2296|Rei Seraya
+S|KL2290|RISDA
+S|AJ182|Ampang Point
+S|AJ29|Apartment Cempaka
+S|AJ30|Taman Ahmad Razali
+S|AJ63|Ampang Waterfront 3
+S|AJ64|Simpang Lembah Jaya
+S|AJ69|Kg Lembah Jaya Selatan
+S|AJ70|Taman Industri Lembah Jaya
+S|AJ71|SRA Lembah Jaya
+S|AJ72|Taman Seri Intan
+S|AJ73|Kg Indah Permai (Utara)
+S|AJ74|Kg Indah Permai (Selatan)
+S|AJ75|Flat Taman Mulia Jaya (Opp)
+S||Hentian Ukay Perdana
+S|AJ396|Pangsapuri Kayangan
+S|AJ397|Pangsapuri Sri Impian
+S|AJ398|Pusat Komersial UP (Opp)
+S||TNB Ukay Perdana (Opp)
+S||Warung Taman Riana (Opp)
+S||Taman Riana
+S||Pangsapuri Indah
+S|AJ399|Ukay Sering
+S|AJ400|Flat Al-Ridhuan (Opp)
+S|AJ344|SMK Seri Keramat (Opp)
+S|AJ345|SMK Lembah Keramat (Opp)
+S|AJ346|Dewan Serbaguna AU5
+S|AJ347|Taman Lembah Keramat
+S|AJ348|Taska Pasti Ilmi (Opp)
+S|AJ349|Giant Ulu Kelang
+S|AJ473|Taman Melawati B
+S|AJ351|SMK Taman Melawati
+S|AJ352|Taman Melawati A (Utara)
+S|AJ353|Taman Melawati A (Utara)
+S|AJ356|SK Taman Melawati
+S|AJ457|Bukit Melawati (Timur)
+S|AJ374|Taman Melawati A (Utara)
+S|AJ458|SMK Taman Melawati
+S|AJ377|SK Taman Melawati 2
+S|AJ378|Telekom Melawati
+S|AJ379|Giant Ulu Kelang (Opp)
+S|AJ380|Taska Pasti Ilmi
+S|AJ294|Taman Lembah Keramat
+S|AJ383|Medan Selera AU5 (Opp)
+S|AJ384|SMK Lembah Keramat
+S|AJ385|SMK Seri Keramat
+S|AJ386|Flat Al-Ridhuan
+S|AJ478|Ukay Bistari
+S|AJ387|Ukay Sering
+S|AJ388|Apartment Sri Melor
+S|AJ389|Ukay Perdana 4 Residence
+S|AJ390|Sri Baiduri Apartment (Utara)
+S|AJ391|Sri Baiduri Apartment (Selatan)
+S|AJ392|Apartment Sri Melor (Opp)
+S||Pusat Komersial Timur
+S||Pusat Komersial Selatan
+S||Condo Spring Ville
+S|AJ395|Pangsapuri Kayangan (Opp)
+S|AJ219|LRT Cempaka
+S|AJ227|Midpoint Complex (Opp)
+S||SK Pandan Indah (Opp)
+S|AJ333|Flat Pandan Indah
+S|AJ229|The Resident Ampang South
+S||Pasar Taman Muda
+S||Dewan Taman Muda
+S|AJ250|Taman Bukit Teratai
+S||99 Speedmart Bukit Teratai (Opp)
+S||SK Taman Bukit Teratai
+S||99 Speedmart Bukit Teratai
+S||Taman Bukit Teratai
+S||Dewan Komuniti Taman Muda (Opp)
+S||Pasar Taman Muda (Opp)
+S|AJ266|Taman Muda (Barat)
+S|AJ267|The Resident Ampang South
+S|AJ240|Flat Lembah Maju
+S|AJ429|Pandan Indah
+S||Apartment Dahlia (Opp)
+S||Apartment Tulip
+S|KL812|LRT Setiawangsa
+S|AJ413|SRA Al-Aziziah (Opp)
+S|AJ414|Pangsapuri PKNS (Opp)
+S|AJ479|Taman Keramat Permai Barat
+S|KL431|Setiawangsa Business Centre
+S|KL2188|Pangsapuri ATM Setiawangsa (Opp)
+S|KL448|AEON AU2 (Opp)
+S|KL844|Kelumpuk Embun Emas
+S|AJ9|Flat UTM (Opp)
+S|AJ10|Loji IWK
+S|KL843|Kelumpuk Cemperling
+S|KL432|AEON Setiawangsa AU2
+S|KL436|Pangsapuri ATM Setiawangsa
+S|KL437|Setiawangsa Business Park
+S|KL438|Masjid Muadz Jabal (Opp)
+S|AJ220|Apartment Kedidi
+S|AJ221|Apartment Nuri Court (Opp)
+S|AJ222|Apartment Merpati (Opp)
+S|AJ444|Pandan Indah Autocity
+S|AJ338|Apartment Pandan Mewah
+S|AJ131|Hospital Ampang (Barat)
+S|AJ132|SMK Pandan Mewah
+S|AJ342|Taman Melur (Barat)
+S|AJ404|Taman Seraya (Utara)
+S|AJ251|Perumahan Teratai
+S|AJ252|Perumahan Taman Melur 1
+S|AJ253|Taman Melur (Selatan)
+S|AJ445|Taman Melur (Utara)
+S|AJ298|Taman Rekreasi Kg Tasik Tambahan
+S|AJ299|Pasar Tasik Tambahan
+S|AJ300|Taman Seri Bayu
+S|AJ432|Dewan Kemas Permai
+S|AJ140|Sekolah Agama Permai
+S|AJ141|Sri Taman Baru (Timur)
+S|AJ340|Kg Tasik Tambahan (Timur)
+S|AJ416|Kg Tasik Tambahan (Utara)
+S|AJ151|Kg Tasik Tambahan (Barat)
+S|AJ152|Taman Putra Ampang (Timur)
+S|AJ154|Puteri Park Plaza
+S|AJ256|Flat Intan
+S|AJ257|Taman Industri Bukit Permai
+S|AJ259|Glenview Villa
+S|AJ265|Taman Muda (Selatan)
+S|KL1117|LRT Bangsar
+S|KL1760|Suasana Sentral Loft
+S|KL1095|Bangsar Utama
+S|KL1096|LRT Bangsar (Opp)
+S|KL2148|Mid Valley (Selatan)
+S|KL1914|Lucky Garden
+S|KL1761|Bangsar Village (Selatan)
+S|KL1128|Bangsar Village (Barat)
+S|KL1132|Bangsar Telawi (Selatan)
+S|KL1130|Bangsar Telawi (Tengah)
+S|KL1129|Bangsar Telawi (Utara)
+S|KL1125|Bangsar Baru (Utara)
+S|KL1160|Taman Bandaraya
+S|KL1147|SMK Bukit Bandaraya
+S|KL1139|Bangsar Shopping Center (Opp)
+S|KL1149|Apt Bangsar Indah
+S|KL1150|Rumah No 164
+S|KL1908|Taman Bukit Persekutuan
+S|KL1909|Spg Lorong Limau Manis
+S|KL1904|Spg Lorong Maarof 4
+S|KL1911|Spg Lorong Maarof 2
+S|KL1912|Spg Lorong Maarof 2
+S|KL1157|Flat Sri Pahang
+S|KL1142|Dataran Maybank
+S|KL1818|Hab Titiwangsa
+S|KL57|NS Penyelidikan Perubatan
+S|KL58|Medan Selera
+S|KL59|SK Jln Raja Muda
+S|KL60|Yayasan Selangor
+S|KL61|Setia Sky Residence
+S|KL1943|Flat PKNS (Opp)
+S|KL1949|Intermark Mall
+S|KL96|Menara AmBank
+S|KL1945|Menara PTPTN
+S|KL1948|Flat PKNS
+S|KL62|Setia Sky Residence (Opp)
+S|KL63|Yayasan Selangor (Opp)
+S|KL64|SK Jln Raja Muda (Opp)
+S|KL65|Menara Arina Uniti
+S|KL66|Hotel Putra Muda
+S|SJ245|Taman Puchong Utama 8
+S|SJ247|Taman Puchong Utama 10 (Selatan)
+S|SJ248|Taman Puchong Utama 10 (Timur)
+S|SJ249|Taman Puchong Utama 10 (Utara)
+S|SJ260|Taman Puchong Utama 6
+S|SJ262|Taman Perindustrian Maju Jaya
+S|SJ264|Taman Perindustrian Puchong Utama (Selatan)
+S|SJ265|Taman Perindustrian Puchong Utama (Utara)
+S|SJ266|Balai Masyarakat Puchong Perdana
+S|SJ268|Flat Puchong Perdana
+S|SJ269|Permai Court Puchong Perdana
+S|SJ271|Flat Puchong Prima (Selatan)
+S|SJ272|LRT Puchong Prima
+S|SJ273|SMK Puchong Permai
+S|SJ274|Pangsapuri Lili
+S|SJ275|Pangsapuri Melur
+S|SJ277|Pangsapuri Aman
+S|SJ280|Pangsapuri Lili (Opp)
+S|SJ281|Desa Impiana/SMK Puchong Permai (Opp)
+S|SJ282|LRT Puchong Prima
+S|SJ670|Puchong Prima Seksyen 2
+S|SJ283|Flat Puchong Prima A14
+S|SJ284|Flat Puchong Prima A35
+S|SJ285|Permai Court Puchong Perdana (Opp)
+S|SJ286|Flat Puchong Perdana (Opp)
+S|SJ299|LRT Puchong Perdana
+S|SJ303|Balai Masyarakat Puchong Perdana (Opp)
+S|SJ304|Taman Perindustrian Puchong Utama (Utara)
+S|SJ305|Taman Perindustrian Puchong Utama (Selatan)
+S|SJ674|Taman Maju Jaya
+S|SJ263|Taman Perindustrian Maju Jaya
+S|SJ261|Taman Puchong Utama 6
+S|SJ238|Taman Puchong Utama 12
+S|SJ239|SK Puchong Utama 1 (Opp)
+S|SJ240|Taman Puchong Utama 10 (Utara)
+S|SJ241|Taman Puchong Utama 10 (Timur)
+S|SJ242|Taman Puchong Utama 10 (Selatan)
+S|SJ243|Taman Puchong Utama (Selatan)
+S|SJ244|Taman Puchong Utama 8
+S|SJ278|Pangsapuri Aman (Opp)
+S|SJ279|PPMU Puchong Perdana
+S||Dewan Komuniti Taman Putra Prima
+S||Taman Putra Prima 2B
+S|SP242|Calisa Residence
+S||Komersial Taman Putra Prima
+S||Taman Puchong Tekali
+S|SJ270|Flat Puchong Prima (Utara)
+S|SJ669|Puchong Prima Seksyen 2
+S|SJ749|LRT Perindustrian Puchong
+S|SJ750|Pos Laju Puchong
+S|SJ751|Pangsapuri Desa Impian
+S|SJ752|Taman Sri Puchong (Selatan)
+S|SJ753|Taman Sri Puchong (Tengah)
+S|SJ754|Surau Alhidayah (Opp)
+S|SJ755|Taman Sri Puchong (Utara)
+S|SJ756|Taman Perindustrian Puchong
+S|SJ757|Taman Mutiara Puchong (Barat)
+S|SJ758|Taman Mutiara Puchong (Timur)
+S|SJ735|LRT Pusat Bandar Puchong
+S|SJ516|Lotus Extra Puchong
+S|SJ610|IOI Mall Puchong
+S|SJ680|LRT IOI Puchong
+S|SJ681|Komersial Rajawali
+S|SJ682|Kolej Putra
+S|SJ306|Apartment Sri Anggerik
+S|SJ307|Apartment Sri Anggerik 2
+S|SJ308|Apartment Sri Anggerik 2
+S|SJ309|Perumahan Belatok 7
+S|SJ310|Apartment Sri Tanjung
+S|SJ313|SMK Batu 8 (Opp)
+S|SJ314|Jasmine Court (Opp)
+S|SJ315|Taman Mawar
+S|SJ316|Apartment Kinrara
+S|SJ317|Pangsapuri Suria
+S|SJ318|Apartment Sri Sunway
+S|SJ336|Apartment Suria Kinrara
+S|SJ348|TUDM Kinrara (Opp)
+S|SJ338|Komersial Paik Siong
+S|SJ339|Komersial Taman Kinrara
+S|SJ345|Jejantas Taman Kinrara
+S|SJ654|Taman Kinrara Seksyen 1
+S|SJ346|Taman Paik Siong
+S|SJ347|TUDM Kinrara
+S|SJ335|Apartment Vista Lavender
+S|SJ319|Taman Kinrara Seksyen 4
+S|SJ320|Pangsapuri Suria (Opp)
+S|SJ321|Apartment Kinrara (Opp)
+S|SJ322|Taman Mawar
+S|SJ323|Jasmine Court
+S|SJ324|SMK Batu 8
+S|SJ326|Perumahan Belatok 5
+S|SJ328|Apartment Sri Anggerik 2 (Opp)
+S|SJ329|Apartment Sri Anggerik (Opp)
+S|SJ447|Skypod Residence
+S|SJ449|Setia Walk
+S|SJ738|Taman Mutiara Puchong (Timur)
+S|SJ739|Taman Mutiara Puchong (Barat)
+S|SJ740|Taman Perindustrian Puchong
+S|SJ741|Taman Sri Puchong (Utara)
+S|SJ742|Surau Alhidayah
+S|SJ743|Taman Sri Puchong (Tengah)
+S|SJ744|Taman Sri Puchong (Selatan)
+S|SJ745|Pangsapuri Desa Impian (Opp)
+S|SJ746|Pos Laju Puchong (Opp)
+S|SJ747|Kompleks Industri Puchong
+S|KL2213|Pasar Seni (Platform C1 - C3)
+S|KL1092|Public Bank
+S|KL2145|Hotel Scott KL Sentral
+S|KL1080|Brickfields
+S|KL1082|SK Methodist
+S|KL1083|Palm Court
+S|KL1084|SMK La Salle
+S|KL1085|Balai Polis Brickfields
+S|KL278|Komersial Taman Seputeh
+S|KL1186|Perumahan Taman Desa
+S|KL1187|Faber Heights
+S|KL1188|Wisma Telekom Taman Desa
+S|KL1189|Kondominium Desarina
+S|KL1190|OBD Garden Tower
+S|KL1191|Perumahan Taman Desa
+S|KL1192|SMK Desa Perdana
+S|KL1204|Masjid Al-Muhsinin
+S|KL2037|SMK Taman Desa
+S|KL1205|Faber Towers (Opp)
+S|KL1206|Shell Taman Danau Desa
+S|KL1207|Kondominium Danau Idaman
+S|KL1208|Apartment Abadi Indah
+S|KL1209|Taman Desa (Selatan)
+S|KL1535|Midvalley
+S|KL1086|IPD Brickfields
+S|KL1079|KL Sentral
+S|KL1090|Sentral Exhibition Mall
+S|KL1925|Jabatan Warisan Negara
+S|KL1091|Public Bank (Opp)
+S||Paragon Heights
+S|KL2016|Taman LTAT
+S|SJ362|LRT Alam Sutera
+S|SJ363|Trinity Group
+S||Giant BK (Opp)
+S|SJ396|SMK Seksyen 4 BK
+S|SJ390|Perumahan BK 5
+S|SJ391|SMK Seksyen 3 BK (Opp)
+S|SJ392|Harmony Kinrara
+S|SJ393|Awana Kinrara
+S|SJ394|IPD Subang Jaya
+S|SJ366|Kinrara Golf Club
+S|SJ367|Perumahan Hening (Opp)
+S|SJ368|Perumahan Melody (Opp)
+S|SJ369|Melody Kinrara (Opp)
+S|SJ370|Simfoni Kinrara
+S|SJ371|Pangsapuri Enggang (Opp)
+S||Paragon Heights (Opp)
+S|SJ435|Wawasan 1
+S||Apartment Kenanga & Akasia
+S|SJ463|Pangsapuri Sri Begonia
+S|SJ464|Pangsapuri Sri Camelia
+S||Sri Cassia & Casa Puteri Condominium
+S|SJ427|Pangsapuri Permata Sari
+S|SJ428|Pangsapuri Desa Tanjung (Opp)
+S|SJ429|SK Pusat Bandar Puchong
+S|SJ440|Kiara Apartment
+S||Pangsapuri Sri Seraka
+S|SJ663|Sri Penaga Apartment
+S|SJ421|Taman Wawasan
+S|SJ450|Setia Walk (Utara)
+S|KL195|LRT Taman Melati
+S||Perumahan Awam Sri Langkawi
+S|KL934|Surau Nurul Mustaqim
+S|SL310|Flat Gombak Setia (Opp)
+S|SL208|SK Gombak Setia
+S|SL317|Gombak Setia
+S|SL318|Gombak Setia
+S|SL103|Kg Tengah Gombak
+S|SL104|Taman Bukit Lela
+S|SL105|Dewan Datin Zaleha
+S|SL214|Jejantas Spg 3
+S|SL215|Hab Bas Greenwood
+S|SL233|Gerai Makan MPS
+S|SL216|Padang Taman Greenwood
+S|SL218|SMK Seri Gombak (Opp)
+S|SL219|Perumahan Jln Berjaya 4
+S|SL227|Dewan MPS Gombak (Opp)
+S|SL502|Taman Greenwood Indah
+S|KL939|Kg Lembah Melewar (Timur)
+S||Perumahan Lembah Melewar
+S|KL2329|Masjid Bilal Bin Rabah
+S|KL2330|Bomba Gombak Selatan
+S||Dewan Komuniti Changkat Desa
+S|SL223|Taman Greenwood Indah
+S|SL224|Taman Gombak (Selatan)
+S|SL226|Dewan MPS Gombak
+S|SL229|SMK Seri Gombak (Timur)
+S|SL230|Padang Taman Greenwood
+S|SL231|Padang Taman Greenwood
+S|SL232|Taman Greenwood (Utara)
+S|SL212|Hab Bas Greenwood (Opp)
+S|SL213|Jejantas Spg 3
+S|SL109|Kg Tengah
+S|SL490|Kg Tengah Gombak
+S|SL110|Pangsapuri Sri Harmonis
+S|SL111|Kg Tgh Gombak (Selatan)
+S|SL112|Masjid Batu 6 (Opp)
+S|SL173|Gombak Setia
+S|SL210|SMK Gombak Setia
+S|KL932|Apt Melati Impian
+S|KL933|M3 Mall
+S|KL1495|Perumahan Awam Sri Langkawi (Opp)
+S|KL1601|Apt Sri Tioman
+S|KL2070|SRA Salahudin Al-Ayubi (Opp)
+S|KL196|Taman Perwira 1
+S|KL187|Taman Cemerlang
+S|KL198|Flat Taman Melati E6
+S|KL2071|Flat Taman Melati Blok D
+S|KL200|Perumahan Jln Taman Melati 6
+S|KL1600|Taman Mastika
+S|KL746|LRT Sri Rampai
+S||Wangsa 9 Residency
+S|KL747|Wangsa Walk (Timur)
+S|KL819|AEON Big Wangsa Maju
+S|KL2106|AEON Big Wangsa Maju
+S|KL725|Rampai Court (Selatan)
+S|KL726|Taman Megan Setapak
+S||Masjid Abu Ubaidah
+S|KL713|Taman Setapak Jaya (Utara)
+S|KL717|Taman Sri Rampai (Barat)
+S|KL714|SMK Taman Sri Rampai
+S|KL2088|ITBM Wangsa Maju (Timur)
+S|KL2089|Sri Ledang Seksyen 10
+S|KL723|Surau Darul Huda
+S|KL724|ITBM Wangsa Maju (Opp)
+S|KL820|Wangsa 118
+S|KL821|Komersial Wangsa Delima
+S|KL824|Shell Wangsa Maju (Opp)
+S|KS14|Surau Haji Ismail
+S|KS15|Pusat Niaga Astana
+S|KS16|Puncak Alam Fasa 3
+S|KS17|Klinik 1 Malaysia, Puncak Alam
+S|KS18|Lotus Puncak Alam
+S|KS3|Lotus Puncak Alam
+S|KS23|Puncak Bestari, Puncak Alam
+S|KS24|Puncak Alam Fasa 2
+S|KS344|Puncak Alam Fountain (Barat)
+S|KS353|Puncak Alam Fountain (Timur)
+S|KS25|Petronas Puncak Alam
+S|KS26|Puncak Alam Driving Range
+S|KS356|Pintu Masuk UiTM
+S|KS27|Fakulti Farmasi (Opp)
+S|KS28|Hotel UiTM Puncak Alam
+S||Kolej Dahlia 3 (Opp)
+S||Kolej Casuarina 2
+S|KS31|Kompleks Angsana
+S|KS358|Kolej Rafflesia 6
+S|KS32|Kolej Rafflesia 2
+S|KS33|Fakulti Pendidikan
+S|KS34|Fakulti Farmasi
+S|KS359|Pintu Masuk UiTM
+S|KS35|Puncak Alam Driving Range
+S|KS36|Petronas Puncak Alam 1 (Opp)
+S|KS355|Puncak Alam Fountain (Timur)
+S|KS343|Puncak Alam Fountain (Barat)
+S|KS47|Puncak Alam Fasa 2
+S|KS1|Puncak Bestari, Puncak Alam
+S|KS2|Masjid Puncak Alam (Timur)
+S|KS8|Lotus Puncak Alam (Opp)
+S|KS9|Klinik 1 Malaysia, Puncak Alam
+S|KS10|Puncak Alam Fasa 3
+S|KS11|Pusat Niaga Astana
+S|KS12|Surau Haji Ismail (Opp)
+S|AJ66|Hentian Lembah Jaya Utara
+S|AJ67|Apartment Desa Permai (Utara)
+S|AJ68|Kg Lembah Jaya Utara
+S|AJ311|Kg Lembah Jaya Utara
+S|AJ65|Apartment Desa Permai (Utara)
+S|AJ42|Hentian Bukit Indah
+S|AJ43|Flat Taman Kosas
+S|AJ34|SMK Taman Kosas
+S|AJ117|Dewan UDA Jaya
+S|AJ118|SAR KAFA (Opp)
+S|AJ119|Taman Rasmi Jaya
+S|AJ120|Taman Ampang Prima
+S|AJ306|Tudor Court Apartment (Opp)
+S|AJ121|Taman TAR
+S|AJ122|Ampang Jaya (Selatan)
+S|AJ123|Ampang Jaya (Timur)
+S|AJ124|Dewan MPAJ (Opp)
+S|AJ125|Ampang Jaya (Utara)
+S|AJ126|Pejabat Ahli Parlimen Ampang
+S|AJ480|Kojaya Ampang
+S|AJ461|Surau An-Najah
+S|AJ462|Surau An-Najah (Opp)
+S|AJ464|Kojaya Ampang (Opp)
+S|AJ465|Pejabat Ahli Parlimen Ampang (Opp)
+S|AJ110|Ampang Jaya (Utara)
+S|AJ111|Dewan MPAJ
+S|AJ304|Ampang Jaya (Timur)
+S|AJ113|Ampang Jaya (Selatan)
+S|AJ114|Tudor Court Apartment
+S|AJ115|Taman Ampang Prima
+S|AJ343|Taman Rasmi Jaya
+S|AJ116|SAR KAFA
+S|AJ35|Taman Ampang Indah
+S|AJ36|Taman Bukit Indah (Barat)
+S|AJ37|Emerald Condominium
+S|AJ38|SK Taman Bukit Indah (Opp)
+S|AJ39|Taman Rekreasi Bukit Indah
+S|AJ40|Taman Bukit Indah (Timur)
+S|LG115|Pejabat Pertanian
+S|LG116|JKR Kuala Langat
+S|LG117|KAFA Integrasi
+S|LG118|SMK Banting (Opp)
+S|LG119|Aimpoint Plaza (Opp)
+S|LG120|SMK Sg Manggis
+S|LG121|SJKT Manggis
+S|LG122|Mahkota Industrial Banting
+S|LG124|Kg Sg Manggis
+S|LG125|Kg Olak Lempit (Barat)
+S|LG126|Taman Desa Idaman 2
+S|LG127|Taman Desa Idaman, Kg Olak Lempit
+S|LG129|Perumahan Taman Merbah
+S|LG130|SRA Olak Lempit
+S|LG131|Kg Olak Lempit (Timur)
+S|LG132|Kompleks Niaga
+S|LG133|Taman Nuri Indah
+S||Perusahaan Olak Lempit
+S||Kolej MARA Banting
+S|LG145|Genting Sanyen (Opp)
+S||Taman Langat Murni
+S|LG146|Apartment Langat Utama
+S||Mitsui
+S||KLIA 2
+S||Kompleks Tabung Haji
+S|LG147|Apartment Langat Utama
+S|LG148|Genting Sanyen
+S||Tadom Hill
+S|LG9|Taman Nuri Indah
+S|LG10|Kompleks Niaga
+S|LG11|Kg Olak Lempit (Timur)
+S|LG12|SK Olak Lempit
+S|LG13|Perumahan Taman Merbah
+S|LG14|Taman Merbah Rimba
+S|LG15|Taman Desa Idaman, Kg Olak Lempit
+S|LG17|Kg Olak Lempit (Barat)
+S|LG18|Kg Sg Manggis
+S|LG19|Mahkota Industrial (Opp)
+S|LG21|Kompleks Penghulu Manggis
+S|LG22|SMK Sg Manggis (Opp)
+S|LG23|Aimpoint Plaza
+S|LG25|SMK Banting
+S|LG26|SMK Telok Datok
+S|LG27|Taman Sri Telok Datok
+S|LG28|Pejabat Pertanian (Opp)
+S|PJ371|The Curve (Opp)
+S|PJ372|Lotus Mutiara Damansara (Opp)
+S|PJ373|Ritze Perdana
+S|PJ644|Sophea Residence
+S|PJ21|Bandar Sri Damansara 8
+S||Komersial Sri Damansara
+S|PJ22|Komersial Bandar Sri Damansara 7
+S|PJ23|SJKC Desa Jaya
+S||SK Bandar Sri Damansara
+S|PJ31|Medan Selera Sri Damansara
+S|PJ784|Sphere Damansara
+S|PJ49|Apartment Lestari
+S|PJ52|Apartment Idaman
+S|PJ53|Apartment Impian
+S|PJ54|Apartment Permai
+S|PJ62|Apartment Lestari (Opp)
+S|PJ32|Medan Selera Sri Damansara (Opp)
+S||SK Bandar Sri Damansara (Opp)
+S||Maybank Sri Damansara (Opp)
+S|PJ36|Taman Central Spine SD
+S|PJ37|Bandar Sri Damansara 7
+S||Komersial Sri Damansara (Opp)
+S|PJ38|Bandar Sri Damansara 8
+S|PJ643|Sophea Residence (Opp)
+S|PJ381|Lotus Mutiara Damansara
+S|PJ382|The Curve
+S|AJ46|SK Taman Kosas
+S|AJ422|Apartment Astaria
+S|AJ47|Apartment Astaria (Opp)
+S|AJ33|SK Taman Kosas (Opp)
+S|SJ213|Hentian Putra Permai
+S||Desaminium Flora
+S||SMK Taman Desaminium
+S||Flat Lestari Perdana 2 (Opp)
+S|SJ702|PUJ 4 Taman Puncak Jalil
+S|SJ372|Pangsapuri Enggang
+S|SJ373|Simfoni Kinrara
+S|SJ379|Melody Kinrara
+S|SJ380|Perumahan Melody
+S|SJ381|Perumahan Hening
+S|SJ382|Kinrara Golf Club (Opp)
+S|SJ15|Kejuruteraan Bomba Kinrara
+S|SJ395|Kinrara Golf Club (Barat)
+S|SJ398|LRT BK 5
+S|SJ399|Petronas Bandar Kinrara
+S|SJ397|SMK Seksyen 4 BK (Opp)
+S|SJ364|Perumahan BK 6A
+S||Flat Lestari Perdana 2
+S|SJ217|Taman Putra Permai 9
+S|SJ218|Equine Park
+S|SJ219|AEON Jusco Equine Park
+S|KL869|LRT/MRT Maluri Pintu D
+S|KL870|Menara PGRM
+S|KL871|LRT Pandan Jaya
+S|AJ133|Puteri Park Plaza
+S|AJ134|Taman Putra Ampang (Barat)
+S|AJ135|Taman Putra Ampang (Timur)
+S|AJ136|Kg Tasik Tambahan (Barat)
+S|AJ137|Kg Tasik Tambahan (Utara)
+S|AJ138|Kg Tasik Tambahan (Timur)
+S|AJ139|Tien Quan
+S|AJ143|Sri Taman Baru (Utara)
+S|AJ144|Apartment Mesra Villa
+S|AJ145|Kg Ampang Campuran
+S|AJ146|SK Ampang Campuran
+S|KL2282|Russian Embassy
+S|AJ54|Hub Sri Nilam
+S|AJ148|Apartment Mesra Villa
+S|AJ149|Sri Taman Baru (Utara)
+S|AJ150|Pangsapuri PKNS
+S|AJ178|Masjid Al-Adzim
+S|KL872|LRT Pandan Jaya
+S|SJ300|Masjid Puchong Perdana
+S|SJ301|Flat Puchong Indah
+S|SJ605|Tractors Malaysia
+S|SJ677|Kompleks Rakan Muda
+S|SJ609|Setia Walk (Selatan)
+S|SJ611|Setiawalk Mall
+S|SJ667|Taman Industri Puchong
+S|SJ625|Tractor Malaysia
+S||Hentian Pekan Beranang
+S|KJ600|Kompleks Penghulu Mukim Beranang
+S|KJ601|Kg Machang Hilir
+S|KJ602|Kg Sesapan Bukit Rembau
+S|KJ603|Jln Sasapan Kelubi
+S|KJ604|Kg Sesapan Kelubi (Utara)
+S|KJ605|Taman Perindustrian Mahkota
+S|KJ606|Taman PKNS Beranang
+S|KJ608|Semenyih Parklands
+S|KJ609|Kolej Profesional MARA
+S|KJ610|Kolej Tinggi MARA Japan
+S|KJ612|Pangsapuri Baiduri Blok H
+S|KJ615|Kolej Tinggi MARA Japan (Opp)
+S|KJ616|Pusat Kemahiran MARA Beranang
+S|KJ618|Bandar Tasik Kesuma Fasa 4
+S|KJ619|Pelangi Semenyih 2
+S|KJ620|Taman Mutiara Rinching
+S|KJ621|SJKT Ladang Rinching
+S|KJ622|Setia Ecohill Mall
+S|KJ623|Lotus Semenyih (Opp)
+S|KJ624|Seksyen 4 Semenyih
+S|KJ626|Kg Sentosa
+S|KJ630|Dewan Komuniti Semenyih
+S|KJ631|SK Semenyih
+S|KJ632|Taman Semenyih
+S|KJ633|Taman Desa Semenyih
+S|KJ634|Taman Ain Ann/Vista Valley
+S|KJ489|Bandar Teknologi Kajang
+S|KJ498|Klinik Kesihatan Kajang (Opp)
+S|KJ501|Kolej Vokasional Kajang (Opp)
+S|KJ502|Taman Damai Indah
+S|KJ503|Taman Zamrud Kajang
+S|KJ505|Kompleks Metro Point
+S|KJ479|Kompleks Metro Point (Opp)
+S|KJ480|Taman Sg Jelok
+S|KJ481|Taman Zamrud Kajang
+S|KJ487|Bandar Teknologi Kajang
+S|KJ571|Taman Aik Ann
+S|KJ572|Taman Desa Semenyih
+S|KJ573|Taman Semenyih
+S|KJ574|Kompleks Penghulu Semenyih
+S|KJ575|Dewan Komuniti Semenyih
+S|KJ576|Kg Sentosa
+S|KJ577|Petron Semenyih
+S|KJ578|Taman Pelangi Semenyih
+S|KJ579|Lotus Semenyih
+S|KJ580|Econsave Rinching
+S|KJ581|Ascotte Boulevard
+S|KJ582|Taman Mutiara Rinching
+S|KJ583|Pelangi Semenyih 2
+S|KJ584|Bandar Tasik Kesuma Fasa 4
+S|KJ585|Perumahan Bandar Tasik Kesuma
+S|KJ587|Kolej Profesional MARA (Opp)
+S|KJ588|Semenyih Parklands
+S|KJ589|Pejabat Pertubuhan Peladang
+S|KJ590|Taman PKNS Beranang
+S|KJ592|Kg Sesapan Kelubi (Utara)
+S|KJ594|Kg Sesapan Bukit Rembau
+S|KJ595|Kg Machang Hilir
+S|KJ596|SRA Integrasi Pekan Beranang (Opp)
+S|PJ127|Hentian Bas Seri Manja
+S|PJ123|Sri Manja Square
+S|KL1385|Bayview Court ID (Opp)
+S|KL1386|Surau Nurul Iman
+S|KL1387|1K Tricourt (Opp)
+S|KL1378|Flat Taman Seri Sentosa
+S|KL1379|Pangsapuri Pinang Blok 13 (Barat)
+S|KL1380|Pangsapuri Pinang 1A (Utara)
+S|KL2159|Apartment Seri Sentosa (Utara)
+S|KL1389|Apartment Seri Sentosa AC4
+S|KL1390|Avenue Court
+S|KL1391|Taman Seri Sentosa (Timur)
+S|KL1392|Bomba Klang Lama
+S|KL1799|Petalz Residence
+S|KL1393|Petron Bt 5 3/4
+S|KL1394|Skyville 8
+S|KL1275|Plaza Prima (Opp)
+S|KL1365|Skyville 8 (Opp)
+S|KL1798|Binastraland
+S|KL1367|Bomba Klang Lama (Opp)
+S|KL1368|Taman Seri Sentosa (Timur)
+S|KL1369|Avenue Court
+S|KL1370|Apartment Seri Sentosa AC4 (Opp)
+S|KL1371|Apartment Seri Sentosa (Opp)
+S|KL1381|Pangsapuri Pinang 1A Seri Sentosa
+S|KL1382|Pangsapuri Pinang Blok 13
+S|KL1383|Flat Taman Seri Sentosa
+S||Blok 34 Tadika Kemas
+S|KL1372|1K Tricourt
+S|KL1373|Surau Nurul Iman (Opp)
+S|KL1374|Bayview Court ID
+S|PJ124|Sri Manja Square
+S||Shah Alam Walk
+S|SA19|Mardhiyyah Hotel & Suites
+S|SA23|Pusat Dagangan Shah Alam
+S||Vista Alam Apartment (Opp)
+S|SA26|Perumahan Seksyen 11
+S|SA27|Bulatan Kayangan
+S|SA49|Lotus Extra Shah Alam
+S|SA914|Jejantas Petron Bt 3
+S|SA916|Spg Batu 3 Ke KL
+S|SA918|Isola Residence (Opp)
+S|PJ605|Bt 10/Mentari Court (Opp)
+S|PJ611|KTM Setia Jaya (Opp)
+S|PJ601|Plaza Seri Setia
+S|PJ599|Highway Center
+S|PJ442|FINAS
+S|PJ597|PPUM Federal
+S|KL1102|Masjid Ar-Rahman UM
+S|KL1110|Stadium Hoki KL
+S|KL1111|IPD Pantai
+S|KL1112|SK Bangsar (Opp)
+S|KL1113|Balai Islam TNB
+S|KL1114|HQ TNB
+S|KL1115|Apartment Putra Ria (Opp)
+S|KL1075|Suasana Sentral Loft
+S|KL2214|Pasar Seni (Platform B1 - B2)
+S|KL2144|TM Brickfields
+S|KL1097|PPR Abdullah Hukum
+S|KL1098|LRT Abdullah Hukum
+S|KL1099|SK Bangsar
+S|KL1191|IPD Pantai
+S|KL1441|KL Gateway - LRT Universiti
+S|PJ596|KWSP Federal
+S|PJ441|Tasik Taman Jaya
+S|PJ84|PJ Walk
+S|PJ435|Wisma MCIS
+S|PJ750|PJ8 Tower
+S|PJ598|Ford
+S|PJ600|KTM Seri Setia
+S|PJ744|KTM Setia Jaya
+S|PJ606|BT10/Mentari Court
+S|SJ590|Isola Residence
+S|SA917|Spg Bt 3 Ke Klang
+S|SA915|Jejantas Shell Bt 3 (Opp)
+S|SA1|Lotus Extra Shah Alam (Opp)
+S|SA2|Bulatan Kayangan
+S|SA3|Perumahan Seksyen 11 (Opp)
+S||Vista Alam Apartment
+S|SA24|Pusat Dagangan Shah Alam
+S|SA18|Wisma PKPS
+S|SA8|UiTM Pintu Utama
+S|SA9|Apartment Baiduri
+S|SA10|UNISEL Pintu Utama
+S|SA34|UNISEL
+S|SA35|Petronas Seksyen 7
+S|SA36|Hospital Shah Alam (Opp)
+S|SA788|UiTM Shah Alam (Barat)
+S|SA263|UiTM - Fakulti Alam Bina
+S|SA264|UiTM - Kolej Kediaman Perindu
+S|SA265|UiTM - Kompleks Pusat Islam
+S|SA266|UiTM - Kolej Kediaman Seroja
+S|SA268|UiTM - Fakulti Sains Komputer & Matematik
+S|SA269|UiTM - Fakulti Komunikasi & Pengajian Media
+S|SA271|UiTM - Dataran Cendekia
+S|SA272|UiTM - Pusat Kesihatan
+S|SA38|UiTM Shah Alam (Barat)
+S|SA39|Hospital Shah Alam
+S|SA40|Tasik Seksyen 7
+S|SA41|UNISEL (Opp)
+S|SA11|UNISEL (Opp)
+S|SA12|Apartment Baiduri (Opp)
+S|SA13|UiTM Pintu Utama (Opp)
+S|SL473|Hab Taman Jasa Utama
+S|SL62|Bdr Baru Selayang Fasa 2A
+S|SL63|Kg Bendahara
+S|SL64|Taman Selayang Mutiara
+S|SL65|Kg Sg Tua Baru
+S|SL66|SRA Sg Tua
+S|SL82|Simpang Masuk Kg Nakhoda
+S|SL75|Azmida Technical College (Opp)
+S|SL72|Masjid Kg Nakhoda
+S|SL73|Kg Laksamana (Utara)
+S|SL78|Kg Baru Sg Tua (Timur)
+S|SL67|Wisma Yati Ahmad
+S|SL481|Balai Mukim Batu (Opp)
+S|SL83|Kompleks Sri Siantan (Opp)
+S|SL482|SMK Taman Selayang (Opp)
+S|SL84|SMK Seri Selayang (Opp)
+S|SL86|Petronas Dataran Selayang
+S|SL88|Kompleks Amaniah
+S|SL89|Padang Awam Batu Caves
+S|SL485|Plaza UMNO Batu Caves
+S|SL486|Nissan (Opp)
+S|SL487|Amari Business Park
+S|SL488|KJCF
+S|KL630|Hentian Batu Muda
+S|KL631|Taman Batu Muda (Tengah)
+S|KL632|Taman Batu Muda (Timur)
+S|KL633|Raudhatul Sakinah
+S|KL634|IIC/PICOMS (Opp)
+S|KL636|Taman Koperasi Polis
+S|KL621|Masjid Saidina Hamzah
+S|KL2244|Padang Bola Batu Muda
+S|KL2246|Perumahan Tentera Ampat Tin (Opp)
+S|KL2276|SK Batu Muda
+S|KL591|PPR Batu Muda Blok A
+S|KL592|PPR Batu Muda Blok G
+S|KL594|MRT Kg Batu
+S|KL598|SK Kampung Batu
+S|KL599|Taman Impian
+S|KL600|Batu Kentomen
+S|KL601|Taman Rainbow
+S|KL602|Taman Kaya
+S|KL603|SMK (P) Jln Ipoh (Opp)
+S|KL606|Riverwalk Village
+S|KL607|Sentul West
+S|KL608|Hotel Tropicana
+S|KL609|SMK Sentul Utama
+S|KL69|Pasar Chow Kit
+S|KL70|Sri Amar
+S|KL71|Komersial TAR
+S|KL36|Kompleks Pertama
+S|KL37|Globe KL
+S|KL38|Coliseum
+S|KL106|Menara UAB/CIMB
+S|KL107|LRT Masjid Jamek
+S|KL1940|SOGO KL
+S|KL40|Medan MARA
+S||SKPK Lelaki Jln Batu
+S|KL41|LRT Sultan Ismail/Wisma Sime Darby
+S|KL42|EDC Hotel
+S|KL46|Chowkit/KFC (Barat)
+S|KL47|Damai Hospital (Opp)
+S|KL47|PICOMS
+S|KL49|Perkim/Pusrawi
+S|KL578|Taman Golden
+S|KL579|SK Sri Dhandayuthapani
+S|KL1580|Petron Sentul West
+S|KL581|Batu Complex Business Centre
+S|KL583|SMK (P) Jln Ipoh
+S|KL584|Kompleks Mutiara
+S|KL585|MRT Kentomen Pintu B
+S|KL586|Kompleks Mikasa
+S|KL1577|SK Kampung Batu (Opp)
+S|KL593|PPR Batu Muda Blok G (Opp)
+S|KL1571|PPR Batu Muda (Opp)
+S|KL2239|SK Batu Muda (Opp)
+S|KL2240|Perumahan Tentera Ampat Tin
+S|KL2242|Perumahan Lot Batu Muda
+S|KL2275|Masjid Saidina Hamzah (Opp)
+S|KL623|Taman Koperasi Polis
+S|KL624|IIC/PICOMS
+S|KL625|Giatmara Batu Muda
+S|KL626|Taman Batu Muda (Timur)
+S|KL627|Taman Batu Muda
+S|KL628|Taman Batu Muda (Tengah)
+S|KL629|Hentian Batu Muda
+S|SL491|KJCF (Opp)
+S|SL492|Amari Business Park
+S|SL493|Nissan
+S|SL28|Padang Awam Batu Caves (Opp)
+S|SL29|Kompleks Amaniah (Opp)
+S|SL30|Komersial Taman Selayang
+S|SL31|SK Tmn Selayang
+S|SL33|Kompleks Sri Siantan
+S|SL56|Balai Mukim Batu
+S|SL475|Kg Baru Sg Tua (Barat)
+S|SL68|Kg Baru Sg Tua (Timur)
+S|SL69|Rumah No 8970
+S|SL70|Rumpun Nakhoda Residence
+S|SL71|Lorong Nakhoda 25
+S|SL57|SRA Sg Tua (Opp)
+S|SL58|Kg Sg Tua Baru
+S|SL472|Taman Selayang Mutiara
+S|SL60|Kg Bendahara
+S|SL61|Bdr Baru Selayang Fasa 2A
+S|SL294|Hab Wira Damai
+S|SL182|Pangsapuri Kenanga
+S|SL183|Pangsapuri Cempaka
+S|SL184|Kg Melayu Wira Damai
+S|SL309|Pangsapuri Saujana Gombak
+S|SL192|Flat Taman Pinggiran
+S|SL193|Taman Sri Gombak Fasa 10
+S|SL194|Perumahan Sri Gombak Fasa 9
+S|SL195|Taman Tasik Sri Gombak
+S|SL196|Perumahan Taman Sri Gombak (Timur)
+S|SL197|Tasik Sri Gombak Fasa 8
+S|SL504|Masjid Sri Gombak
+S|SL198|Taman Sri Gombak
+S|SL246|Komersial Sri Gombak
+S|SL247|Taman Sri Gombak Fasa 3
+S|SL237|SMK Hillcrest
+S|SL238|Komersial Seri Gombak Fasa 5
+S|SL239|Balairaya Seri Gombak
+S|SL240|Taman Sri Gombak Fasa 4
+S|SL248|Petronas Sri Gombak
+S|SL249|Urban 360
+S|SL207|Dewan Beringin Gombak (Opp)
+S|SL250|TF Valuemart Batu Caves (Opp)
+S|SL251|Metro Tabernacle (Opp)
+S|SL252|Hentian Samudera Barat
+S|SL253|Wisma SBC (Opp)
+S|SL254|Perindustrian Bt Caves
+S|SL255|Bt Caves Industrial Park
+S|SL256|Perindustrian SBC
+S|SL257|Bt Caves Industrial Park
+S|KL638|Fit Centre
+S|KL639|SMK Batu Muda (Opp)
+S|KL640|Residensi Sky Awani
+S|KL1503|One Maxim
+S||Centura Sentul
+S|KL641|1 Sentul Condominium (Opp)
+S|KL642|SJKC Peng Ming
+S|KL2063|Spg Dato Senu
+S|KL643|Masjid Al-Hidayah Sentul
+S|KL644|Pangsapuri Sentul Utara
+S|KL645|Sentul Boulevard (Utara)
+S|KL647|Fennel Sentul
+S||D6 Sentul
+S|KL665|SJKC Sentul KL
+S|KL665|SJKT Sentul
+S|KL666|Perumahan Awam Seri Terengganu
+S|KL35|Maju Junction
+S|KL610|IPD Sentul
+S|KL2050|Flat Sri Terengganu
+S|KL2051|Wisma Health Lane
+S|KL613|Sentul Boulevard (Barat)
+S|KL615|SMK Convent Sentul
+S|KL616|Pasar Sentul
+S|KL617|SK Sentul 2
+S|KL2053|BHP Sentul (Opp)
+S|KL1500|SJKC Sentul Peng Ming (Opp)
+S||Sentul Village
+S|KL618|Darul Hidayah
+S|KL619|Residensi Sky Awani (Opp)
+S|KL1502|SMK Batu Muda
+S|KL620|Asrama Putri Desa View
+S|SL260|Bt Caves Industrial Park 5 (Barat)
+S|SL261|Perindustrian Bt Caves
+S|SL263|Flat Taman Sri Batu
+S|SL264|SK Taman Samudera
+S|SL265|TF Valuemart Batu Caves
+S|SL222|Taman Prima Sri Gombak
+S|SL176|Dewan Beringin Gombak
+S|SL235|Urban 360 (Opp)
+S|SL236|Petronas Sri Gombak (Opp)
+S|SL503|Taman Sri Gombak Fasa 4 (Barat)
+S|SL242|Komersial Seri Gombak Fasa 5
+S|SL243|SMK Hillcrest (Opp)
+S|SL244|Taman Sri Gombak Fasa 3
+S|SL245|Komersial Taman Sri Gombak
+S|SL199|Taman Sri Gombak Fasa 6
+S|SL505|Masjid Sri Gombak (Opp)
+S|SL200|Tasik Sri Gombak Fasa 8
+S|SL201|Perumahan Taman Sri Gombak (Timur)
+S|SL202|Taman Tasik Sri Gombak
+S|SL203|Perumahan Sri Gombak Fasa 9
+S|SL204|Taman Seri Gombak Fasa 10
+S|SL177|Flat Pinggiran
+S|SL178|Kg Melayu Wira Damai
+S|SL179|Kg Melayu Wira Damai
+S|SL180|Apartment Saujana
+S|SL181|Pangsapuri Kenanga (Opp)
+S|SL174|Balai Polis Gombak
+S|SL175|Jabatan Veterinar
+S|KL904|Batu 5 Gombak
+S|KL905|Pejabat Pos Gombak
+S|KL906|SRA Zaid Harithah
+S|KL907|Residensi Inspirasi (Opp)
+S|KL908|Ju Xian Miow
+S|KL909|Batu 4 Gombak
+S|KL910|KL Traders Square
+S|KL911|Masjid Abi Waqqas (Opp)
+S|KL912|SMJK Chong Hwa
+S|KL1631|Kg Puah
+S|KL913|Diamond Square
+S|KL55|HKL (Barat)
+S|KL56|HKL (Selatan)
+S|KL894|Diamond Square (Opp)
+S|KL895|Kg Puah
+S|KL896|SMJK Chong Hwa (Opp)
+S|KL897|Masjid Saad Abi Waqqas
+S|KL898|KL Traders Square (Opp)
+S|KL899|Batu 4 Gombak
+S|KL900|Residensi Inspirasi
+S|KL901|Masjid Zaid Harithah
+S|KL902|Petronas Jln Gombak
+S|KL903|Batu 5 Gombak
+S|SL101|SK 1 & 2 Gombak
+S|SL102|Masjid As Syakirin
+S|AJ359|Hentian Taman Melawati
+S|AJ360|Taman Melawati E
+S|AJ361|Komersial Taman Melawati E
+S|AJ363|Kg Klang Gate
+S|AJ366|ISKL Melawati (Opp)
+S|AJ367|MM Residency
+S||Komersial Taman Melawati (Opp)
+S||SJK Tamil Taman Melawati
+S|KL184|Komersial Wangsa Melawati
+S|KL185|Dataran Wangsa Maju (Opp)
+S|KL192|LRT Wangsa Maju
+S|KL193|TAR Villa
+S|KL171|Perumahan Desa Setapak
+S|KL1617|Dataran Wangsa Maju
+S|AJ368|Komersial Taman Melawati
+S|AJ369|Serini Melawati
+S|AJ370|KK Club Berhad
+S|AJ371|KL International School (Timur)
+S|AJ372|Komersial Taman Melawati E
+S|AJ373|Taman Melawati I
+S|AJ357|Tadika Wati
+S|AJ358|Taman Melawati H
+S||Taman Bunga Raya/Mali's Corner
+S|KL2100|Surau Tmn Bunga Raya (Opp)
+S||UTAR Pintu 4 (Opp)
+S|KL163|UTAR Main Gate (Opp)
+S||UTAR Pintu 2 (Opp)
+S|KL683|Setapak Vocational College
+S|KL684|SMK Pendidikan Khas
+S|KL685|Setapak Sentral (Opp)
+S|KL686|CIMB Genting Klang
+S|KL687|BHP Genting Klang
+S|KL688|Sri Pelangi Condominium (Opp)
+S|KL2250|BSN Genting Klang
+S|KL689|Taman Genting Setapak
+S|KL676|KFC Genting Klang
+S|KL677|Sri Pelangi Condominium (Selatan)
+S|KL678|Sri Pelangi Condominium
+S|KL679|PV128 Setapak
+S|KL1598|Columbia Hospital
+S|KL680|Setapak Sentral (Selatan)
+S|KL681|Starparc Point
+S|KL682|Kem Wardieburn
+S||UTAR Pintu 2
+S|KL162|UTAR Main Gate
+S||UTAR Pintu 4
+S|KL2101|Surau Taman Bunga Raya
+S|KL172|Flat Blok G9
+S|KL173|Pusat Penjaja Seksyen 2
+S|KL174|Blok E10 (Opp)
+S|KL175|Blok C14
+S|KL176|Hospital Tentera Tuanku Mizan
+S|KL177|Blok A5
+S|KL178|Blok 5
+S|AJ303|Hab Bas AU3
+S||Residen Setiawangsa
+S||Taman Wangsa Jaya (Opp)
+S||Apartment Pangsa Murni (Opp)
+S|KL749|SMK Seksyen 5 Wangsa Maju
+S||Wangsa Walk Mall
+S||LRT Sri Rampai (Opp)
+S||Seasons Garden Residence
+S|KL715|Wisma FELCRA
+S|KL716|PPR Desa Rejang
+S|KL2092|Medan Selera D'Rejang
+S||Masjid Abu Ubaidah (Opp)
+S|KL727|Tasik Sri Rampai
+S|KL826|Rampai Business Park
+S|KL728|Sri Utama Schools
+S|KL729|M Astra Setapak
+S|KL730|Setapak Industrial Area
+S|KL731|Medan Makmur Setapak
+S|KL732|Medan Selera Setapak
+S|KL67|Chowkit (Selatan)
+S|KL669|SJKC Chiao Nan
+S|KL733|Medan Selera Setapak
+S|KL734|Medan Makmur Setapak
+S|KL735|Setapak Industrial Area
+S|KL736|Sri Utama Schools (Opp)
+S||Komersial Setapak
+S|KL1626|Rampai Business Park
+S|KL738|Sri Rampai Park
+S|KL750|Shell Wangsa Maju
+S|KL748|SMK Seksyen 5 Wangsa Maju (Opp)
+S||Kompleks Sukan Setiawanga
+S|KL837|Taman Wangsa Jaya
+S||Residen Setiawangsa (Opp)
+S|KL980|Surau Al-Amin
+S|KL981|Indah Apartment
+S|KL970|Danau Kota Apartment (Opp)
+S|KL942|PV12 Residence
+S|KL1519|AEON Big Danau Kota
+S|KL1520|PV15 Platinum
+S|KL940|Setapak Central
+S|KL971|Danau Kota Apartment
+S|KL972|Indah Apartment (Opp)
+S|KL973|Vista Wirajaya
+S|PJ585|LRT Kelana Jaya
+S|PJ634|Pos Malaysia
+S|SJ553|USJ 7 (Selatan)
+S|SJ559|Sunway Court (Opp)
+S|SJ560|Perindustrian PJS 7
+S|PJ171|Sunway Mentari (Timur)
+S|PJ172|Sunway Mentari (Barat)
+S|PJ177|BRT Mentari
+S|PJ615|Sunway Pyramid
+S|PJ617|Kompleks 3C
+S|SJ54|Seri Kuala Lumpur
+S|SJ55|Subang Jaya Medical Centre
+S|SJ56|Komersial SS15
+S|SJ57|AEON Big Subang Jaya (Opp)
+S|SJ58|Subang Parade (Opp)
+S|SJ49|Petron SS 17
+S|SJ47|Perumahan SS 19
+S|PJ624|Western Digital
+S|PJ632|Taman Bandaran Kelana Jaya
+S|PJ602|KJMC
+S|PJ603|LRT Kelana Jaya (Opp)
+S|PJ162|Taman Megah
+S||Bengkel Goodyear
+S|KL189|SK Wangsa Jaya
+S|KL190|Flat Seksyen 4 Blok A4
+S|KL191|Flat Seksyen 4 Blok C9
+S|KL1619|Flat Wangsa Maju (Opp)
+S|KL1620|SK Wangsa Jaya (Opp)
+S||Bengkel Goodyear (Opp)
+S|AJ393|Pusat Komersial UP
+S|AJ394|Pangsapuri Sri Impian (Opp)
+S|SA1069|LRT Glenmarie
+S|SA964|EON Glenmarie (Opp)
+S|SA972|Auto City Glenmarie (Timur)
+S|SA973|Auto City Glenmarie (Barat)
+S|SA974|BMW Glenmarie
+S|SA975|Shell Malaysia Trading (Opp)
+S|SA976|Petronas Bt 3 (Opp)
+S|SA977|Jejantas KTM Batu Tiga
+S|SA985|Brunsfield Riverview
+S|SA115|Emira Residence
+S|SA252|Pusat Sedar Diri
+S|SA253|MBSA Extreme Park (Timur)
+S|SA241|Kolej PTPL
+S|SA242|Metia Residences
+S|SA947|Giant Seksyen 13
+S|SA237|Pangsapuri Perdana
+S|SA990|Brunsfield Riverview (Opp)
+S|SA978|Jejantas KTM Batu Tiga
+S|SA979|Petronas Bt 3
+S|SA980|Shell Malaysia Trading
+S|SA981|BMW Glenmarie (Opp)
+S|SA982|Temasya Kasih
+S|SA983|Auto City Glenmarie (Timur)
+S|SA984|EON Glenmarie
+S|SJ693|LRT USJ 7
+S|SJ687|Depoh Metrobus
+S|SJ549|LRT Taipan
+S|SJ23|USJ 9 Taipan (Utara)
+S|SJ24|USJ 10 Taipan (Utara)
+S||Menara MPSJ
+S||SK Seafield (Opp)
+S|SJ67|Mydin USJ
+S|SJ68|Taman Subang Permai (Utara)
+S|SJ71|Regalia Business Centre
+S|SJ72|SJKC Chee Wen
+S|SJ632|Pusat Industri IKS USJ1
+S|SJ77|Apartment Meranti
+S|SJ78|Pangsapuri Angsana
+S|SJ81|Apartment Angsana (Selatan)
+S|SJ690|Zon Perindustrian USJ1
+S|SJ725|Goodyear Court 6 (Selatan)
+S|SJ82|Goodyear Court 7
+S|SJ550|USJ 14 (Timur)
+S|SJ544|Goodyear Court 10
+S|SJ688|Subang Goodyear 9
+S||Goodyear Court 9C (Opp)
+S|SJ720|Subang Perdana Goodyear Court 6
+S|SJ689|Zon Perindustrian USJ1
+S|SJ84|Apartment Angsana (Selatan)
+S|SJ79|Pangsapuri Jati1/Apartment Angsana (Utara)
+S|SJ628|Medan Selera USJ1/Apartment Meranti (Opp)
+S|SJ80|Pusat Industri IKS USJ1
+S|SJ73|Grand Ville USJ 1
+S|SJ74|Regalia Business Park (Opp)
+S|SJ69|Taman Subang Permai
+S|SJ70|Mydin USJ (Opp)
+S||USJ Sentral
+S|PJ672|Pusat Dagangan Ara Damansara
+S|PJ673|Cantara Residences
+S||Taipan 1 Ara Damansara
+S|PJ674|Maisson Residence
+S|PJ408|Ara Vista (Opp)
+S|PJ676|Dataran Ara Damansara
+S|PJ404|Komersial Ara Damansara
+S|PJ677|Siera Park
+S|PJ405|Apartment Sri Meranti
+S|PJ678|Pangsapuri Seri Jati
+S||Oasis Square
+S||Sime Darby Guthrie
+S||Sime Darby Motors City
+S|PJ680|H2O Residence
+S|PJ401|Oasis Ara Damansara (Timur)
+S|PJ772|Oasis Corporate Park
+S|PJ776|Oasis Gallery (Opp)
+S|PJ774|Citta Mall
+S|PJ563|Depoh Subang Rapidkl
+S|PJ564|PPR Lembah Subang Blok E
+S|PJ565|PPR Lembah Subang Blok B
+S||D'Aman Ria Condominium
+S|KL1440|LRT Universiti (Timur)
+S|KL2147|Midvalley North Court
+S|KL1397|Flat PKNS Kerinchi/KL Gateway
+S|PJ297|LRT Taman Paramount
+S|PJ348|Seksyen 19
+S|PJ713|Menara Am First
+S|PJ246|Mahsa Avenue
+S|PJ248|PPUM Main Gate
+S|PJ249|PPUM (Utara)
+S|PJ258|PPUM
+S|PJ260|Mahsa Avenue (Opp)
+S|PJ263|SMK Sultan Abd Samad
+S|PJ270|Masjid Kolej Islam (Opp)
+S|PJ271|Lembaga Farmasi Malaysia
+S|PJ272|Jaya One Mall
+S|PJ715|Atwater
+S|PJ274|Sin Chew Daily
+S|PJ310|Herbaline Seapark (Opp)
+S|PJ307|Shell Seapark (Opp)
+S|PPJ12|Apartment 5R3 P5
+S|PPJ20|Apartment 5R4
+S|PPJ23|SK Putrajaya P5 (1)
+S|PPJ26|Apartment 5R6 P5
+S|PPJ352|Kementerian Belia Dan Sukan
+S|PPJ177|Kementerian Pengangkutan
+S|PPJ3|PICC (Opp)
+S|PPJ10|Kementerian Pengajian Tinggi (Opp)
+S|PPJ14|Presint 6 (Selatan)
+S|PPJ15|Apartment 5R1 P5
+S|PPJ16|Marina Putrajaya
+S|SL124|Hospital Orang Asli (Opp)
+S|SL120|Skem Business Centre
+S|SL126|Kg Batu 11 Gombak
+S|SL127|Kg Batu 11
+S|SL129|Hentian Batu 11
+S|SL132|Desa Makmur
+S|SL134|Kg Sungai Salak
+S|SL136|Taman Permai Jaya (Utara)
+S|SL137|Taman Permai Jaya (Selatan)
+S|SL139|Taman Rawiyah Sulaiman Jaya
+S|SL142|Masjid Zakaria (Opp)
+S|SL496|Batu 8 Gombak Utara
+S|SL144|Lembah Pinggiran Sg Chincin
+S|SL145|Spg Jln Sg Pusu
+S|SL166|Kg Sg Chincin (Timur)
+S|SL167|Masjid Sg Chinchin (Opp)
+S|SL168|Kg Sg Chinchin
+S|SL169|Kg Sg Chinchin (Utara)
+S|SL500|Kg Gombak Utara
+S|SL170|SK Gombak Utara
+S|SL171|SK Sg Pusu
+S|SL172|Ayuman Suites
+S|KL2119|Kg Padang Balang
+S|KL987|Kg Padang Balang
+S|KL988|Kg Chubadak Hulu (Utara)
+S|KL989|Kg Chubadak Hulu (Selatan)
+S|KL991|Kg Chubadak Tambahan
+S||Pasar Sentul (Opp)
+S|KL2064|SMK Convent Sentul (Opp)
+S|KL667|MRT Titiwangsa
+S|KL2500|Masjid Amru Sentul
+S|KL652|MAKPEM
+S|KL2052|SMK La Salle & D7
+S|KL992|Kg Chubadak Tambahan
+S|KL993|Kg Chubadak Hulu
+S|KL994|Kg Chubadak Hulu (Utara)
+S|KL995|Kg Padang Balang
+S|SL510|Ayuman Suites (Opp)
+S|SL106|SK Sg Pusu (Opp)
+S|SL107|SK Gombak Utara (Opp)
+S|SL498|Kg Sg Pusu (Utara)
+S|SL499|Kg Sg Chincin (Selatan)
+S|SL108|Kg Sg Chinchin
+S|SL113|Masjid Sg Chinchin
+S|SL114|Kg Sg Chincin (Timur)
+S|SL115|Batu 8 Gombak
+S|SL116|Lembah Pinggiran Sg Chincin
+S|SL497|Batu 8 Gombak Utara
+S|SL143|Masjid Zakaria Gombak
+S|SL117|Taman Rawiyah Sulaiman Jaya
+S|SL138|Taman Permai Jaya (S)
+S|SL118|Kg Sg Salak Bt 10
+S|SL135|Kg Sungai Salak
+S|SL119|Desa Makmur
+S|SL130|Hentian Batu 11
+S|SL495|Kg Batu 11
+S|SL121|Skem Business Centre (Opp)
+S|SL122|Hospital Orang Asli
+S|SL185|Pinggiran Bt Caves (Selatan)
+S|SL786|Medan Selera Pinggiran
+S|SL189|Medan Selera Pinggiran
+S|SL191|Pinggiran Bt Caves (Selatan)
+S|SL205|SK Taman Seri Gombak 2 (Opp)
+S|SL506|Taman Prima Sri Gombak
+S|SL470|Masjid Ar-Rahimah
+S|SL471|SRA Rakyat Darul Mujahidin
+S|KL1796|Taman Koperasi Polis 1
+S|KL1794|Taman Pelangi
+S|KL1793|Taman Pelangi
+S|KL1795|Taman Koperasi Polis
+S|SL468|Raudhatul Sakinah
+S|SL469|Masjid Ar-Rahimah
+S|KJ884|Komersial Seksyen 4
+S|KJ885|SMK Jalan Empat
+S||Jalan 4/5D
+S||Surau Al-Kauthar
+S||Pangsapuri Anggun (Opp)
+S||Surau Jubli Perak Al-Ikhwan (Opp)
+S|KJ925|Simpang 4/8E
+S||SK Jalan Empat
+S||Surau Al-Sobah
+S||SK Jalan Tiga
+S||SMK Jalan Tiga
+S||Perumahan Seksyen 3/2
+S|KJ454|Bandar Baru Bangi Seksyen 3 (Selatan)
+S|KJ513|Bandar Baru Bangi Seksyen 2 (Selatan)
+S|KJ514|Pangsapuri Sri Cempaka
+S|KJ515|Petronas Seksyen 16
+S|KJ525|Kompleks Pentadbiran Hulu Langat
+S||Mahkamah Syariah Bangi
+S||Petronas Seksyen 9 Bangi
+S|KJ429|Komersial Seksyen 8 Bandar Baru Bangi
+S||Seksyen 6 Puncak Bangi
+S|KJ516|Bandar Baru Bangi Seksyen 2 (Utara)
+S|KJ519|Pangsapuri Sri Cempaka
+S|KJ520|Bandar Baru Bangi Seksyen 2 (Selatan)
+S|KJ521|Bandar Baru Bangi Seksyen 3 (Selatan)
+S||Perumahan Seksyen 3/4A
+S||Pangsapuri PKNS Seksyen 3
+S||SK Jalan Tiga (Opp)
+S||Surau Al-Sobah (Opp)
+S||SK Jalan Empat (Opp)
+S|KJ919|Simpang 4/8E
+S|KJ920|Surau Jubli Perak Al-Ikhwan
+S|KJ922|Petronas Unikeb 2
+S|KJ923|Jalan 4/3
+S|KJ931|Komersial Seksyen 4
+S|SA301|Pangsapuri Nilam Sari
+S|SA302|Pangsapuri Nilam Sari (Utara)
+S|SA303|SK Seksyen 7 (Utara)
+S|SA310|Masjid Seksyen 7 (Opp)
+S|SA311|Pangsapuri PKNS Seksyen 7 (Barat)
+S|SA312|Pangsapuri PKNS Seksyen 7 (Selatan)
+S|SA313|LRT Seksyen 7 Pintu A
+S|SA316|Komersial Seksyen 7 (Utara)
+S|SA865|Pusat Komersial Seksyen 7 (Timur)
+S||Jusco
+S|BD145|Mutiara Bukit Raja
+S||Rumah Teres
+S||Bdr Bkt Raja
+S||Bdr Ellis
+S||Maybank Setia Alam (Opp)
+S||Giant Klang Sentral (Opp)
+S||Klang Sentral
+S||Giant Klang Sentral
+S||Maybank Setia Alam
+S|SA825|Setia Avenue (Utara)
+S|SA821|Setia City Mall
+S||Proton (Opp)
+S||Shell
+S||Futsal
+S||Kedai Yamaha
+S||BHP
+S||Masjid Meru
+S||SK Sg Binjai
+S||SMK Meru (Opp)
+S||Tmn Putra
+S||Bt 7 1/2, Klinik Anur
+S||Tmn Iskandar/Surau
+S||Sek Agama
+S||Masjid
+S||Pdg
+S||Kedai A/Cond
+S||Tmn Sri Jaya/Surau
+S||Bengkel Kereta Bkt Cherakah
+S||Dusun
+S||Spg FELDA Bkt Cherakah
+S||Kedai A/Cond (Opp)
+S||Pdg Bkt Cherakah
+S||Spg Jln Rebung
+S||Spg Kg/Sek Ugama
+S||Jln Iskandar/Surau
+S||Taman Meru/Rest Maimun
+S||SMK Meru
+S||BSN Pekan Meru
+S||Klinik Fitrah
+S||Hyrax Oil
+S||Kilang Komponen
+S||Proton
+S|SA820|Setia City Mall
+S||Dewan Sri Gading
+S|SA785|Damai 15 Residence
+S||Pangsapuri Semarak
+S|SA798|SMK Setia Alam
+S|SA799|SK Setia Alam
+S||Dataran Setia Prima
+S||Bdr Bkt Raja/Jotun
+S||Kedai PSM
+S|BD190|Mutiara Bukit Raja
+S||Pers Bkt Raja
+S||TAMCO
+S|SA283|Masjid Seksyen 7
+S|SA285|Pangsapuri Nilam Sari (Opp)
+S|SA300|Tasik Seksyen 7
+S|SJ683|LRT Bandar Puteri
+S|SJ479|Perindustrian Bukit Puchong
+S|SJ480|Koi Tropika Condominium
+S|SJ481|Kg Pasir Puchong
+S|SJ704|Seri Jati, Puchong Hartamas
+S|SJ706|Pangsapuri Seri Jati
+S|SJ711|Kim Crest
+S|SJ712|Puteri Hills
+S|SJ456|Bandar Puteri 10
+S|SJ457|Bandar Puteri (Timur)
+S|SJ459|Bandar Puteri (Tengah)
+S|SJ460|Petronas Bandar Puteri
+S|SJ470|Serena Terrace House
+S||The Cube
+S||Pangsapuri Sri Alpinia
+S|SJ661|Pangsapuri Sri Pinang/SJKC Kheng Chee
+S|SJ441|Perumahan Wawasan 2
+S|SJ452|Hospital Columbia Puchong
+S|SJ478|Giant Bandar Puteri Puchong (Opp)
+S||LRT Dato Menteri Pintu A
+S|SA367|Dataran Kemerdekaan
+S||Masjid Negeri
+S|SA857|Masjid SSAAS
+S||Taman Lembah Bukit SUK (Opp)
+S|SA357|Perumahan Seksyen 4
+S|SA965|Pasar Sek 6 (Opp)
+S|SA966|Pasar Seksyen 6
+S||SK Seksyen 6
+S||Pangsapuri PKNS Blok 19
+S|SA317|Pangsapuri Seksyen 8 (Barat)
+S||Surau Nurul Iman
+S||Nuang Hills
+S|SA318|Perumahan Palatium/Dewan MBSA
+S||KAFA Integrasi Bukit Bandaraya
+S||Kebun Komuniti Palatium Bukit Bandaraya
+S||Dewan MBSA Bukit Bandaraya
+S||Pangsapuri Seri Nuang/Nuang Hills
+S||Surau Nurul Iman (Opp)
+S|SA324|Pangsapuri Seksyen 8 (Barat)
+S|SA45|Pangsapuri PKNS Seksyen 8
+S||Kelab SUK Selangor
+S||Mahkamah Shah Alam (Seksyen 5)
+S||Taman Lembah Bukit SUK
+S|SA356|Kompleks Mahkamah SSAAS
+S|SA796|Bangunan Sultan Idris Shah
+S||Taman Awam Shah Alam
+S|SA368|Balai Polis Seksyen 11
+S|SA941|Menara LHDN
+S||LRT Dato Menteri Pintu B
+S|SA5|SACC Kompleks PKNS (Opp)
+S|SA17|Kompleks PKNS/SACC
+S|BD110|LRT Taman Selatan Pintu A
+S|BD60|LRT Taman Selatan Pintu B
+S|BD407|Taman Petaling Indah
+S|BD411|Perumahan Taman Chi Liung
+S||Perumahan Taman Chi Liung (Barat)
+S||Komersial Bayu Perdana (Utara)
+S|BD408|Komersial Bayu Perdana
+S|BD520|Taman Bayu Perdana (Tengah)
+S|BD521|Komersial Taman Chi Liung
+S|BD601|Perumahan Taman Chi Liung
+S|BD602|Flat Taman Chi Liung
+S||Perumahan Kg Sijangkang
+S|BD473|SJKC Pandamaran B (Opp)
+S||Komersial Kg Pandamaran
+S|BD474|Gerai Kg Baru Pandamaran
+S|BD475|SJKC Pandamaran A (Opp)
+S|BD476|Kuarters JUPEM Selangor (Opp)
+S||Perumahan Jalan Empat
+S|BD477|Rumah Pangsa Pandamaran
+S|BD478|Kompleks Sukan Pandamaran
+S||SMK Raja Lumu
+S|BD524|Dewan Sukan Pandamaran
+S|BD525|Taman Bayu Perdana (Barat)
+S|BD526|Pangsapuri Sri Angkasa
+S|BD609|Pangsapuri Sri Bayu
+S|BD409|Komersial Bayu Perdana
+S||Perumahan Taman Palm Grove (Barat)
+S|BD410|Perumahan Taman Palm Grove
+S|BD412|Perumahan Taman Petaling Indah
+S|SA411|Hab Taman Sri Muda
+S|SA417|Masjid Taman Sri Muda (Opp)
+S|SA416|Taman Sri Muda Seksyen 25
+S|SA418|Seksyen 23
+S|SA422|Seksyen 23 (Utara)
+S|SA423|Seksyen 19 (Selatan)
+S|SA936|Perumahan Seksyen 18
+S|SA937|SMK Seksyen 18
+S|SA938|Balai Polis Seksyen 15
+S|SA379|Dataran Otomobil
+S|SA380|Naza Warehouse (Opp)
+S|SA382|Perindustrian Seksyen 15
+S||Pasar Seni (Platform B3 - B4)
+S||SK Brickfields 2
+S|SA329|Melewar
+S|SA330|Goodyear
+S|SA332|Komersial Seksyen 15
+S|SA333|Medan Selera Seksyen 15
+S|SA334|Dataran Otomobil (Timur)
+S|SA335|Kompleks FELDA
+S|SA933|Balai Polis Shah Alam (Opp)
+S|SA934|SMK Seksyen 18 (Opp)
+S|SA935|Seksyen 19 (Utara)
+S|SA425|Seksyen 23 (Barat)
+S|SA454|Seksyen 19 (Selatan)
+S|SA421|Seksyen 23 (Utara)
+S|SA388|Seksyen 23 (Selatan)
+S|SA389|Taman Sri Muda Seksyen 25 (Utara)
+S|SA392|Masjid Taman Sri Muda
+S|SA405|Hab Taman Sri Muda
+S|SA407|Apartment Andorra
+S|SA408|Komersial Seksyen 25
+S|SA406|SMK Taman Sri Muda (Timur)
+S|SJ629|Taman Perindustrian USJ1
+S|SJ630|SJKC Chee Wen (Opp)
+S|SJ537|IPD Subang Jaya (Opp)
+S|SJ546|LRT Taipan
+S|SJ692|BRT USJ 7
+S|SJ633|Da Men Mall (Opp)
+S|SJ634|Summit USJ (Opp)
+S|SJ695|Flat SS13 (Opp)
+S|SJ636|Kompleks 3K (Opp)
+S|PJ229|Kompleks 3C (Opp)
+S|PJ294|Sunway Clio (Opp)
+S|PJ614|Masjid Al-Husna
+S|PJ178|BRT Mentari
+S|PJ179|Sunway Mentari (Barat)
+S|PJ180|Sunway Mentari (Timur)
+S|PJ560|Icon City
+S|KL2213|Pasar Seni (Platform B5 - B6)
+S|PJ622|Perumahan PJS 6
+S|PJ580|BHP Sunway Mentari
+S|SJ65|Kompleks 3K
+S|SJ686|Segi College
+S|SJ66|Summit USJ
+S|SJ36|USJ 10 Taipan (Barat)
+S|SJ37|USJ 9 (Barat)
+S|SJ28|USJ 9 (Selatan)
+S|PJ137|Terminal Taman Medan
+S|PJ138|PJS 4 (Timur)
+S|PJ139|PJS 4 (Barat)
+S|PJ140|PJCC
+S|PJ141|PJ South City
+S|PJ143|Surau Madrasatul Imaniya
+S|PJ730|Flat Desa Mentari
+S|PJ731|KTM Kg Dato Harun (Utara)
+S|PJ733|Taman Maju Jaya
+S|PJ734|Taman Petaling Utama
+S|PJ412|Apt Inai Court
+S|PJ413|UiTM PJ (Opp)
+S|PJ415|Terminal Bas (Opp)
+S|PJ456|Perpustakaan Komuniti PJ (Opp)
+S|PJ460|Kompleks Arena PJ (Opp)
+S|PJ432|Wisma PERKESO (Opp)
+S|PJ434|Dewan Sivik MBPJ
+S|PJ472|PJ Church
+S|PJ474|SK La Salle (Selatan)
+S|PJ448|SMK (P) Assunta (Opp)
+S|PJ133|Sheraton PJ
+S|PJ757|Wisma IEM
+S|PJ451|Wisma PERKESO
+S|PJ452|Kompleks Arena PJ
+S|PJ453|Perpustakaan Komuniti PJ
+S|PJ469|Terminal Bas
+S|PJ455|Mahkamah Syariah
+S|PJ411|Apt Inai Court (Opp)
+S|PJ737|Flat Taman Peransang
+S|PJ739|Taman Dato Harun
+S|PJ741|Desa Mentari Fasa 4 (Utara)
+S|PJ145|Gerai PJS 2C
+S|PJ742|PJ South City
+S|PJ147|PJCC
+S|PJ148|PJS 4 (Barat)
+S|PJ149|PJS 4 (Timur)
+S|SA497|LRT Kerjaya Pintu B
+S|SA486|Batu Tiga Industrial Park
+S||Condominium Prima U1
+S|SA132|Avenue Crest (Opp)
+S|SA133|Kg Kebun Bunga (Utara)
+S|SJ569|Pangsapuri Suria Subang
+S|SJ570|Subang Hitech Industrial Park
+S||Pandora/Paloma Residences
+S||Alira/Amika Residences
+S||Subang Hitech (Utara)
+S||Subang Hitech (Timur)
+S||Subang Hitech (Selatan)
+S||Subang Hitech (Barat)
+S||Subang Hitech (Fujikura)
+S|SJ571|Tropicana Metro Park
+S|SJ572|Surau Nurul Hidayah
+S|SJ700|KTM Batu 3
+S|SJ573|Kilang Gula CSR
+S||Wisma Samudra
+S||Utropolis Mall
+S|SA491|Proton Casting Plant Glenmarie
+S||LRT UiTM Shah Alam Pintu B
+S|SA342|SRA Seksyen 16
+S|SA586|Perindustrian Seksyen 16 (Nestle)
+S||Masjid Al-Hidayah Seksyen 18
+S||SJKT Sg Renggam
+S||Komersial Seksyen 18
+S|SA595|Flat Seksyen 18
+S|SA596|Padang/Perumahan Seksyen 18
+S|SA543|Flat Seksyen 24
+S|SA468|Pangsapuri Alunan Bayu
+S|SA469|Komersial Seksyen 24
+S||Flat Seksyen 24
+S|SA470|Kolej Tingkatan Enam Shah Alam (Opp)
+S||Flat PKNS Seksyen 24 (Blok 79)
+S|SA480|Pusat Jagaan Alhafiz
+S|SA546|Kolej UiTM Seksyen 18
+S|SA583|Perindustrian Seksyen 16
+S|SA584|Perindustrian Seksyen 16 (Timur)
+S|SA339|Flat PKNS/Masjid Raja Tun UDA
+S|SA866|Kuarters SUK
+S|SJ705|LRT Putra Height
+S|SJ518|Giant Putra Heights
+S|SJ519|Taman Putra Permai Seksyen 10
+S|SJ520|Komersial Putra Heights
+S|SJ521|Pangsapuri Sri Mutiara
+S|SA77|Taman Alam Megah (Selatan)
+S|SA78|Flat Taman Alam Megah
+S|SA80|SK Taman Alam Megah
+S|SA81|Taman Rekreasi Alam Megah
+S|SA83|BHP Alam Megah
+S|SA86|Taman Alam Megah
+S|SA87|HICOM Industrial (Timur)
+S|SA89|Kobakin
+S|SA90|Clariant
+S|SA91|Seksyen 26 (Selatan)
+S|SA51|Flat Proton (Barat)
+S|SA125|Kg Baru HICOM
+S|SA127|Taman Perindustrian Subang Utama
+S|SA128|Taman Perindustrian (Utara)
+S|SA462|Seksyen 20 (Timur)
+S|SA464|Seksyen 20 (Utara)
+S|SA860|Tiong Nam Industrial Park
+S|SA862|IPC Shah Alam
+S|SA129|Taman Perindustrian (Utara)
+S|SA130|BHP/McD (Selatan)
+S|SA134|Seksyen 26 (Barat)
+S|SA135|Kg Baru HICOM
+S|SA93|Flat Taman Bunga Raya (Barat)
+S|SA96|HICOM Industrial
+S|SA100|BHP Alam Megah (Opp)
+S|SA103|Taman Rekreasi Alam Megah
+S|SA104|SK Taman Alam Megah (Opp)
+S|SA70|SMK Alam Megah 2
+S|SA71|Flat Taman Alam Megah
+S|SA72|Taman Alam Megah (Selatan)
+S|SJ522|Pangsapuri Sri Mutiara (Opp)
+S|SJ523|Komersial Putra Heights (Opp)
+S|SJ524|Taman Putra Permai Seksyen 9
+S|SJ531|Giant Putra Heights (Opp)
+S|SA861|Seksyen 20 (Utara)
+S|SA419|Pusat Perniagaan Jubli 20 (Selatan)
+S|SA420|Komersial Seksyen 19
+S|SA142|Komersial Kemuning Utama
+S|SA143|Taman Sri Kemuning
+S|SA144|Petron Bukit Kemuning
+S|SA163|Seksyen 32 (Utara)
+S|SA164|Seksyen 32 (Selatan)
+S|SA166|Pangsapuri Kemuning Aman
+S|SA167|Kemuning Greenhills
+S|SA168|Bukit Rimau (Utara)
+S|SA216|Kota Kemuning Central Lake
+S|SA217|Kota Kemuning Business Park
+S|SA218|Canal Garden
+S||Gamuda Walk Mall
+S|SA223|Chinese Taipei School KL
+S|SA224|Pangsapuri Kenangan
+S|SA225|Kemuning Greenhills
+S|SA226|Pangsapuri Kemuning Aman (Opp)
+S|SA228|Seksyen 32 (Selatan)
+S|SA229|Seksyen 32 (Utara)
+S|SA231|Taman Sri Kemuning
+S|SA232|Taman Sri Kemuning
+S|SA235|Komersial Kemuning Utama
+S|SA409|Taman Sri Muda Seksyen 25
+S|SA410|Blok 3P
+S|SA455|Komersial Seksyen 19
+S|SA456|Pusat Perniagaan Jubli Perak
+S|SA461|Hentian Jubli Perak
+S|SJ463|KPJ Hospital
+S||LRT Stadium Shah Alam
+S||TTDI Sentralis Shah Alam
+S|SA498|Monfort (Opp)
+S|SA499|Pangsapuri Sri Melewar (Opp)
+S|SA500|TTDI Jayamas 1
+S|SA501|Taman TTDI Jaya (Utara)
+S|SA502|SK TTDI Jaya
+S|SA503|Seksyen U8
+S|SA504|Space U8 Mall (Opp)
+S|SA505|Bomba Bukit Jelutong (Opp)
+S|SA506|Bukit Jelutong (Timur)
+S|SA519|Sunway Kayangan
+S|SA531|Kolej Jasmine, UiTM Puncak Perdana (Opp)
+S|SA532|UiTM Puncak Perdana (Barat)
+S||SK Puncak Perdana/Casa Suria
+S||Dewan Baiduri MBSA Sunway Alam Suria
+S||Villa Suria
+S|SA541|Sunway Kayangan
+S||Perumahan Sunway Kayangan
+S||Pangsapuri Sunway Sinar
+S|SA507|Bukit Jelutong (Timur)
+S|SA508|Bomba Bukit Jelutong
+S|SA509|Space U8 Mall
+S|SA510|Seksyen U8
+S|SA511|SK TTDI Jaya (Opp)
+S|SA512|Taman TTDI Jaya (Utara)
+S|SA513|TTDI Jayamas 1
+S|SA514|Pangsapuri Sri Melewar
+S|SA515|Monfort
+S|KL1412|Hab Pantai Hillpark
+S|KL1413|Pantai Murni
+S|KL1414|Centrio Pantai Hillpark
+S|KL2132|Pantai Hillpark (Barat)
+S|KL1420|Taman Bukit Angkasa Blok 6
+S|KL1800|PPR Sri Pantai (Barat)
+S|KL1801|Angkasapuri
+S|KL1802|Khaya Residence
+S|KL111|Central Market
+S||Bangkok Bank 2
+S|KL109|Central Market (Opp)
+S|KL110|Pasar Seni (Platform F1 - F2)
+S|KL1803|KTM Angkasapuri
+S|KL1437|Taman Bukit Angkasa (Timur)
+S|KL2129|Flat Sri Angkasa 2
+S|KL2130|PPR Kerinchi
+S|KL2131|Pantai Hillpark
+S|KL1401|Komersial Pantai Hillpark
+S|KL1402|Pantai Murni
+S|PJ577|Kampung Chempaka
+S|PJ5|Prima Avenue (Selatan)
+S|PJ6|Prima Avenue
+S|PJ7|Dataran Prima Condominium (Opp)
+S|PJ583|LRT Damansara Idaman/Aman Suria
+S|PJ8|Taman Bukit Mayang Mas
+S|PJ523|Pangsapuri Damai/Asrama Tropicana
+S|PJ524|Pangsapuri Permai
+S|PJ805|Mutiara Tropicana
+S|PJ584|Taman Bukit Mayang Emas
+S|PJ2|LRT Damansara Idaman/Aman Suria
+S|PJ3|Dataran Prima Kondominium
+S|PJ4|Prima Avenue
+S|PJ578|Komersial SS25
+S|PJ686|Kelana Putri Condominium
+S|PJ576|LRT Subang (Opp)
+S|PJ571|Kelana Mahkota (Opp)
+S|PJ759|Kelana Centre Point
+S|PJ572|Glomac Boulevard
+S||Plaza Glomac
+S|PJ684|Kelana Business Centre/LRT Glenmarie
+S|PJ566|Shang Villa Condominium
+S|PJ567|Stadium Kelana Jaya
+S|PJ695|Kelana Jaya Park (Selatan)
+S|PJ685|Plaza Kelana Jaya
+S||Plaza Shah Alam
+S|SA48|Komersial Seksyen 9
+S||Dewan Jenjarom (Opp)
+S||Pusat Akuatik Seksyen 13
+S|SA255|Pusat Komersial Worldwide (Opp)
+S||AEON Mall Shah Alam
+S|SA247|Pusat Komersial Seksyen 13
+S|SA752|Politeknik SSAAS
+S|SJ574|Apartment Indahria
+S||KTM Batu 3
+S|SA962|Kg Kebun Bunga (Selatan)
+S|SA946|Masjid Fastabiqul
+S|SA961|Seksyen 22/Petronas
+S|SA384|Seksyen 22
+S|SA385|Kg Kebun Bunga/Petronas
+S|SA131|Kg Kebun Bunga/Petron
+S|SA386|Avenue Crest
+S||Politeknik SSAAS (Opp)
+S||MSU
+S||AEON Mall Shah Alam (Opp)
+S|SA254|Pusat Komersial Worldwide
+S||Pusat Akuatik
+S||Dewan Jenjarom
+S|SA22|SMA Tengku Ampuan Jemaah
+S||Kompleks SMS (Opp)
+S||Pangsapuri Jaya (Opp)
+S||Pangsapuri Ilham
+S||SMK TTDI Jaya
+S||Masjid Al Itisam
+S||Radia Gallery
+S||Radia Residence (Opp)
+S||Komersial Bukit Jelutong
+S||SK Bukit Jelutong (Opp)
+S||SMK Bukit Jelutong (Opp)
+S|SA517|Komersial D'Pangkin
+S||SMK Bukit Jelutong
+S||SK Bukit Jelutong
+S||Pusat Komersial D'Bayu
+S||Radia Residence
+S||Masjid Al Itisam (Opp)
+S||SMK TTDI Jaya (Opp)
+S||Pangsapuri Ilham (Opp)
+S||Pangsapuri Jaya
+S||Kompleks SMS
+S||Perumahan Pinggiran USJ
+S|SJ587|Kolej Vokasional Shah Alam
+S|SJ588|Sime UEP
+S||PPR Kg Baru HICOM
+S|SA459|Hospital KPJ
+S||Perumahan Seksyen 20
+S||Perumahan Seksyen 19
+S|SA446|Hotel De Palma (Opp)
+S||Pusat Perniagaan Suri Putri
+S|SJ589|Sime UEP
+S|SJ638|SM Teknik Vokasional (Opp)
+S||AISB
+S|SJ585|Taman Perindustrian Lion
+S||Kg Kebun Bunga Seksyen 22
+S|KL2137|Fakulti Undang-Undang UM
+S|KL1103|Kolej Kediaman Pertama UM
+S|KL1104|Jabatan Bioperubatan UM
+S|KL1107|Dewan Tunku Canselor UM
+S|KL1108|Pusat Asasi Sains UM
+S|KL1399|The Vertical
+S|KL1400|Flat Sri Angkasa
+S||Centrio Pantai Hillpark
+S||Condominium Andalusia
+S||Pantai Hillpark Phase 5
+S||Pusat Komuniti Lembah Pantai
+S||Inwood Residences
+S|KL1438|Bangsar South
+S|KL1439|Nexus Bangsar South
+S|KL2134|Flat PKNS Kerinchi
+S|KL2311|LRT Dato' Keramat
+S|KL2310|LRT Dato' Keramat/Kuarters JUPEM
+S|KL2312|Taman Datuk Keramat (Utara)
+S|KL2313|Taman Tasik Keramat/LRT Jelatek (Opp)
+S|AJ403|LRT Jelatek
+S|KL2315|PPR DBKL Jelatek
+S|KL217|Wickham Residence
+S|KL1661|Selangor Polo Club
+S|KL238|Desa Pandan Apartment (Utara)
+S|KL220|Mutiara Upper East Condominium
+S|KL1838|Menara Polo/SK Desa Pandan (Opp)
+S|KL221|Desa Pandan Apartment (Barat)
+S|KL1840|Desa Pandan Central (Timur)
+S|KL222|Desa Pandan Central (Tengah)
+S|KL1841|Desa Pandan Central/Petron
+S|KL260|Villa U Thant Apartment
+S|KL261|Desa Pandan Apartment J3 (Opp)
+S|KL262|Kuarters Kerajaan U-Thant
+S|KL263|Raintree Residence
+S|KL2269|Katana II Condominium
+S||Ampang 971 (Opp)
+S|KL264|Villa Aman Condominium
+S|KL2314|Picasso Residence
+S|KL2309|Taman Dato Keramat (Selatan)
+S|KL1100|LRT Kerinchi
+S|KL2139|PPR Sri Pantai (Barat)
+S|KL2140|KTM Pantai Dalam
+S|KL1804|Apartment Pantai Indah
+S|KL1805|Kg Pantai Dalam
+S||Klinik Komuniti Kerinchi
+S||Taman Bukit Angkasa
+S||LRT Perindustrian Puchong
+S|SJ330|Pusat IT Komuniti/Taman Merak
+S|SJ331|TM Kinrara
+S|SJ332|Apartment Sri Cempaka
+S|SJ333|Perumahan Aman Sari
+S|SJ334|Taman Bukit Kuchai
+S|SJ340|Jejantas Taman Kinrara
+S|KL1342|Menara IIP (Opp)
+S|KL1343|OUG Parklane (Opp)
+S|KL1344|Caltex Taman Kuchai
+S|KL1345|Masjid Jamek Petaling
+S|KL1346|Pangsapuri Sri Jati (Opp)
+S|KL1347|Masjid Abdul Rahman (Opp)
+S|KL1271|Taman Yarl (Utara)
+S|KL1933|Pasar Seni (Platform E1 - E3)
+S|KL1270|Taman Yarl (Utara)
+S|KL1348|Masjid Abdul Rahman
+S|KL1349|Pangsapuri Sri Jati
+S|KL1351|Nest Residence (Opp)
+S|KL1352|Shell Taman Kuchai
+S|KL1353|OUG Parklane
+S|SJ352|Bhpetrol Bukit Kuchai
+S|SJ353|Bukit Kuchai
+S|SJ354|Bhpetrol
+S|SJ358|Komuniti Puchong Jaya (Opp)
+S|SJ601|Jejantas SK Puchong Utama 3
+S||LRT Klang Jaya Pintu A
+S|BD530|Surau Al-Hidayah
+S|BD531|Giant Bukit Tinggi Klang (Opp)
+S|BD597|SMK Bukit Tinggi
+S||Flat Bandar Bukit Tinggi
+S|BD491|Pandamaran
+S|BD492|Taman Ehsan Jaya
+S|BD493|Taman Perindustrian Pandamaran
+S|BD494|Kolej Wit
+S|BD495|Sobena Jaya Industrial Park (Utara)
+S||Komersial Taman Pendamar Indah
+S|BD496|Sobena Jaya Industrial Park (Selatan)
+S||Komersial Taman Kota Pendamar
+S||Pendamar Villa
+S||Pangsapuri Pendamar A
+S||Pangsapuri Pendamar B
+S||Flat Taman Suria Pendamar
+S||Perumahan Taman Suria Pendamar
+S|BD455|Sobena Jaya Industrial Park (Utara)
+S|BD456|Kolej Wit (Opp)
+S|BD457|Taman Perindustrian Pandamaran
+S||Perumahan Taman Ehsan Jaya
+S||Pangsapuri Taman Permai Indah
+S|BD599|SRA Pandamaran Jaya
+S||Kampung Sijangkang
+S||Flat Bandar Bukit Tinggi (Selatan)
+S||Flat Bandar Bukit Tinggi (Utara)
+S|BD600|SMK Bukit Tinggi (Opp)
+S||Giant Bukit Tinggi
+S|BD528|Giant Bukit Tinggi Klang
+S||LRT Jambatan Kota Pintu A
+S|BD21|Masjid Bandar Klang Utara
+S|BD22|Hotel Goldcourse
+S|BD23|SMJKC Pin Hwa
+S|BD24|Pusat Bandar Klang (Utara)
+S|BD580|Wisma Hafiz
+S||Pusat Informasi MPK
+S|BD398|JKR Daerah Klang
+S|BD399|Komersial Taman Teluk Pulai
+S|BD400|Perumahan Taman Teluk Pulai
+S|BD401|Klinik Kesihatan Sungai Bertek (Opp)
+S|BD402|Taman Teluk Pulai (Barat)
+S||SAR KAFA Integrasi Darul Ulum
+S|BD362|Masjid Darul Muttaqin
+S|BD363|Kg Sungai Udang/Pangsapuri Anggerik
+S|BD364|Kg Sungai Udang (Barat Laut)
+S|BD365|Kg Sungai Udang (Barat)
+S|BD382|Kg Teluk Kecil
+S|BD383|Kg Sungai Udang (Barat Daya)
+S|BD384|SK Sungai Udang/SK Telok Gadong
+S|BD385|Kg Sungai Udang (Selatan)
+S|BD386|Komersial Taman Emas
+S||Komersial Kg Sungai Udang
+S|BD387|Taman Teluk Pulai (Barat)
+S|BD388|Klinik Kesihatan Sungai Bertek
+S|BD389|Taman Kota Jaya
+S|BD390|Taman Wangi
+S|BD391|Sam Sultan Hisamuddin
+S||Balai Polis Klang
+S|SA274|LRT Seksyen 7 Pintu B
+S|SA275|Pangsapuri PKNS Seksyen 7 (Opp)
+S|SA284|SK Seksyen 7 (Opp)
+S||Perumahan Jalan Kristal
+S||Apartment Kristal Height (Opp)
+S||Football Inc Lakeside Training Centre
+S||SMK Seksyen 7 (Opp)
+S||Komersial Jalan Platinium
+S||Perumahan Jalan Platinium
+S||Pangsapuri Danaumas
+S||Taman Tasik Seksyen 7
+S||UiTM - Dewan Agung Tuanku Canselor
+S|SA273|Komersial Seksyen 7
+S|KL1681|Hab Desa Sri Hartamas
+S|KL1484|Lanai Kiara (Opp)
+S|KL1683|Garden International School
+S|KL1711|Casa Kiara
+S||Trinity Pentamont
+S|KL1590|Impian Villas
+S|KL542|Kg Segambut Dalam (Selatan)
+S|KL1712|Kg Segambut Dalam
+S|KL1587|Masjid Al-Ubudiah
+S|KL544|Klinik Kesihatan Segambut
+S|KL545|Surau Ikhwaniah (Opp)
+S|KL521|Kg Segambut Bahagia (Barat)
+S||KTM Komuter Segambut
+S|KL524|SMK Segambut
+S|KL533|SJKC Khai Chee
+S|KL534|Tan Chong Motor
+S|KL914|Taman Segambut (Barat)
+S|KL535|Menara TKSS (Opp)
+S|KL941|Taman Segambut (Timur)
+S|KL1065|Masjid Negara
+S|KL1934|Muzium Tekstil Negara
+S|KL103|Maybank
+S|KL104|Lin Ho
+S|KL105|LRT Masjid Jamek
+S|KL39|Menara DBKL
+S|KL536|Menara TKSS
+S|KL537|Taman Segambut (Barat)
+S|KL539|Temple Segambut
+S|KL540|SJKC Khai Chee (Opp)
+S|KL541|SMK Segambut (Opp)
+S|KL1581|Kg Segambut Bahagia (Barat)
+S|KL1583|Surau Ikhwaniah
+S|KL1584|Klinik Kesihatan Segambut (Opp)
+S|KL1586|Masjid Al-Ubudiah (Opp)
+S|KL1588|Kg Segambut Dalam (Selatan)
+S|KL1589|Impian Villas (Opp)
+S||Residensi Sefina
+S|KL1674|Kiara 1888
+S|KL1482|Garden International School
+S|KL1483|Flora Murni Residence
+S|KL1762|Pusat Khidmat Lembah Pantai
+S|KL1143|Bangsar Park (Selatan)
+S|KL1158|Komersial Bangsar Baru
+S|KL1145|Bangsar Park (Utara)
+S|KL1136|Bangsar Shopping Center (Opp)
+S|KL1137|Sri Penaga Condominium
+S|KL1917|Masjid Saidina Umar (Opp)
+S|KL1906|Masjid Saidina Umar
+S|KL1175|HP Towers
+S|KL1138|Bangsar Shopping Center (Timur)
+S|KL1153|Bangsar Park (Selatan)
+S|KL1154|Pusat Khidmat Lembah Pantai
+S||Taman Kota Cheras Fasa 1
+S|KJ39|SK Bt 9 (Opp)
+S|KJ40|Balai Polis Bt 9 (Opp)
+S|KJ53|Pos Malaysia Bt 9 (Opp)
+S|KJ54|Klinik Kesihatan Bt 9
+S|KJ55|Taman Sri Melaka
+S|KJ56|Kg Bkt Raya
+S|KJ57|SK Bukit Raya
+S|KJ59|Idaman Villas
+S|KJ60|Kg Bukit Raya (Selatan)
+S|KJ61|Balai Raya Kg Bkt Raya
+S|KJ663|Taman Langat Ceria
+S||Tmn Desa Pelangi
+S|KJ64|SK Sg Serai
+S|KJ66|SAR Sg Serai
+S|KJ67|Kg Sg Serai
+S|KJ68|Taman Bukit Sekawan
+S|KJ69|Taman Lagenda Suria
+S|KJ70|Taman Cempaka
+S|KJ71|Taman Sri Nanding
+S|KJ72|Madrasah Kg Dusun
+S|KJ73|Kg Sg Michu
+S|KJ74|Dewan Dato Nazir
+S|KJ75|Pertubuhan Peladang
+S|KJ77|SMK Abdul Jalil
+S|KJ78|Kg Rantau Panjang
+S|KJ79|FELCRA Semungkis
+S|KJ80|Kg Sg Semungkis
+S|KJ81|Taman Sri Kundang
+S|KJ82|Balairaya Kg Bt 15
+S|KJ83|Kg Dusun Tua
+S|KJ84|IKBN (Opp)
+S|KJ85|SRA Dusun Tua
+S|KJ86|Masjid Al-Muttaqin
+S|KJ87|SK Dusun Tua
+S|KJ88|Balairaya Bt 17 (Opp)
+S|KJ89|Pusat Pertanian Bt 18
+S|KJ90|Taman Impian Warisan Bt 18
+S|KJ114|Pekan Bt 18 (Timur)
+S|KJ116|Kg Mampir/Bt 20
+S|KJ117|SRA Sg Lui (Opp)
+S|KJ122|Kg Ulu Lui
+S|KJ125|Daman Desa Kerinchi
+S|KJ126|Dewan Sg Lui (Opp)
+S|KJ127|SK Sg Lui (Opp)
+S|KJ128|SRA Sg Lui
+S|KJ133|Taman Cempaka Lui
+S|KJ134|SJKC Chong Hwa Bt 18
+S|KJ135|Pusat Pertanian Bt 18
+S|KJ136|Balairaya Bt 17
+S|KJ137|KS Dusun Tua (Opp)
+S|KJ138|Masjid Al-Muttaqin (Opp)
+S|KJ139|SRA Dusun Tua
+S|KJ140|IKBN
+S|KJ141|Kg Dusun Tua
+S|KJ142|Balairaya Kg Bt 15 (Opp)
+S|KJ143|Taman Sri Kundang
+S|KJ144|Kg Sg Semungkis
+S|KJ145|Simpang FELCRA Semungkis
+S|KJ146|Kg Rantau Panjang
+S|KJ147|SMK Abdul Jalil (Opp)
+S|KJ148|Taman Indah Jaya
+S|KJ149|Pertubuhan Peladang (Opp)
+S|KJ150|Dewan Dato Nazir (Opp)
+S|KJ151|Kg Sg Michu
+S|KJ152|Kg Nanding
+S|KJ154|Taman Sri Nanding
+S|KJ155|Taman Desa Raya
+S|KJ157|Taman Bukit Sekawan
+S|KJ158|Kg Sg Serai
+S||Pembinaan Hj Ariffin
+S|KJ161|Balai Raya Kg Sg Serai
+S||Kg Sg Serai
+S|KJ164|Koleksi Anggerik
+S|KJ165|Tmn Desa Pelangi
+S|KJ166|Kg Bukit Raya
+S|KJ170|Idaman Villas (Opp)
+S|KJ210|SK Bukit Raya (Opp)
+S|KJ256|Langat Jaya Condominium
+S|KJ257|Taman Sri Melaka
+S|KJ258|Klinik Kesihatan Bt 9 (Opp)
+S|KL259|Pos Malaysia Bt 9
+S|KJ50|Balai Polis Bt 9
+S|KJ51|SK Bt 9
+S|KJ52|Taman Suntex
+S|KJ91|SRA Bt 18
+S|KJ92|Kg Kuala Perdik
+S|KJ93|SK Lubok Kelubi
+S|KJ94|SRA Kg Kuala Perdik
+S|KJ95|Masjid Kg Lubok Kelubi
+S|KJ96|Kg Padang
+S||Perumahan Jab Hutan
+S||Lubuk Manggis
+S||Sek Kuala Pangsun
+S||TNB Pangsun
+S||Kg Orang Asli
+S||Pondok Permai
+S|KJ108|Kg Padang
+S|KJ109|Masjid Kg Lubok Kelubi
+S|KJ110|SRA Kg Kuala Perdik
+S|KJ111|SK Lubok Kelubi (Opp)
+S|KJ112|Kg Kuala Perdik
+S|KJ113|SRA Bt 18
+S|KJ156|Taman Lagenda Suria
+S|AJ78|Kg Indah Permai (Timur)
+S|AJ79|Kg Indah Permai (Utara)
+S|AJ80|Kg Indah Permai (Barat)
+S|AJ81|Kg Tasek Permai (Utara)
+S|AJ82|Kg Tasek Permai (Selatan)
+S|AJ83|Pekan Tasek Permai
+S|AJ57|Merdeka Ria Industrial Park
+S|AJ58|Kg Baru Ampang
+S|AJ59|Apartment Merdeka Villa (Opp)
+S|AJ60|Merdeka Place
+S|AJ419|Temple Nine Emperor
+S|AJ105|Spectrum Mall
+S|AJ420|Temple Nine Emperor (Opp)
+S|AJ49|Merdeka Place
+S|AJ50|Apartment Merdeka Villa
+S|AJ328|Kg Baru Ampang
+S|AJ51|Merdeka Ria Industrial Park
+S|AJ418|SK Ampang Campuran (Opp)
+S|AJ147|Kg Ampang Campuran
+S|AJ142|Sri Taman Baru (Timur)
+S|AJ433|Petronas Permai Jaya
+S|AJ417|Dewan Kemas
+S|AJ84|Pekan Tasek Permai
+S|AJ85|Kg Tasek Permai (Selatan)
+S|AJ86|Kg Tasek Permai/Madrasah (Utara)
+S|AJ87|Kg Indah Permai (Barat)
+S|AJ88|Kg Indah Permai (Utara)
+S|AJ89|Kg Indah Permai (Timur)
+S|PPJ95|SRA Presint 9 (Opp)
+S|PPJ96|Pusat Perniagaan Presint 9E
+S|PPJ97|Kompleks Sekolah Putrajaya Presint 9 (Opp)
+S|PPJ99|Tasik Presint 11
+S|PPJ100|Kompleks Sekolah Putrajaya Presint 11 (Opp)
+S|PPJ115|Perumahan Presint 11A (Barat)
+S|PPJ134|Kompleks Sekolah Putrajaya Presint 11 (Barat)
+S|PPJ135|Perumahan Presint 11K
+S|PPJ149|Kompleks Sekolah Putrajaya Presint 9
+S|PPJ165|Medan Selera Presint 9
+S||Komersial Jalan Midah Besar
+S||Laman Midah Condominium
+S||Midah Ria Condominium
+S||Kuarters Hospital Rehabilitasi Cheras
+S||Padang Permainan Jalan Midah Besar (Opp)
+S|KL341|SK Taman Midah
+S||Perumahan Jalan 17/105 (Utara) (Opp)
+S||Midah Heights (Opp)
+S||Perumahan Jalan 17/105 (Selatan) (Opp)
+S||Padang Permainan Jalan 1/105 (Opp)
+S|KL346|Perindustrian Taman Midah
+S||The Holmes 2
+S||Masjid Saidina Othman (Opp)
+S|KL1976|Flat Taman Mulia 2
+S||LRT Bandar Tun Razak
+S||PPR Taman Mulia
+S|KL1960|Masjid Saidina Othman
+S|KL2390|Apartment Desa Bangsawan (Opp)
+S||The Holmes 2 (Opp)
+S||Balai Bomba Bandar Tun Razak
+S||Padang Permainan Jalan 1/105
+S||Perumahan Jalan 17/05 (Selatan)
+S||Midah Heights
+S||Perumahan Jalan 17/105 (Utara)
+S||SK Taman Midah (Opp)
+S||Padang Permainan Jalan Midah Besar
+S||Komersial Jalan Midah Besar (Opp)
+S||MRT BTHO
+S||Apartment Netizen
+S||Petronas Cheras Perdana (Opp)
+S||Taman Cheras Perdana Fasa 2
+S||SMK Cheras Perdana (Opp)
+S||Taman Cheras Perdana Fasa 3
+S||Taman Cheras Perdana Fasa 7
+S|KJ334|AEON Cheras Selatan
+S||Pusat Komersial C180
+S||Pangsapuri Suakasih
+S||Perumahan Suadamai
+S||SK BTHO 2
+S||SMK BTHO 2
+S||Petronas BTHO 2
+S||Apartment Minang Ria
+S||Pangsapuri Seri Murni
+S||SRA Taman Tun Perak (Opp)
+S||Pangsapuri Wira
+S||Pangsapuri Pahlawan
+S||Apartment Waja
+S||Petronas BTHO 2 (Opp)
+S||SMK BTHO 2 (Opp)
+S||SK BTHO 2 (Opp)
+S|KJ332|Pangsapuri Suakasih (Opp)
+S||Taman Cheras Perdana Fasa 6
+S||Taman Cheras Perdana Fasa 5
+S||SMK Cheras Perdana
+S||Taman Cheras Perdana Fasa 4
+S||Petronas Cheras Perdana
+S||Taman Megah 2
+S||Apartment Netizen (Opp)
+S|SA21|SAMT Tengku Ampuan Jemaah
+S|SA28|Perumahan Seksyen 10
+S|SA29|Plaza Shah Alam (Opp)
+S|SA30|Kuarters IPK Selangor
+S|SA322|Perumahan Jalan Tepian 8
+S|SA323|Komersial Seksyen 8
+S|SA349|Seksyen 6 (Utara)
+S|SA351|Pangsapuri PKNS Seksyen 6 (Opp)
+S|SA352|SK Bandar Anggerik (Opp)
+S|SA353|Kolej Cendana UiTM
+S|SA358|SRA Seksyen 3 (Opp)
+S|SA361|SK Raja Muda
+S|BD28|KTM Klang
+S|BD29|Kompleks Sukan
+S|BD30|SM Chung Hua
+S|BD31|Kisas
+S|BD32|Taman Nakhoda Yusof
+S|BD33|Taman Shahbandaraya
+S|BD34|Masjid Datuk Dagang
+S|BD35|Taman Raja Nong
+S|BD36|Taman Sri Mewah
+S|BD38|Taman Alam Shah
+S|BD39|Taman Menegun Indah/Surau Hidayah
+S|SA867|Kg Sg Kandis (Barat)
+S|SA868|St Rosyam Mall (Utara)
+S|SA869|St Rosyam Mall (Selatan)
+S||Pangsapuri Seri Era
+S||Pangsapuri Seri Palma
+S|BD3|St Rosyam Mall (Selatan)
+S|BD2|St Rosyam Mall (Utara)
+S|BD1|Kg Sg Kandis (Barat)
+S|BD40|Taman Menegun Indah/SK Telok Menegon
+S|BD42|Taman Alam Shah/Karya Residensi
+S|BD43|Taman Bijaya
+S||Komersial Taman Raja Nong
+S|BD44|Taman Raja Nong
+S|BD45|Masjid Datuk Dagang (Opp)
+S|BD46|Taman Shahbandaraya
+S|BD47|Taman Nakhoda Yusof
+S|BD48|Kisas (Opp)
+S|BD49|Istana Alam Shah
+S|BD50|Dewan Melayu Klang
+S|BD51|SK Klang
+S|BD191|LRT Pasar Klang Pintu B
+S||Klang Parade
+S||Padang Pekan Baru
+S|BD144|LRT Pasar Klang Pintu A
+S||Peyakin Klang Selangor
+S||Kg Batu Belah
+S|BD302|Mahkamah Rendah Syariah Klang (Opp)
+S||Petronas Kg Batu Belah
+S||Bandar Bukit Raja Park (Timur)
+S||Perumahan Gamelan 1
+S||Taman Bandar Bukit Raja
+S||Perumahan Sumazau 3A
+S||Apartment Serunai
+S||Apartment Seruling
+S||Komersial Bandar Bukit Raja (Timur)
+S||SK Setia Alam
+S|SA808|Perumahan Setia Impian U13
+S||Forum SBA
+S||NIH Institut Kesihatan Negara
+S||Edusentral
+S||Casa Idaman Mentari
+S||Setia City Residence
+S||Seventh Avenue
+S||Setia City Convention Centre
+S||Trefoil @Setia City
+S||Casa Idaman Mentari (Opp)
+S||Edusentral (Opp)
+S||Uptown Setia Alam
+S|SA815|Setia Alam Central Park
+S||SK Setia Alam (Opp)
+S||Perumahan Singgahsana Bukit Raja
+S||Apartment Seruling (Opp)
+S||Apartment Serunai (Opp)
+S||Perindustrian Bandar Bukit Raja
+S||Komersial Bandar Bukit Raja (Barat)
+S||Perumahan Rodat
+S||Perumahan Gamelan 1 (Opp)
+S||Bandar Bukit Raja Park (Barat)
+S||Klang Auto Used
+S|BD301|Mahkamah Rendah Syariah Klang
+S||Peyakin Klang Selangor (Opp)
+S|BD303|Shell Kg Batu Belah
+S||Perumahan Inang 8
+S||Perumahan Inang 1
+S||Sime Darby Gallery Bukit Raja
+S||Perumahan Gamelan 3
+S||Pangsapuri Rebana
+S||Perumahan Makyong 2D
+S||Perumahan Makyong 1C
+S||Perumahan Makyong 6B
+S||Perumahan Makyong 2H
+S||Perumahan Makyong 2U
+S||Perumahan Makyong 4A
+S||Komersial Bandar Bukit Raja (Utara)
+S||Perumahan Azira
+S||Perumahan Athira
+S||Perumahan Persada
+S||Perumahan Adira
+S||Lanai Lakeside
+S||Green Energy Park
+S||Perumahan Ayra
+S||SJKT Bandar Bukit Rajah
+S||Perumahan Delmara & Paloma
+S||Taman Sri Pekan
+S||Perumahan Zapin 5
+S||Perumahan Zapin 4
+S||Perumahan Zapin 2
+S|PPJ305|Taman Pancarona P18
+S|PPJ319|Perumahan P18K 1/1 (Opp)
+S||Perumahan P18H (Opp)
+S|PPJ320|Apartment P18R4 Blok C
+S|PPJ321|Perumahan P18D
+S|PPJ294|SMK Putrajaya P18 (1) (Opp)
+S||PPAM Selasih
+S|PPJ287|SK Putrajaya P17 1
+S|PPJ282|Presint 17 (Utara)
+S|PPJ283|Apartment Presint 17 (RK1)
+S|PPJ235|Alamanda (Utara)
+S|PPJ274|Shaftsbury Mall
+S|PPJ222|P16N1 Apartment P16 Blok A2
+S|PPJ224|P16N3 Surau Ar-Rahman
+S|PPJ225|P16N5 Perumahan P16F
+S|PPJ226|P16N6 Komersial P16 (Opp)
+S|PPJ286|Apartment RK2 P17
+S||PPAM Selasih (Opp)
+S|PPJ297|SMK Putrajaya P18 (1)
+S|PPJ298|Perumahan P18D
+S|PPJ300|Apartment P18R4 (Opp)
+S||Perumahan P18H
+S|PPJ301|Perumahan P18K 1/1
+S|PPJ302|Apartment P18R8
+S||Hentian P14
+S|PPJ206|Sekolah Arab Modin Antarabangsa
+S|PPJ207|Kompleks Nasyrul Quran (Timur)
+S|PPJ208|Gerai Komuniti P14
+S|PPJ209|Apartment P14
+S|PPJ210|Kompleks MAKSAK
+S|PPJ211|Perumahan P14G
+S|PPJ212|Perumahan P14F 1
+S|PPJ213|Perumahan P14B 2/5
+S|PPJ214|Perumahan P14B 2
+S|PPJ215|Perumahan P14B 1
+S|PPJ374|PPA P15 12B
+S|PPJ375|PPA P15 12B
+S|PPJ219|Surau Al-Fatih P15
+S|PPJ203|P15 (Utara)
+S|PPJ192|Perumahan P14A 1/1
+S|PPJ193|Surau Al-Manar P14
+S|PPJ194|Perumahan P14C 2/2
+S|PPJ195|Perumahan P14E 1/2
+S|PPJ196|Perumahan P14E 2/2
+S|PPJ197|SMK Putrajaya P14 (1)
+S|PPJ198|SK Putrajaya P14 (1)
+S|PPJ199|Gerai Komuniti P14 (Opp)
+S|PPJ200|Kompleks Nasyrul Quran
+S|PPJ201|Sekolah Arab Modin Antarabangsa
+S|KL423|Prima Alam Damai
+S|KJ402|Petronas Damai Perdana/Pos Malaysia (Opp)
+S|KJ404|Damai Perdana Fasa 1
+S|KJ406|Damai Perdana Fasa 2
+S|KJ409|SMK Bandar Damai Perdana (Opp)
+S|KJ396|Flat Damai Perdana
+S|KJ397|Perumahan Damai Perdana Fasa 3
+S|KJ398|Perumahan Damai Perdana
+S|KJ401|Petronas Damai Perdana/Pos Malaysia
+S|KJ649|Flat Cheras Utama (Opp)
+S|KJ696|Perumahan Polis Desa Baiduri
+S|KJ695|Padang Desa Baiduri (Barat)
+S||Padang Desa Baiduri (Selatan)
+S|KJ694|SK Desa Baiduri
+S|KJ748|Taman Koperasi Maju Jaya
+S||Vina Residency
+S||Taman Seri Taming
+S|KL2174|Padang Taman Dahlia
+S|KL1721|Komersial Taman Bahagia
+S|KL405|Taman Bukit Angsana
+S|KL406|Taman Suria Jaya
+S|KL407|SRA Al-Mubaraqah
+S|KL408|Flat Taman Bukit Cheras
+S|KL2175|Medan Connaught
+S|KL1723|Cheras Leisure Mall (Opp)
+S|KL354|Kompleks Darul Puteri (Opp)/Flat Sri Sabah
+S|KL355|M Vertica Residences/Stadium Badminton
+S|KL361|LRT Maluri
+S|KL874|MRT Maluri Pintu B/AEON Maluri (Opp)
+S|KL362|Sunway Velocity Mall (Opp)
+S|KL363|Sunway Medical Velocity (Opp)
+S|KL365|Warisan Cityview
+S|KL121|Monorel Imbi/Times Square
+S|KL122|Plaza Imbi
+S|KL108|Kota Raya
+S||Pasar Seni (Platform A6 - A8)
+S|KL112|Kota Raya
+S|KL803|Pejabat Pos Pudu
+S|KL868|All Saints Church
+S|KL366|Warisan Cityview (Opp)
+S|KL367|Sunway Medical Velocity
+S|KL2208|Sunway Velocity Mall
+S|KL1702|M Vertica Residences (Opp)/Stadium Badminton
+S|KL1704|BHP Cheras
+S|KL1705|Taman Midah (Utara)
+S|KL2171|Cheria Heights Apartment
+S|KL414|Flat Taman Bukit Cheras
+S|KL415|SRA Al-Mubaraqah (Opp)
+S|KL417|Flat Taman Suria Jaya
+S|KL418|Komersial Bukit Angsana
+S|KL419|Taman Sri Bahagia
+S|KJ750|Komersial Seri Taming
+S|KJ746|Taman Seri Taming
+S||Vina Residency (Opp)
+S|KJ747|Taman Koperasi Maju Jaya
+S|KJ749|SK Desa Baiduri (Opp)
+S|KJ707|Padang Awam Desa Baiduri
+S|KJ708|Perumahan Cheras Utama
+S|KJ709|Perumahan Polis Desa Baiduri (Opp)
+S|KJ710|Flat Cheras Utama
+S|KL421|Prima Alam Damai (Opp)
+S|KL2379|Flat Taman Desa Cheras Blok 11
+S||Taman Desa Cheras
+S|KJ470|Masjid India Kajang (Opp)
+S|KJ174|KPJ Kajang (Opp)
+S|KJ731|MRT Sg Jernih (Opp)
+S|KJ175|SMK SAAS (Opp)
+S|KJ176|RTM Kajang (Opp)
+S|KJ178|Taman Mesra
+S|KJ179|Taman Delima
+S|KJ180|Masjid Sg Sekamat
+S|KJ181|Lot 4291 (Opp)
+S||MRT Bukit Dukung
+S|KJ183|Taman Desa Baru
+S|KJ732|Spg Sg Long
+S|KJ745|Kg Baru Bt 11
+S|KJ668|Spg Cheras Perdana
+S|KJ669|TM Batu 9
+S|KJ47|Kilang Papan
+S|KJ48|SMA Batu 10
+S|KJ49|Beaconhouse Sri Murni
+S|KJ422|Plaza Tol Batu 9
+S|KL1792|MRT Taman Connaught
+S|KL2225|Wisma Indah
+S|KL1823|Hotel Mercure
+S|KJ702|PGA/CUEPACS
+S|KJ41|SK Batu 9
+S|KJ42|SRA Batu 10
+S|KJ43|Masjid Bt 10/Kilang Papan
+S|KJ717|Masjid Batu 10 Cheras
+S|KJ720|Spg Pekan Bt 11
+S|KJ723|Taman Desa Baru (Utara)
+S|KJ184|Taman Desa Baru (Selatan)
+S|KJ185|Taman Koperasi CUEPACS/Jln Sarjan Mat
+S|KJ187|Masjid Sg Sekamat (Opp)
+S|KJ188|Shell Taman Delima
+S|KJ189|Taman Mesra
+S|KJ190|RTM Kajang
+S|KJ191|SMK SAAS
+S|KJ788|MRT Sg Jernih
+S|KJ642|KPJ Kajang
+S|KJ643|Kajang Plaza Medical Centre
+S|KJ509|Masjid India Kajang
+S|KJ510|MRT Kajang
+S|KJ512|Taman Sri Reko
+S|KJ205|Taman Sri Langat 2
+S|KL1013|Taman Dato Senu
+S|KL1014|Perumahan Sentul Impian
+S|KL1821|Pasar Seni (Platform A1 - A2)
+S|KL996|Perumahan Sentul Impian
+S|SL287|Stadium MPS (Barat)
+S|SL289|Taman Selayang Segar
+S|SL290|Taman Selayang Indah
+S|SL37|Selayang Baru (Barat)
+S|SL536|Selayang Baru (Utara)
+S|SL43|Perumahan Selayang Baru
+S|SL44|Balai Polis Selayang Baru (Opp)
+S|SL34|Giant Selayang
+S|SL538|Pos Malaysia Selayang
+S|SL539|Flat Pasar Borong
+S|KL840|Taman Sri Selayang
+S|KL1498|Komersial KIP (Opp)
+S|KL1505|KTM Taman Wahyu
+S|KL588|Taman Kok Lian/PPR Pekan Batu
+S|KL1578|MRT Jalan Ipoh Pintu B
+S|KL604|Batu Complex Business Centre
+S|KL607|MRT Sentul Barat Pintu C/Sentul West
+S|KL102|Bangkok Bank
+S|KL587|Komersial Kok Lian
+S|KL565|KTM Taman Wahyu (Opp)
+S|KL566|Lotus Selayang
+S|KL2247|Komersial KIP
+S|KL567|Taman Sri Selayang
+S|KL569|Taman Desa Bakti
+S|SL531|Selayang Pandang
+S|SL532|Selayang Pandang
+S|SL533|Pos Malaysia Selayang (Opp)
+S|SL55|Giant Selayang
+S|SL45|Balai Polis Selayang Baru
+S|SL46|Perumahan Selayang Baru
+S|SL51|Selayang Baru (Utara)
+S|SL52|Selayang Baru (Barat)
+S|SL291|Taman Selayang Indah
+S|SL292|Taman Selayang Segar
+S|SL293|Bulatan Beringin
+S|KL764|Terminal Desa Petaling
+S|KL766|Pangsaria
+S|KL767|SK Desa Petaling
+S|KL768|Winner Heights
+S|KL2181|Desa Petaling (Selatan)
+S|KL769|Spark Shopping Complex
+S|KL770|Vantage Point
+S|KL771|Desa Petaling (Utara)
+S|KL772|Desa Hill Villas
+S|KL773|Kg Baru Salak Selatan
+S|KL774|Kg Baru Salak Selatan (Timur)
+S|KL775|Pasar Penjaja Salak Selatan (Opp)
+S|KL1737|Kg Baru Salak Selatan (Tengah)
+S|KL1738|Dewan Kg Salak Selatan (Opp)
+S|KL1740|Klinik Salak Selatan (Opp)
+S|KL1813|Taman Salak Jaya
+S|KL2177|Balai Polis Salak Selatan
+S|KL2178|LRT Salak Selatan
+S|KL1814|Razak Mansion
+S|KL1815|Kg Sri Indah
+S|KL1769|Chan Sow Lin (Barat)
+S|KL1488|Southgate (Opp)
+S|KL810|Southgate
+S|KL808|Chan Sow Lin (Barat)
+S|KL811|Kg Sri Indah
+S|KL308|Pos Salak Selatan
+S|KL307|KTM Salak Selatan
+S|KL782|Taman Salak Jaya
+S|KL761|Klinik Salak Selatan
+S|KL1739|Dewan Kg Salak Selatan
+S|KL1735|Pasar Penjaja Salak Selatan
+S|KL1731|Kg Baru Salak Selatan (Selatan)
+S|KL763|Spark Shopping Complex (Opp)
+S|KL2182|Desa Petaling (Selatan)
+S|KL1730|Winner Heights (Opp)
+S|KL1727|SK Desa Petaling (Opp)
+S|KL1728|Pangsaria
+S|KJ477|UTAR
+S|KJ560|Shell Sg Long (Opp)
+S|KJ303|Institut Veterinar (Opp)
+S|KJ338|Komersial Bt 11
+S|SJ596|KTM Komuter Serdang
+S|KL785|Taman Castlefield
+S|KL786|Kg Malaysia Raya
+S|KL787|Kg Malaysia Tambahan
+S|KL2034|Komersial Taman Salak Selatan
+S|KL788|The Leafz
+S|KL1219|MRT Kuchai (Opp)
+S|KL1218|MRT Kuchai/Residensi Far East
+S|KL807|Toyota Sg Besi
+S|KL2205|Perindustrian Trisegi
+S|KL2199|LRT Chan Sow Lin
+S|KL2202|Perindustrian Trisegi
+S|KL805|Toyota Sg Besi (Opp)
+S|KL2180|Plaza 63 (Opp)
+S|KL1811|Plaza Sg Besi (Opp)
+S|KL777|Kg Malaysia Tambahan
+S|KL780|Taman Castlefield
+S|KL2006|Selangor Turf Club
+S|SJ653|The Mines Waterfront
+S|SJ641|Apartment Sri Jasa
+S|KJ673|Kg Baru Balakong
+S|KJ703|Susur U-Turn Cheras Jaya
+S|KJ693|AEON Cheras Selatan
+S|KJ337|Komersial Bt 11
+S|KJ721|Pusat Flora Cheras
+S|KJ304|Institut Pengurusan Veterinar (Opp)
+S|KJ561|Bandar Mahkota Cheras
+S|KJ562|Bandar Mahkota Cheras
+S|KJ214|Petronas Mahkota Cheras
+S|KJ177|BMC Mall (Opp)
+S|KJ751|Perumahan Mahkota Cheras
+S|KJ195|Perumahan Mahkota Cheras Seksyen 3
+S|KJ570|Dewan Serbaguna Mahkota Cheras
+S|KJ200|Perumahan Mahkota Cheras Seksyen 6
+S|KJ213|Komersial Mahkota Cheras
+S|KJ289|Bandar Mahkota Cheras
+S|KJ329|Shell Sg Long
+S|KJ361|Green Seksyen 7
+S|KJ370|Perumahan Sg Long Seksyen 7
+S|KJ403|Perumahan Seksyen 7
+S|KJ428|SMK Sg Long
+S|KJ437|Apartment Green Acre
+S|KJ438|Sg Long Golf & Country Club
+S|KL113|Hab Lebuh Pudu
+S|KL1051|Bank Negara Malaysia
+S|KL1052|JKR Malaysia
+S|KL1055|Kementerian Kerja Raya
+S|KL2256|Jabatan Perhutanan (Opp)
+S|KL2257|Wisma Tani
+S|KL1915|Duta Vista (Opp)
+S|KL1888|Lembaga Peperiksaan (Opp)
+S|KL1025|Masjid Wilayah Pintu Utama
+S|KL1538|Medan Selera Duta
+S|KL1895|Kompleks Mahkamah KL
+S|KL1023|Publika
+S|KL1036|Stadium Hoki
+S|KL1507|Kedutaan India
+S|KL1487|Duta Vista
+S|KL1057|Jabatan Perhutanan
+S|KL1059|JKR Malaysia (Opp)
+S|PJ63|PPR Kota Damansara
+S|PJ70|Komersial Nuri 7A
+S|PJ71|Pangsapuri Kasia (Opp)
+S|PJ72|SK Seksyen 7 KD (Opp)
+S|PJ73|Perumahan Seksyen 7
+S|PJ792|Komersial Seksyen 6 (Timur)
+S|PJ97|Balai Polis Trafik Kota Damansara
+S|PJ98|Pangsapuri Cempaka 1 (Opp)
+S|PJ99|Pangsapuri Cempaka 6 (Opp)
+S|PJ100|SK Seksyen 6 KD
+S|PJ101|Pangsapuri Teratai (Opp)
+S|PJ659|Gugusan Seroja
+S|PJ660|Komersial Sepah Puteri
+S|PJ92|Pangsapuri Siantan (Opp)
+S|PJ790|SRA Seksyen 5
+S|PJ89|Pangsapuri Carlina
+S|PJ91|Pangsapuri Siantan
+S|PJ666|Komersial Sepah Puteri
+S|PJ355|Gugusan Semarak 4
+S|PJ360|Gugusan Mawar
+S|PJ668|Gugusan Matahari
+S|PJ366|Apartment D'Shire Villa
+S|PJ368|MRT Surian
+S|PJ369|Palm Spring
+S|PJ370|Pelangi Astana (Opp)
+S|PJ534|IKEA
+S|PJ629|Bandar Utama (Opp)
+S|PJ630|Jejantas Damansara Utama
+S|PJ298|Komersial Seksyen 20 (Barat)
+S|PJ299|Komersial Seksyen 20 (Timur)
+S|PJ300|The Crest
+S|PJ301|Dataran 32
+S|PJ277|Symphony
+S|PJ440|SK Sri Petaling
+S||Pasar Seni (Platform D1 - D3)
+S||Petron Brickfields
+S|PJ283|Masjid Tun Abdul Aziz
+S|PJ286|The Crest (Opp)
+S|PJ287|Perumahan Seksyen 20 (Timur)
+S|PJ288|Perumahan Seksyen 20 (Barat)
+S|PJ346|Perumahan SS2
+S|PJ67|OCBC
+S|PJ134|Lavell Gallery
+S|PJ724|Damansara Uptown (Utara)
+S|PJ208|BHP Damansara Utama
+S|PJ383|Pelangi Astana
+S|PJ384|Shell Sunway Damansara
+S|PJ387|MRT Surian
+S|PJ388|Casa Indah
+S|PJ395|MRT Kota Damansara
+S|PJ354|Gugusan Seroja
+S|PJ102|Pangsapuri Teratai
+S|PJ103|Pangsapuri Tanjung
+S|PJ104|Pangsapuri Cempaka 6
+S|PJ105|Pangsapuri Cempaka 1
+S||SMK Seksyen 10 KD (Opp)
+S|SA699|Hab Bas U5
+S|SA703|Mahsing Integrated Park (Timur)
+S|SA704|Mutiara Subang (Opp)
+S|SA721|Pangsapuri Utarid Subang (Utara)
+S|SA722|Mahsing Integrated Park (Barat)
+S|SA723|Taman Subang Pelangi
+S|SA687|Taman Puteri Subang
+S|SA688|Apartment Jasmin
+S|SA689|Komersial Pinggiran Subang
+S|SA749|Kg Melayu Subang (Utara)
+S|SA664|Taman Subang Baru
+S|SA667|Kg Melayu Subang (Barat)
+S|SA668|Kg Melayu Subang (Selatan)
+S|SA672|Komersial Subang Perdana
+S|SA922|Kg Baru Subang (Selatan)
+S|SA902|Malaysian Airline Berhad
+S|SA900|Aerotree (Opp)
+S|PJ607|Oasis Rio Damansara/Symphony
+S|PJ609|LRT Ara Damansara
+S|KL2212|Pasar Seni (Platform D4 - D6)
+S|PJ610|LRT Ara Damansara (Opp)
+S|PJ608|Dataran PHB
+S|SA901|Subang Skypark
+S|SA921|Kg Baru Subang (Selatan)
+S|SA654|Komersial Subang Perdana
+S||SJKC Subang
+S|SA661|Kg Melayu Subang (Barat)
+S|SA663|Taman Subang Baru
+S|SA777|Kg Melayu Subang (Utara)
+S|SA690|Apartment Jasmine Blok 4
+S|SA891|Apartment Jasmin (Opp)
+S|SA691|Komersial Puteri Subang
+S|SA718|Taman Subang Pelangi (Utara)
+S|SA707|Pangsapuri Utarid Subang (Selatan)
+S|SA698|Komersial Subang U5
+S|PJ470|UiTM PJ
+S|PJ687|Bukit Gasing (Barat)
+S|PJ410|Seksyen 1A
+S|PJ669|Taman Gasing Indah
+S|PJ33|Flat Gasing Indah (Opp)
+S|KL1432|Gasing Indah (Barat)
+S|KL1433|Surau Nur Faizzin (Opp)
+S|KL1434|Gasing Indah (Timur)
+S|KL1435|Kg Pantai Dalam
+S|KL1436|KTM Pantai Dalam (Selatan)
+S|KL1427|KTM Pantai Dalam (Selatan)
+S|KL1428|Kg Pantai Dalam
+S|KL1429|Gasing Indah (Timur)
+S|KL1430|Surau Nur Faizzin
+S|KL1431|Gasing Indah (Barat)
+S|PJ670|Flat Gasing Indah
+S|PJ77|Taman Gasing Indah
+S|PJ409|Seksyen 1A
+S|PJ653|Bukit Gasing (Barat)
+S|PJ475|SK Petaling Jaya
+S|PJ476|Masjid Sultan Abdul Aziz
+S|PJ477|Church PJ
+S|PJ459|Selasih Court
+S|KL573|Vista Komanwel A (Opp)
+S|KL574|Vista Komanwel B (Opp)
+S|KL1291|KM1 Bukit Jalil
+S|KL2020|AFC (Opp)
+S|KL2026|Aurora Place
+S|KL1293|Apartment Arena Green
+S|KL1321|Apt Sri Endah (Opp)
+S|KL2027|Dewan Sri Endah
+S|KL2028|Flat Sri Endah
+S|KL1322|Apt Taman Sri Endah
+S|KL1313|Bank Islam Sri Petaling
+S|KL1306|Zon J, Bandar Baru Sri Petaling (Utara)
+S|KL1307|Zon H, Bandar Baru Sri Petaling (Utara)
+S|KL1308|Zon G, Sri Petaling (Timur)
+S|KL1310|Endah Ria Condominium
+S|KL1311|Endah Promenade
+S|KL1299|Apartment Arena Green (Opp)
+S|KL1550|I Shoppe TPM
+S|KL2007|Enterprise 3 TPM
+S|KL2008|Maxis TOC TPM
+S||Asia Pacific University
+S|KL1540|Astro TPM
+S|KL2010|Maxis TOC TPM
+S|KL1542|Enterprise 3 TPM
+S|KL1551|Maybank TPM
+S|KL2018|Calvary Convention Centre
+S|KL2019|Anjung Hijau Greenfields
+S|KL1743|Green Avenue Condominium
+S|SL311|LRT Gombak
+S||Ecrl Terminal Bersepadu Gombak
+S|SL162|Hub UIA
+S|SL152|UIAM (Timur)
+S|SL153|KENMS
+S|SL154|Mahallah Safiyyah
+S|SL155|UIAM (Selatan)
+S|SL156|KAED UIAM
+S|SL157|Kuliyah Engineering UIAM
+S|SL158|Kuliyah Education UIAM
+S|SL159|UIAM (Utara)
+S|SL160|Irkhs
+S|SL161|Perpustakaan UIAM
+S|KL153|Flat Taman Melati A9
+S|SL163|Kolej Vokasional Gombak
+S|SL164|Kuarters Guru Batu 8
+S|SL165|SBP Integrasi Gombak
+S||SBP Integrasi Gombak (Opp)
+S|SL146|SK Integrasi Gombak
+S|SL147|Kuarters Institut Pendidikan
+S|SL148|International Islamic School
+S||Hentian Selayang Mutiara
+S||Kg Selayang Permai
+S||Spg Jln Mutiara 6
+S||Selayang Segar 2
+S|SL286|Stadium Selayang
+S|SL267|MPS
+S|SL268|Apt Dahlia Blok B
+S|SL272|Apt Dahlia Blok A
+S|SL527|Puncak Templer
+S|SL528|Ki Park Selayang
+S|SL278|Majlis Peperiksaan Msia
+S||Pejabat Tanah Daerah Gombak
+S|SL515|Surau Firdaus Taman Bidara
+S|SL85|SK Taman Selayang (Opp)
+S|SL87|Masjid Al-Amaniah
+S|SL465|Komersial Sri Gombak
+S||Pintu Utama UIA
+S|SL234|Hentian Greenwood
+S||Banjaria Court
+S||Giant Batu Caves
+S|SL494|Plaza UMNO Batu Caves
+S|SL483|Dataran Selayang (Opp)
+S|SL443|SMK Seri Selayang
+S|SL32|SMK Taman Selayang
+S|SL18|Pangsapuri Merak
+S|SL281|Majlis Peperiksaan Msia
+S|SL525|Ki Park Selayang
+S|SL526|Puncak Templer
+S|SL273|Apt Dahlia Blok A
+S|SL276|Apt Dahlia Blok B
+S|SL277|MPS
+S||Selayang Segar 1
+S||Spg Jln Mutiara 5/7
+S||Kg Selayang Mutiara 4
+S|PJ429|IPD PJ
+S|PJ430|Seksyen 8 (Selatan)
+S|PJ464|Balai Bomba Jln Penchala (Opp)
+S|PJ465|Seksyen 51 (Utara)
+S|PJ466|Seksyen 4
+S|PJ468|Pasar PJ Old Town
+S|PJ126|Hab Bas Seri Manja
+S|PJ768|Spg Sri Manja 5
+S|PJ769|Surau Al-Islah (Opp)
+S|PJ129|Pangsapuri Permai (Opp)
+S|PJ416|Pasar PJ Old Town (Opp)
+S|PJ751|PJ Old Town Seksyen 2
+S|PJ417|Seksyen 51 (Selatan)
+S|PJ420|Kompleks Wan Kien
+S|PJ436|LRT Asia Jaya
+S|PJ267|Plaza 33
+S|PJ268|PJ Midtown
+S|PJ269|Nissan Service PJ
+S|PJ239|Pusat Asasi UIA
+S||Perumahan Seksyen 17/26
+S||Perumahan Seksyen 17/21I
+S||The Hub SS2
+S||Pangsapuri Damansara Bistari
+S||Komersial Seksyen 17/45
+S|PJ254|Condominium Ehsan Ria
+S|PJ216|Flat Seksyen 17 (Barat)
+S|PJ217|SK Sri Damai (Selatan)
+S|PJ219|Apartment Happy Mansion
+S|PJ220|Apartment Happy
+S|PJ707|Seventeen Mall
+S|PJ232|Apartment Happy (Opp)
+S|PJ233|Shell Seksyen 17 (Opp)
+S|PJ236|Perumahan Seksyen 16
+S|PJ275|Sin Chew Media
+S|PJ276|Dutch Lady Industries
+S|SJ63|LRT Subang Jaya
+S|SJ60|AEON Big Subang Jaya
+S|SJ637|Casa Tiara Suite
+S|SJ64|Subang Jaya Medical Centre
+S|SJ2|Sime Darby Health Care
+S|PJ561|Sunway Pyramid (Opp)
+S|PJ164|Arena Selera Lindungan
+S|PJ165|Komersial Lindungan
+S|PJ167|Kampung Lindungan
+S|PJ168|Petronas Desa Mentari (Opp)
+S|PJ169|Taman Desaria
+S|PJ170|Menara Ann Joo (Opp)
+S|KL2155|Seksyen 18 (Timur)
+S|KL2154|Seksyen 18
+S|PJ736|Taman Petaling Utama
+S|PJ153|Menara Ann Joo
+S|PJ157|Taman Desaria (Barat)
+S|PJ358|Kontena Nasional
+S|SJ48|Wisma Consplant
+S|SJ29|USJ 9 (Selatan)
+S|SJ30|Arcadia Apartment (Opp)
+S|SJ33|SMK USJ 12
+S|SJ34|USJ 11 (USJ 4/9)
+S|SJ40|USJ 5 (Utara)
+S|SJ41|Perumahan USJ 3
+S|SJ45|Pangsapuri SS19
+S|SJ51|Balai Bomba SS17 (Selatan)
+S|SJ52|LRT SS15
+S|SJ698|First Subang
+S|SJ59|Subang Parade
+S|SJ697|Inti Subang Jaya (Opp)
+S|SJ53|LRT SS15
+S|SJ592|Balai Bomba SS17 (Opp)
+S|SJ17|SS18
+S|SJ18|USJ 2
+S|SJ20|USJ 5 (Selatan)
+S|SJ25|USJ 11 Park
+S|SJ26|SMK USJ 12 (Opp)
+S|SJ27|Arcadia Apartment
+S|AJ17|Loji IWK
+S|AJ18|Flat UTM
+S|AJ20|GSK
+S|AJ21|Sapura
+S|AJ22|S.E.H
+S|AJ23|Texas Instruments
+S|AJ24|Flat Keramat
+S|AJ25|Flat Taman Keramat
+S|AJ26|Taman Keramat (Timur)
+S|AJ27|Taman Keramat (Utara)
+S|AJ28|Datum Jelatek (Barat)
+S|KL203|SK Datok Keramat 1
+S|KL204|Kg Datuk Keramat
+S|KL1645|Gurney Height (Blok A)
+S|KL205|Markas Logistik Tentera Darat
+S|KL1641|Kompleks Sukan Kementerian
+S|KL2254|Mindef Square (Opp)
+S|KL206|UTM KL
+S|KL207|UTM KL (Selatan)
+S|KL208|Semarak Residence
+S|KL209|SK Jln Gurney
+S|KL210|Menara Celcom
+S|KL211|Proton Edar
+S|KL212|UTM (Selatan)
+S|KL213|Pulapol
+S|KL230|JPAM
+S|KL231|Mindef Square
+S|KL232|Markas Logistik Tentera
+S|KL233|Gurney Height Blok A
+S|KL234|Gurney Height Blok C (Opp)
+S|KL235|Kg Datuk Keramat
+S|AJ1|Taman Keramat (Barat)
+S|AJ450|Taman Keramat (Utara)
+S|AJ451|Flat Taman Keramat
+S|AJ2|Flat Keramat (Opp)
+S|AJ3|Petronas AU2 Tmn Keramat
+S|AJ4|S.E.H (Opp)
+S|AJ5|Medan Selera Desa Keramat
+S|AJ6|GSK (Opp)
+S||Rumah No 18
+S|PJ209|Perumahan SS 3
+S|PJ325|Kedai Hardware
+S||Maz International School
+S||Komersial SS2 (Vision Space)
+S|AJ327|Stor MPAJ
+S|KJ926|SK Jalan Empat (Opp)
+S||Perumahan Seksyen 3
+S||Bangi Perdana Seksyen 3
+S||Surau Abdul Rahman Seksyen 3
+S||Pangsapuri Damai Residence
+S||Bangi Munawwarah
+S||Surau Abdul Rahman Seksyen 3 (Opp)
+S||Surau Bangi Perdana
+S|SA943|Dataran Tuanku Fauziah
+B|T808|f|0|acccccccccr
+B|T811|f|0|uccccccccccccccccccccccccVb
+B|T812|f|0|uYbccccccccccvVb
+B|T815|f|0|8cccccccccccccccccpcqccxAcccTb
+B|T816|f|0|8cWbcccccccccccccPc
+B|T817|f|0|OfccccccccccccccccF
+B|T818|f|1|QgcccccccccvyccccccF
+B|T821|f|0|4gucccccccccccccccccccc7b
+B|T415|f|0|2iccccccccccccx
+B|T409|f|0|WjcccccccccccccccccHb
+B|T410|f|0|0kccccccccccccccccF
+B|T411|f|0|Ylcccccccccccccccc9bGcHb
+B|T413|f|0|2mccccccccccccccccccccNb
+B|T414|f|0|GoccccccccccccccccccccccRb
+B|T416|f|0|UpcccccccccccccccccHb
+B|T412|f|0|YqcccccccccccccccccccccccTb
+B|T400|f|0|Isccccccccccccccccccccccccccccccccccccccccccccccc9c
+B|T401|f|0|Iscccc4ccccccccccccccccccccccccccccccXb0bccccVbYbccc1ccccc9c
+B|T802|f|0|WxccccccccccccccccccccccccccccccccccccNc
+B|T804|f|0|WxccMccccccccccccccccccccccZd
+B|T408|f|0|WjccYrcccccccccZp2pccccccccccc7p-pHt
+B|T803|f|0|WxKfccccccccccccXeccWecccccccccc_fcccMbccccecccIbcZd
+B|T852|f|0|4gccv-xJxcccGxcccPwSwccccccccTyccSyNy
+B|T417|f|0|UpccccSpccccccccccccccccccccccccccPqccHb
+B|T352|f|0|IsccccUocccccccccccccccccccccccccccccccc9nccc9c
+B|T805|f|0|6IbccccccccccccccccccJb
+B|T104|f|0|GKbcccccchcf
+B|T813|f|0|UKbccccccccccccx
+B|T814|f|0|OLbccccccccccccpcqccD
+B|T453|f|0|OMbccccccccccccccccccccccRb
+B|T455|f|0|OMbUbcccccccccccccccccVc
+B|T305|f|0|6ObcccccccccccccccccccccccccccccccccccccccccccccccPHbccOHbccccNd
+B|T402|f|0|GSbeXzcccUz3x0bcccccc6vccccccccccJAUzRzccccc6zcccJb
+B|T461|f|0|MTbcccccccccccccccccccccPb
+B|T462|f|0|MTbccObcccccccccccccccccccccccccccccccccNcccPb
+B|T463|f|0|MTbccObccGccccccccccccccccccccTbcccNcccPb
+B|T810|f|0|-Xbcccccccccr
+B|T809|f|0|YYbccccccccccczcrSbccccF
+B|T457|f|0|0Zbcccccccccccccccccccccccccccccc7b
+B|T458|f|0|0Zb-bccccccccccccccccccccccccccc5bc7b
+B|T459|f|0|0Zb2dcZbcccWbccccccccccccccLbcc5bc7b
+B|T460|f|0|0Zb-bccccccWbEcccccccccccccccccccccccccccc7bcLbcc5bc7b
+B|T100|f|0|M6bccccccccccccccB
+B|T101|f|0|M6bcCcccccccccccccccccccccNc
+B|T102|f|0|M6bQccccccccccccccccccccccccccccccccccccccccccccccccccccccRdNc
+B|T105|f|0|M6bcC4eccccccc7ec8eccccccccccccccccccccccccccccccccRhcB
+B|T807|f|0|UIcccccccccccccccccccccccccccccccc9b
+B|T407|f|0|UKcccccccccccccccccccccccccccccc3bb
+B|T451|f|0|0Zb-bd8qJzccObcc2xccccccccccccccccccccchciccccccZb2bc3xccNccc6z5s7b
+B|T464|f|0|0Zb-bd8qJzccObcc2xccccccKbqcccccccccccccccccccccc9becccZb2bc3xccNccc6z5s7b
+B|T801|f|0|WxQYbccccccccccccccccccccJObMObNbcOb1Zb
+B|T772|f|0|WxKfcYUbccccccccccccccccccccccc1YbIbcZd
+B|T106|f|0|4ScccccccccccccchkB
+B|T107|f|0|2Tcccccccccccccx
+B|T108|f|0|2TcAccccccccccccccccccccHc
+B|T109|f|0|2TcWbucccccccccccccFccHc
+B|T110|f|0|2WcccccccccccccccccF
+B|T114|f|0|4XccccccccccccccccccccccccccccccccccHc
+B|T115|f|0|8ZccccccccccccccccccccccccTb
+B|T117|f|0|S1ccccccccccccccz
+B|T103|f|0|O2cccccccccccccccccccJb
+B|T180|f|0|U3ccccccccccccccccccccccccccXb
+B|T504|f|0|I5ccccccccccccccccccccccccccccccc
+B|T505|f|0|I5c-bccccccccNbQbcccccccccccccc1b4bcc1b
+B|T506|f|0|28ccccccccccccccccccccccccccZb2b
+B|T507|f|0|28cccccUbccccccccccccccccccccccccXb
+B|T509|f|0|-_cccccccccccccccccccccccccccccccccccccccRc
+B|T544|f|0|SIdccccccccccccccccccJb
+B|T561|f|0|YJdcccccccccccccccccccLb
+B|T585|f|0|6Kdccccccccccccccccccccccccccc1b
+B|T586|f|0|6Kd4bcccccccccccccccccccccHd
+B|T587|f|0|6KdKdcccccccccccccccHe
+B|T588|f|0|6Kdccccc6dcccccccccJdcc1b
+B|T543|f|0|YPdccccccccccccccccccccccccccccccccccccccccccccc5c
+B|T568|f|0|USdccccccccccccccccccccccccVb
+B|T566|f|0|USdYbccccccccccccccccccccc7c
+B|T567|f|0|USd-ccccccccccccccc5d
+B|T418|f|0|QWdccccccccccccccccccJb
+B|T419|f|0|QWdMbcccccccccjckccccc9bch
+B|T589|f|0|WYdccccccccccccccccccccNb
+B|T559|f|0|6Zdcccccccccct
+B|T560|f|0|6ZdwcccccccccccccVb
+B|T565|f|0|S1dcccccccccccccccccccccccccccc3b
+B|T511|f|0|-_cccccccc6wcccccccccccccccccccccccccccc_wccccccRc
+B|T545|f|0|SId0wcccccccccccccccXx
+B|T569|f|0|S1dcccUeReUeccZd91ccPqccHbccccSpcK7c35ccI2c2dZdccYdNd3b
+B|T152|f|0|4XcccccccQObcccccccccccccccccccccccccccc3ObccgcHc
+B|T121|f|0|O8dcccccccccccv
+B|T154|f|0|M6b6IcccXHc0Hcccccccccccccccccccccccccccccccc9Kc
+B|T155|f|1|M_dccccccccccccccccccccccccccccc_IcIJcccc7HccccccccRdNc
+B|T155|f|0|M6bQccccccccSKcccccccPJcSJcccccccccccccccccccccccc_d
+B|T465|f|0|0Zb-b2Tccccccccccccjmcccccc3Wc
+B|AJ2B|b|0|UKeccccccccccccccT7ccU7cccccLb
+B|AJ04|b|0|QHbcccMKdcXKd0KdcccccccccJ7ccK7cV8cU7ccIbc37c67ccccccccccccccNMdQMdLMd
+B|PJ02|b|0|YNecccccccccccZJe2JeVJeYJecccRLecSLecccNb
+B|PJ03|b|0|8OeccccccccccccccvyccccccPb
+B|PJ04|b|0|8OecQbccccccccccccccccccccccccJNeWJec0dZbPb
+B|PJ05|b|0|8RecJPeMPeccccccTNdWNdcccTeWeVcPb8dccctcucccccPReSRecXb
+B|KJ01|b|0|WTePLccQLcccccccccccccccHkKkcR3cc5b6TcSlcccccccVfYfcccc9-cG_c_OcINc
+B|KJ02|b|0|WVeccccccccccccccccccccccccccNbbbUbc3b
+B|HLB2|b|0|4gYQeXQe
+B|BTG2|b|0|SXeccccccccccccccccccccccc
+B|BTG2|b|1|6YeccccccccccccFIbccccVc
+B|MENARA PRASARANA|b|0|IJc8Wc
+B|MPS3|b|0|G0eccccHvKvcccZw2wccccccccccccVZcYZcP6cS6cL7cO7ccccH7cK7c
+B|MPS3|b|1|41e_6cI7ccc96ccS6cL7cC86cccc36c66c16c46cNbQb_ycccccc2ycccccccccccJd
+B|MPS4|b|0|M3ecccJMcccIMcccccc3Lcc4LcRDccQDcccccRLcULccccZCPbHNbcc-Kccca1NccSMcJMcccQNc1QcMPc
+B|PAVILION BUKIT JALIL (PAVBJ)|b|0|44ecb
+B|AJ2A|b|0|UKecSuccccccccccccccccTv
+B|SA08|b|0|-5ecccccccccccccccccccccccccccficcccccccNc
+B|651|b|0|O8ecccccccV1bY1bccccccccccT2bc01bcV1bO2bccc7e-eTb
+B|652|b|0|44eGfcccccccccccccL1bO1bL1bcM1bccccccccccccccccccccccccccccccc7h
+B|MPS2A|b|0|2GfccccccccccccccccccccccccccccccccccLbbQbcXb0bJccccccc6bRc
+B|420|b|0|KJfPCjc37c67ccWCccccVDYDccccccccc_XeIYecccccccccccccccccccccccccccccccHGbeGGbccccccc1FccccGC
+B|421|b|0|0Mfccccccccccccccccccccc5dcccgcceccecccccc0cccccccccccccccccVpYpcVc
+B|581|b|0|GlM-ecccccccccccccccJ_e
+B|T303|b|0|MQfccccTdcUdccccccJccKccccccHb
+B|253|b|0|QRfcccccccccccccccccccccTcWccccccccccccccccccccccc3c
+B|P105|b|0|83dmccccccccccO1bccccccccccPTcccOTcccccccHbcc_2bccccccccW3bR3b
+B|P108|b|0|-_cccOVccccccccHbcPTcccOTcdcPTcccOTcGbcccccc9TccRc
+B|P102|b|0|OWfcccccccccccccccVccPTcccOTcUcccccNb
+B|P101|b|0|YXfcNWcccc2vccccccccW3bR3bcc25bccccc75beccccccccccM5bRdcPTcccOTcdc6c
+B|254|b|0|KYfcccccccccccccccccccccccccccccc7b
+B|T754|b|0|I0fccccccccccccccccccccccccccc1b
+B|T571|b|0|61fcccccccccccc_1eI2c2dQ8bc7_bG_b
+B|303|b|0|42fccccccccccccccccXmcHb0nccccccccccccccccccccccccccccccccccccTGbccJvW1bR1bU1bccccccc7d
+B|AJ01|b|0|26fcccccccccccccccccccc
+B|AJ01|b|1|-7fccccccccccccccccccccccc1c
+B|AJ03|b|0|U9fR2bcS2bNxcR7dccWYeLAOAcTYeWYecN0ecO0ecc
+B|AJ03|b|1|G-fccZYec0YecccP4bcccM4bc53bc63bcLb
+B|T223|b|0|2-fccccccc_scGtcNtcOtccccB
+B|T350|b|0|U9fMcccccccX0e00ecNcQcccccccccccccc17b47bL3ecW7cIHbc1FccU2b
+B|T351|b|0|U9fP2bGCPCG5bP5bc37c67ccWCcccOAcTYecK7c_6c00ecZ0ecY1ecc53e83eJdcccP4bcGGbccccccc1FccU2b
+B|822|b|0|SHgcccccccccccccccccccccccTb
+B|302|b|0|8Ig9pcc8pccccccHlccGlccccccc1qc2p
+B|T601|b|0|85dGQccccPQccQQcccccLRcORccccccc
+B|T601|b|1|6KgcccccccccccccccccccccccRSc
+B|T603|b|0|0KgccYbcccccc7bcccccccWbLcOcLc
+B|T604|b|0|8Mgccccccccccccccccccccccccccccccc
+B|T604|b|1|6OgccccccccccPbSbccccccccccccccVd
+B|650|b|0|UQgcccccccc1RbcccccP6b4Ldccccccccccccc3Ld84bcccc2Sbccccc3b
+B|T581|b|0|KRdcIHdcccccccccccccccccNId
+B|T600|b|0|2NgGcc0dccccccccccccXgcc
+B|T202|b|0|MUgcccccccccccccccccccccccccccccccccccccccccccccccccHd
+B|T251|b|0|QXgcccccccccccccccccHb
+B|T715|b|0|UYgccccccccccccccccccc
+B|T715|b|1|0Zgccccccccccccccc
+B|T302|b|0|00gccVDccccccccXmF4p
+B|T302|b|1|-5fccTGbcccQGbR1bU1b0Ach
+B|T300|b|0|-0gccccccccccccccc1Rb4pGCcccccccccccccccc_b
+B|BTG1|b|0|SXe0LcccccccccccccccccccccccccccccccccccccccccccccROc
+B|PJ06|b|0|8RecR4cFONfcc7Mfce4Mfcccc3Sec4Secc7Je-JecccTJeWJecccccccc5Of8OfcTPfSbY4c
+B|T304|b|0|-0gcUgc9JbcccXmF4pccTGbccc4HccXg0bcccc_b
+B|541|b|0|YPdccGYd7Xd-Xdcc7Xdc8Xd3Xdcc2Xdccccccccccc3pcccccXHdccccc4WdFcZVd0WdccRZd
+B|300|b|0|G9gcc_5bPCG5bcccMDccccccccccL4cLbcIZbcccXmcHb0ncccccccccccccccccccccccccccccOKbLKbccccccTGbccccIKccccPDccc17b47bL3ecU7ccKHb03bcNb
+B|602|b|0|ILgcccccc8ycccc_wccGcc8ucc1LdccORccOcLcOcLcccYbcXbcccc
+B|T450|b|0|6-gccccccccccccccccccccccccccccZMfc0MfccTOfWOfZPfc5bI5c74ccMRfccHRfWbEccYOfcccccccccccccccXcccWcccccccc1d
+B|640|b|0|YIhcccccccccccccccTMccUMc5Kcccccccc2Sbccccc3b
+B|640|b|1|UQgecccccc1RbcccccccVcccQMccccccccccccccc9b
+B|750|b|0|W1fccc8Ub5Ub1bYWbcccccccccccc19c49cZ8c28ccccccccXKb0Kb_zccc8z
+B|750|b|1|IMhcXBcccPjcc0KbccccccccccccccccccccccVZbcccccOZbcccccccccccccccccccccTZb
+B|173|b|0|GPhcccccccccccccccccccccccccccccccccccccccccZYe2Yeccc74bcc64bcccccccTZb
+B|173|b|1|84fcccQZbcccccccccccL0eO0ecccccNcQccccccccccccccccccccccTfWfcccccccccTg
+B|171|b|0|WVhccccccccccccccccccccccccccccc5gcccc0gcccccccccccccccR_bcc64bccSgPgccccTZb
+B|171|b|1|84fcccQZbccccccccYfcccccccccccccRfccccMfcccccccccccccccccccccccccRf
+B|202|b|0|WVhcccccccccccccccccecc3GbcceccWKbccccccccccccHJcccc-Icc9jcccccccTZb
+B|202|b|1|84fcccQZbcccccZ5bccccccUIccccccccccccHObcccccc6KbcccccccccccccccccccRf
+B|222|b|0|02hccccccN7bccecG7b96bccVoSPccccNPc3cIScc_RccMq67bcccBEc77b-7bcPb
+B|250|b|0|O3hcwccccccccccccLMccccc-Icc9jccSgPgccccTZb
+B|250|b|1|84fcccQZbcccccZ5bccccccccOLccccccccccccTRc3cOUccccccc1c
+B|251|b|0|G6h_TcIUcccc7NbdcGObcRObccQObNObQObccccccccccXccccLMccccc-IccSfJOccccGOc9NcccccOLceSccccccc9PbccccccczcccMQbcccc9VcccGtc46b
+B|T250|b|0|O3hcyccc6dcccccPdcQdcccPdcccTRc3cOUccccccc1c
+B|783|b|0|28hVZdYZdcccccccccccccccVyYyccccPb
+B|T222|b|0|26fccckc6Ic3Icccccc7nSPcc-gcc5SbccMQbNQbchc-Sbc9Ycc6qccccc6Hc3HccccccccSHccLHc1c
+B|T774|b|0|0-hcccccccccccccccccccccccTb
+B|T776|b|0|KGicccccccccccccccccccccccccccccccc_b
+B|T782|b|0|IJcK_fccccccccccccfJ_fS_fccccccccTGg
+B|T788|b|0|YJic
+B|T788|b|1|0Jicd
+B|T790|b|0|4JiJ4dccJNeWJecXJeM_hV7dY7dH_hYJecccRLe4Gi1Gi4Gicn
+B|T790|b|1|0JiLD2DcccccccZ8dcc0e-3dcD
+B|P104|b|0|4Xfcc8Yc5Yc8Yccc3SecccccWSecRTecW3bR3bcMTejccgcnqccRZch
+B|201|b|0|ULicccccccccccccccccccccX2bcccccUKbcccccccUrccccPvcccMvcLvcR5eU5ece-uVrc9jccSgPgkccccccccSA_ZcI0cc5u8u5ucccccYucccVrccccccHObccccG5bcccccccccccccccccccc
+B|170|b|0|WVhccccQzcccTzWzVyYyccccZccPvcccMvcLvcR5eU5ece-uVrc9jccSgPgkccccccccSA_ZcI0cc5u8u5ucccccYucKccccNwcEUucccXucccRf
+B|KJ04|b|0|WTePLcc2HgcccccccccccccccccccccccccccccccZ6g26gcL6gO6gZ7gG_c_OcINc
+B|753|b|0|I0fecccOZbccccOKbccccccccccccccccccccccccccccccccccccccR7bcccccc
+B|753|b|1|WZgcccccc06bcficcccBEcccVbYbccLccccIccccccc7c-ccccccccXNbccccTZbccc8Ub5Ub1b
+B|T605|b|0|QWiccccccccccccccXJc0JcXJccccUJc9Jcc-JccJb
+B|T762|b|0|WXiT9cYWb-SbcccccccccccccccccccccccbeccZRb2Rbcc19c8UbRWbO_c9b
+B|T721|b|0|WZicccccccccccccccccccccccccNbQbcc3b
+B|751|b|0|Q1iccccccccccc_WbcccccZ9cKb28ccccccccXKb0Kb_zccc8Pc
+B|751|b|1|I2i9VbXBccURcRRcPjcc0KbcccccccccecccccGVbcccccccccccccccccc_b
+B|770|b|0|S3icZwccccccQwccccccccccccc_YbZ9cKb28cZzcccccMSc
+B|770|b|1|S4iNYbXBccURcRRccccYBcccceYXbcPBcQBccXyccccSyccXxccccccccYv
+B|PJ01|b|0|-4icccccccccccccccNZbQZbPZbc_-ccccHJeYJecccRLec4Gic-vccVZbQZbPZbcWZbZYe
+B|PJ01|b|1|YNeI_cQZbkccccccccccccccLc
+B|T779|b|0|M7iccccccccccccccccccccNb
+B|T764|b|0|W8icccccccccccccccccccLb
+B|752|b|0|49icccccccccccccccXKecccUKecccc33bcccccVZb
+B|752|b|1|I0fYWbcccccK6bcccccTJecccQJecccccccccccRc
+B|T756|b|0|I0fYWbcccccK6bKbHbKbcTjccccccKjcccccccRLeicc
+B|T756|b|1|67ecGLeccccccccccccccTmccccOmcc_cId_c33bcccccVZb
+B|754|b|0|IIjcXIb0IbccccccccccccccccccccccccccPKbYIb
+B|821|b|0|8JjcccccccV-bccXKb0Kb_zcQ4ccccT-bXBcccPjcc0KbcS-bccccccJb
+B|T780|b|0|28hMbMNbcccccLKjceIKjc_JjIKjccccc9NbcPb
+B|T781|b|0|28hOPbcccccccccc3ObcccPb
+B|SA02|b|0|I0fccYb8Ub-SbcGvccccc7ecXIbUNbXNb0Nb3l6lc9kBc6lcccccccLObYIbcXIbMObccccc7uZRbVZb
+B|SA05|b|0|W_hYIbcXIbUNbXNb4Ibc8fcccc9fcccc4fccccccccc1fccccWfccccXfcOd9Nb-IbcZIb
+B|SA07|b|0|MNj9kBc6lccGcccc3kcc2kccc9hGi9h3cc2kccc1ccc0cXcpc
+B|T789|b|0|YJi_D2Kccc_MjINjc5Mb8Mbcccccc9fFGhccXNb
+B|T224|b|0|MRjcccccTZdWZdcccccccccccccccX0d00dcTb
+B|T791|b|0|2Sj_Mcc8-bKicccNicOiPccccc_gcIj9iccc_9bSMc
+B|600|b|0|85dBULdc0UcXLdcYLdcccc5Kdcc4Kdccccccc7WecUMc5Kcccccccc2Sbccccc6Hd
+B|600|b|1|GUjVJdccccccc1RbcccccccVccc4WecccccXLdecULdccc9KdcGv-Vc50f
+B|T719|b|0|4Ujcccc5Acc4Acccccccccccccccccccccccc5b
+B|T725|b|0|0Wjcccccccccccccccccccccccccccc3b
+B|T765|b|0|UYjcRIbUIbccdRIbcXNbcGQcccccc5IbPObccIRc_Qccccccc2Qcx
+B|190|b|0|OZjccccccccccccccccccT7g2Yeccc74bcc64bccecOOccccc
+B|190|b|1|20jcPOcccccccccccL0e-7gccccHbKbcccccccccPVjc6Sj
+B|T850|b|0|SHgS0dccc5Zd8Zdc7Vj-VjJVjlYVjTVjWVjRVjUVj9Wj-8fc58fc4WjcZZdTb
+B|T406B|b|0|W2j3Pj6PjcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccNf
+B|T406|b|0|W2j3Pj6PjccccccccccccccccccccccccccccccccccccGdcccccccccbecjmcccccTdccccccccccccccccccccOcLcccccccccccccccccNf
+B|T301|b|0|42fcMMeccccc18dcc8CcccY_ccccccHMeccXmF4p
+B|T301|b|1|-5fccTGbcv4KfccccccJGdcKGdccccccccHKe7d
+B|T512B|b|0|-_cc4-gccTVeWVecZUeccccccccMUe5Uec6UecJVeMVecH9gcRc
+B|T400B|b|0|GSbSZicccccccccccccccNSjQSjcccccccccVbccUb_0i
+B|KJ03|b|0|IHkccccccccdgcccccccccccccxAFcGbcccccc7b
+B|T753|b|0|I0fYWb-SbUXbcccccZWbc0WbcccccHUecc1b
+B|T722|b|0|0Wjccccc6sccccccccccccccccccccccccccccccZuSb3b
+B|T728|b|0|2LkcccJ5bM5bcccccccccccccccccZ3b23bccccccccccccccccccN4b41b
+B|T729|b|0|8LkJ5bM5bcccKcccLccMccccccccccccccccccc1bccccWbcccZbN4b41bccc
+B|P106|b|0|GLicXSeSXgcccccXPh0PhcccXPhcccccccccccOTcdc6c-4ecccccLPh4OhcocNPhQPhcccccPMc
+B|P103|b|0|SRkcccccccccccccc3bcLPhcccOTcdc6c-4ecWbcccccccccccccVb
+B|400|b|0|-Skccccccccccccccccccccccc3Hk6HkTIjcUIjccccccJ-gWZbc0QfcTQfccccccKQfccJQfcccGQfccccVYdYYdJ9jM9jcLMkcMMkccccccccccccccZdcccccccOdX_j0_jV_jY_j7d
+B|450|b|0|WTePLcc3xccNccUIjR7iG5cUIgccccccccccccccccPwccOwcTLk6HkTIjcUIjccccccOd_Tfec8TfJdc
+B|450|b|1|KVkcJQfcccccNZeO9jccVYdYYdJ9jM9jcLMkc2OkVLk6Pjc2Bccccccc_QjIRj9QjGRjcccccc59i89iccc7Kjc4Gd_OcINc
+B|180|b|0|YZkX7hcW7hc5HdccOvLvcR5eU5eceR_bcc64bcUgPgcccc4Id0e
+B|180|b|1|2ZkVeVAcPOcecccccYfcc8u5uccc-Gd37hcW7h
+B|151|b|0|6YcGHiX7f07fccccccccccccRPdccccMPdJPdMPd57h2YeMPdHPdc74bcc64bccSgPgcccc4Id0e
+B|151|b|1|2ZkMb_7ecccQZbcecccccccL0ecO0ecccccWNdcccccccccccccccc79fccRLc
+B|580|b|0|G2kcccccccccccccc5Uh8UhccccccXMhWZbc0QfcTQfccccccKQfccJQfcccGQfKic1Lh4LhZLh2LhccccPVhSVhNVhQVhNVhccMVhccccNc
+B|590|b|0|Q4kc9Wjc-Wjc_OkcccSpcK7c35ccI2c2dQ8bc7_bG_b4If1Kh4KhccccccHXhe8Uhgc8bcZOhcceWZbc8TfJdccJQfcccGQf-j1Nhc2NhcXNh4LhZLh6Lh2bcPLhSLhcJLhMLhc7Jf4If9IhUe2_gZ_gcZdOJhccTPkWPkcc3Zjc4Zjcccccccccccccccc7c
+B|851|b|0|2ZkVeImXMb0MbcccccZZk2ZkcccZZk2ZkVZkYZkcccc_Vdc4Id0e
+B|780|b|0|Q8kccccccccccccccZ5j25jcccccccccc5Rj8RjT5jW5jP5jcYNd5Ne2JeWe-3dcS5ccccccP6cVEcccceXKb0Kb_zcccOYe
+B|780|b|1|U-kP4dXB-Ze7ZeccPjcc0Kbcce59cccc49ccc_-ccc42gcccJZgccIZgLYghWYgcccJZgR4cYRjccccccccccRdcccMdV1iIYi
+B|772|b|0|6_kcccccJIkMIkcccccc7Zi-ZiXMkcYMkTMkWMkcPMkcQMkc37dccZ9cKb28cccccceXKb0Kb_zccc60e
+B|772|b|1|GHl76dXB-Ze7ZeccPjcc0KbcceccececcI6dcVMkccUMkcPMkcQMkH2icI2icccccc5Kk8Kk9bcc8bcJc
+B|782|b|0|W6icUNcccccccccc11bc3iccV-beXKb0Kb_zc0Ne
+B|782|b|1|2ZkXTdXB-Ze7ZeccPjcc0KbcS-bKic61bccccccccccc9Occ-Oc7Oc
+B|T580|b|0|44eGfccYLgc_Igcc-Igc5Qg8Qgc1Lgc2Lgccc5LgKc4JgcccccNXhOTbIKgcccccccccccRSg
+B|T200|b|0|MLlcbJ0eO0ecccccccccccxb
+B|T201|b|0|WVhcccccccccccccecceccYy08cxb
+B|T201|b|1|MLlcbJ0eYIbcccccceccccccccccccRf
+B|200|b|0|MLlcbJ0eG1ecc7_ccccccccX2bcccccUKbccccccccccccHJcccc-Icc9jccSgPgkceccZ5bcccGOc9NcccUIccccccccccccHObccccG5bcccccccI-ccccHbcccccecccxb
+B|MPS1|b|0|WMlccccZUg2UgccccccJ0iecG0i5UgZCk6Bci07fcccccRQdccS9dP9dS9dP9dccO9dR3ec03bcccccccK-cccIbVbxbJ0eG1ecc7_cccccccc93bc24ecccN5dccM5dJ5dM5dcL5d6MdccccccZ9fc9DccQDZLcc21iV1i20iCcccccLWgRLc01iccHc
+B|T640|b|0|YNeI_cGIecccccTUccc72bcccccccecccWKeccc1VccccYVcccc5IecJ_c
+B|T786|b|0|WPl3Hh6HhcccTLlTbWbULlccccLMdH_hYJecccRLe4Gi1Gi4GiR7dccSHhPHh49ccc6Ie
+B|T787|b|0|WPl3HhccHJeSLlcccccccLMdccKMdcTmcX1g49ccc6Ie
+B|641|b|0|6QlccccJZccKZcHZcKZccccccJYcccIYcLOeccUQc7WeccccQMcc-Nec_Wccc-WcccTZcNBccccccccOUdJb
+B|771|b|0|S3icZwccccccc4Qdcccccccccc3bgJZccKZcHZcKZccuTZcNBcUVdRVdccccMVdcccccccP0cXxeccccccYv
+B|220|b|0|02h16bccG7b96bcc1qccccccQHgcHHgKHgccccccccNHcTb4Icccccccccc9QfccccIObcccccccTZb
+B|220|b|1|84fcccQZbccccX5b8pccccSRfccccccccc7Jccc6JccccccccZIgcKsc9rccccccGoceG8bcPb
+B|PJ04|b|0e|8OecQbcccOLhcLLhccccccc6Kh3KhccccccUKhRKheccJNeQRl5NhcYdcZbPb
+B|300|b|0e|KJfPCG5bMWfJWfccMDccccccccccL4cLbcIZbcccXmcHb0ncccccccccccccccccccccccccccccOKbLKbccccccTGbccccIKccccPDccc17b47bL3ecU7ccIHbc03bH7b
+B|KJ04|b|0e|WTePLcc2Hgccccc6LdccccXLdccccccccccGLdchklH_j66gZ6g26gcL6gO6gZ7gG_c_OcINc
+B|T721|b|0e|WZicccccccccccccccccccccccccNbQbcc3b
+B|T765|b|0e|UYjcRIbUIbccdRIbcXNbcGQccccccJRcccIRc_QcccQOeNOeccc2Qcx
+B|T850|b|0e|SHgS0dccc5Zd8Zdc7VjsWVjRVjUVj9Wj-8fcG0dcZZdTb
