@@ -2501,97 +2501,6 @@ S|SA137|Seksyen 26 (Timur)
 S|SA139|Proton HICOM (Timur)
 S|SA140|Taman Bukit Saga
 S||SK HICOM (Opp)
-S||KL Sentral
-S||Taman Botani Perdana
-S||Parlimen Gate 3
-S||Hentian Selayang Mutiara
-S||Kg Selayang Permai
-S||Spg Jln Mutiara 6
-S||Selayang Segar 2
-S|SL286|Stadium Selayang
-S|SL267|MPS
-S|SL268|Apt Dahlia Blok B
-S|SL272|Apt Dahlia Blok A
-S|SL527|Puncak Templer
-S|SL528|Ki Park Selayang
-S|SL278|Majlis Peperiksaan Msia
-S||Pejabat Tanah Daerah Gombak
-S|SL515|Surau Firdaus Taman Bidara
-S|SL289|Taman Selayang Segar
-S|SL290|Taman Selayang Indah
-S|SL37|Selayang Baru (Barat)
-S|SL536|Selayang Baru (Utara)
-S|SL43|Perumahan Selayang Baru
-S|SL44|Balai Polis Selayang Baru (Opp)
-S|SL83|Kompleks Sri Siantan (Opp)
-S|SL482|SMK Taman Selayang (Opp)
-S|SL84|SMK Seri Selayang (Opp)
-S|SL85|SK Taman Selayang (Opp)
-S|SL86|Petronas Dataran Selayang
-S|SL87|Masjid Al-Amaniah
-S|SL88|Kompleks Amaniah
-S|SL89|Padang Awam Batu Caves
-S|SL485|Plaza UMNO Batu Caves
-S|SL465|Komersial Sri Gombak
-S|SL212|Hab Bas Greenwood (Opp)
-S|SL213|Jejantas Spg 3
-S|SL510|Ayuman Suites (Opp)
-S|SL106|SK Sg Pusu (Opp)
-S|SL107|SK Gombak Utara (Opp)
-S|SL498|Kg Sg Pusu (Utara)
-S|SL499|Kg Sg Chincin (Selatan)
-S|SL108|Kg Sg Chinchin
-S|SL113|Masjid Sg Chinchin
-S|SL114|Kg Sg Chincin (Timur)
-S|SL146|SK Integrasi Gombak
-S|SL147|Kuarters Institut Pendidikan
-S|SL148|International Islamic School
-S||Pintu Utama UIA
-S|KL153|Flat Taman Melati A9
-S|SL311|LRT Gombak
-S|KL198|Flat Taman Melati E6
-S|SL163|Kolej Vokasional Gombak
-S|SL164|Kuarters Guru Batu 8
-S|SL165|SBP Integrasi Gombak
-S|SL166|Kg Sg Chincin (Timur)
-S|SL167|Masjid Sg Chinchin (Opp)
-S|SL168|Kg Sg Chinchin
-S|SL169|Kg Sg Chinchin (Utara)
-S|SL500|Kg Gombak Utara
-S|SL170|SK Gombak Utara
-S|SL171|SK Sg Pusu
-S|SL172|Ayuman Suites
-S|SL214|Jejantas Spg 3
-S|SL215|Hab Bas Greenwood
-S|SL234|Hentian Greenwood
-S||Banjaria Court
-S||Giant Batu Caves
-S|SL494|Plaza UMNO Batu Caves
-S|SL28|Padang Awam Batu Caves (Opp)
-S|SL29|Kompleks Amaniah (Opp)
-S|SL30|Komersial Taman Selayang
-S|SL483|Dataran Selayang (Opp)
-S|SL31|SK Tmn Selayang
-S|SL443|SMK Seri Selayang
-S|SL32|SMK Taman Selayang
-S|SL33|Kompleks Sri Siantan
-S|SL45|Balai Polis Selayang Baru
-S|SL46|Perumahan Selayang Baru
-S|SL51|Selayang Baru (Utara)
-S|SL52|Selayang Baru (Barat)
-S|SL291|Taman Selayang Indah
-S|SL292|Taman Selayang Segar
-S|SL293|Bulatan Beringin
-S|SL18|Pangsapuri Merak
-S|SL281|Majlis Peperiksaan Msia
-S|SL525|Ki Park Selayang
-S|SL526|Puncak Templer
-S|SL273|Apt Dahlia Blok A
-S|SL276|Apt Dahlia Blok B
-S|SL277|MPS
-S||Selayang Segar 1
-S||Spg Jln Mutiara 5/7
-S||Kg Selayang Mutiara 4
 S|KL1360|LRT Muhibbah
 S|KL1355|Komersial Taman Bukit OUG
 S|KL1356|Bukit OUG Condominium
@@ -3274,41 +3183,6 @@ S||Komersial Taman Putra Prima
 S||Taman Puchong Tekali
 S|SJ270|Flat Puchong Prima (Utara)
 S|SJ669|Puchong Prima Seksyen 2
-S|PJ84|PJ Walk
-S|PJ429|IPD PJ
-S|PJ430|Seksyen 8 (Selatan)
-S|PJ464|Balai Bomba Jln Penchala (Opp)
-S|PJ465|Seksyen 51 (Utara)
-S|PJ466|Seksyen 4
-S|PJ468|Pasar PJ Old Town
-S|PJ469|Terminal Bas
-S|PJ455|Mahkamah Syariah
-S|PJ411|Apt Inai Court (Opp)
-S|KL1367|Bomba Klang Lama (Opp)
-S|KL1368|Taman Seri Sentosa (Timur)
-S|KL1369|Avenue Court
-S|KL1370|Apartment Seri Sentosa AC4 (Opp)
-S|KL1371|Apartment Seri Sentosa (Opp)
-S|KL1381|Pangsapuri Pinang 1A Seri Sentosa
-S|KL1382|Pangsapuri Pinang Blok 13
-S|KL1383|Flat Taman Seri Sentosa
-S|KL1372|1K Tricourt
-S|KL1373|Surau Nurul Iman (Opp)
-S|KL1374|Bayview Court ID
-S|PJ124|Sri Manja Square
-S|PJ126|Hab Bas Seri Manja
-S|PJ768|Spg Sri Manja 5
-S|PJ769|Surau Al-Islah (Opp)
-S|PJ129|Pangsapuri Permai (Opp)
-S|PJ734|Taman Petaling Utama
-S|PJ412|Apt Inai Court
-S|PJ413|UiTM PJ (Opp)
-S|PJ415|Terminal Bas (Opp)
-S|PJ416|Pasar PJ Old Town (Opp)
-S|PJ751|PJ Old Town Seksyen 2
-S|PJ417|Seksyen 51 (Selatan)
-S|PJ420|Kompleks Wan Kien
-S|PJ435|Wisma MCIS
 S|SJ749|LRT Perindustrian Puchong
 S|SJ750|Pos Laju Puchong
 S|SJ751|Pangsapuri Desa Impian
@@ -3426,17 +3300,6 @@ S||Pangsapuri Sri Seraka
 S|SJ663|Sri Penaga Apartment
 S|SJ421|Taman Wawasan
 S|SJ450|Setia Walk (Utara)
-S|SL162|Hub UIA
-S|SL152|UIAM (Timur)
-S|SL153|KENMS
-S|SL154|Mahallah Safiyyah
-S|SL155|UIAM (Selatan)
-S|SL156|KAED UIAM
-S|SL157|Kuliyah Engineering UIAM
-S|SL158|Kuliyah Education UIAM
-S|SL159|UIAM (Utara)
-S|SL160|Irkhs
-S|SL161|Perpustakaan UIAM
 S|KL195|LRT Taman Melati
 S||Perumahan Awam Sri Langkawi
 S|KL934|Surau Nurul Mustaqim
@@ -3447,6 +3310,8 @@ S|SL318|Gombak Setia
 S|SL103|Kg Tengah Gombak
 S|SL104|Taman Bukit Lela
 S|SL105|Dewan Datin Zaleha
+S|SL214|Jejantas Spg 3
+S|SL215|Hab Bas Greenwood
 S|SL233|Gerai Makan MPS
 S|SL216|Padang Taman Greenwood
 S|SL218|SMK Seri Gombak (Opp)
@@ -3465,7 +3330,9 @@ S|SL229|SMK Seri Gombak (Timur)
 S|SL230|Padang Taman Greenwood
 S|SL231|Padang Taman Greenwood
 S|SL232|Taman Greenwood (Utara)
-S|SL109|Dewan Datin Zaleha (Opp)
+S|SL212|Hab Bas Greenwood (Opp)
+S|SL213|Jejantas Spg 3
+S|SL109|Kg Tengah
 S|SL490|Kg Tengah Gombak
 S|SL110|Pangsapuri Sri Harmonis
 S|SL111|Kg Tgh Gombak (Selatan)
@@ -3479,6 +3346,7 @@ S|KL1601|Apt Sri Tioman
 S|KL2070|SRA Salahudin Al-Ayubi (Opp)
 S|KL196|Taman Perwira 1
 S|KL187|Taman Cemerlang
+S|KL198|Flat Taman Melati E6
 S|KL2071|Flat Taman Melati Blok D
 S|KL200|Perumahan Jln Taman Melati 6
 S|KL1600|Taman Mastika
@@ -3644,49 +3512,6 @@ S|PJ38|Bandar Sri Damansara 8
 S|PJ643|Sophea Residence (Opp)
 S|PJ381|Lotus Mutiara Damansara
 S|PJ382|The Curve
-S|SJ63|LRT Subang Jaya
-S|SJ60|AEON Big Subang Jaya
-S|SJ637|Casa Tiara Suite
-S|SJ64|Subang Jaya Medical Centre
-S|SJ2|Sime Darby Health Care
-S|PJ229|Kompleks 3C (Opp)
-S|PJ294|Sunway Clio (Opp)
-S|PJ561|Sunway Pyramid (Opp)
-S|PJ614|Masjid Al-Husna
-S|PJ164|Arena Selera Lindungan
-S|PJ165|Komersial Lindungan
-S|PJ167|Kampung Lindungan
-S|PJ168|Petronas Desa Mentari (Opp)
-S|PJ169|Taman Desaria
-S|PJ170|Menara Ann Joo (Opp)
-S|PJ731|KTM Kg Dato Harun (Utara)
-S|PJ733|Taman Maju Jaya
-S|KL2155|Seksyen 18 (Timur)
-S|KL1799|Petalz Residence
-S|KL1393|Petron Bt 5 3/4
-S|KL1394|Skyville 8
-S|KL1271|Taman Yarl (Utara)
-S|KL1365|Skyville 8 (Opp)
-S|KL1798|Binastraland
-S|KL2154|Seksyen 18
-S|PJ736|Taman Petaling Utama
-S|PJ737|Flat Taman Peransang
-S|PJ739|Taman Dato Harun
-S|PJ741|Desa Mentari Fasa 4 (Utara)
-S|PJ153|Menara Ann Joo
-S|PJ157|Taman Desaria (Barat)
-S|PJ358|Kontena Nasional
-S|PJ622|Perumahan PJS 6
-S|PJ615|Sunway Pyramid
-S|PJ617|Kompleks 3C
-S|SJ54|Seri Kuala Lumpur
-S|SJ55|Subang Jaya Medical Centre
-S|SJ56|Komersial SS15
-S|SJ57|AEON Big Subang Jaya (Opp)
-S|SJ58|Subang Parade (Opp)
-S|SJ49|Petron SS 17
-S|SJ47|Perumahan SS 19
-S|SJ48|Wisma Consplant
 S|AJ46|SK Taman Kosas
 S|AJ422|Apartment Astaria
 S|AJ47|Apartment Astaria (Opp)
@@ -3814,8 +3639,25 @@ S|KL1389|Apartment Seri Sentosa AC4
 S|KL1390|Avenue Court
 S|KL1391|Taman Seri Sentosa (Timur)
 S|KL1392|Bomba Klang Lama
+S|KL1799|Petalz Residence
+S|KL1393|Petron Bt 5 3/4
+S|KL1394|Skyville 8
 S|KL1275|Plaza Prima (Opp)
+S|KL1365|Skyville 8 (Opp)
+S|KL1798|Binastraland
+S|KL1367|Bomba Klang Lama (Opp)
+S|KL1368|Taman Seri Sentosa (Timur)
+S|KL1369|Avenue Court
+S|KL1370|Apartment Seri Sentosa AC4 (Opp)
+S|KL1371|Apartment Seri Sentosa (Opp)
+S|KL1381|Pangsapuri Pinang 1A Seri Sentosa
+S|KL1382|Pangsapuri Pinang Blok 13
+S|KL1383|Flat Taman Seri Sentosa
 S||Blok 34 Tadika Kemas
+S|KL1372|1K Tricourt
+S|KL1373|Surau Nurul Iman (Opp)
+S|KL1374|Bayview Court ID
+S|PJ124|Sri Manja Square
 S||Shah Alam Walk
 S|SA19|Mardhiyyah Hotel & Suites
 S|SA23|Pusat Dagangan Shah Alam
@@ -3849,6 +3691,8 @@ S|KL1191|IPD Pantai
 S|KL1441|KL Gateway - LRT Universiti
 S|PJ596|KWSP Federal
 S|PJ441|Tasik Taman Jaya
+S|PJ84|PJ Walk
+S|PJ435|Wisma MCIS
 S|PJ750|PJ8 Tower
 S|PJ598|Ford
 S|PJ600|KTM Seri Setia
@@ -3885,45 +3729,6 @@ S|SA41|UNISEL (Opp)
 S|SA11|UNISEL (Opp)
 S|SA12|Apartment Baiduri (Opp)
 S|SA13|UiTM Pintu Utama (Opp)
-S|SJ629|Taman Perindustrian USJ1
-S|SJ630|SJKC Chee Wen (Opp)
-S|SJ632|Pusat Industri IKS USJ1
-S|SJ77|Apartment Meranti
-S|SJ78|Pangsapuri Angsana
-S|SJ81|Apartment Angsana (Selatan)
-S|SJ690|Zon Perindustrian USJ1
-S|SJ725|Goodyear Court 6 (Selatan)
-S|SJ82|Goodyear Court 7
-S|SJ550|USJ 14 (Timur)
-S|SJ29|USJ 9 (Selatan)
-S|SJ30|Arcadia Apartment (Opp)
-S|SJ33|SMK USJ 12
-S|SJ34|USJ 11 (USJ 4/9)
-S|SJ40|USJ 5 (Utara)
-S|SJ41|Perumahan USJ 3
-S|SJ45|Pangsapuri SS19
-S|SJ51|Balai Bomba SS17 (Selatan)
-S|SJ52|LRT SS15
-S|SJ698|First Subang
-S|SJ59|Subang Parade
-S|SJ697|Inti Subang Jaya (Opp)
-S|SJ53|LRT SS15
-S|SJ592|Balai Bomba SS17 (Opp)
-S|SJ17|SS18
-S|SJ18|USJ 2
-S|SJ20|USJ 5 (Selatan)
-S|SJ25|USJ 11 Park
-S|SJ26|SMK USJ 12 (Opp)
-S|SJ27|Arcadia Apartment
-S|SJ28|USJ 9 (Selatan)
-S|SJ544|Goodyear Court 10
-S||Goodyear Court 9C (Opp)
-S|SJ720|Subang Perdana Goodyear Court 6
-S|SJ689|Zon Perindustrian USJ1
-S|SJ84|Apartment Angsana (Selatan)
-S|SJ79|Pangsapuri Jati1/Apartment Angsana (Utara)
-S|SJ628|Medan Selera USJ1/Apartment Meranti (Opp)
-S|SJ80|Pusat Industri IKS USJ1
 S|SL473|Hab Taman Jasa Utama
 S|SL62|Bdr Baru Selayang Fasa 2A
 S|SL63|Kg Bendahara
@@ -3937,6 +3742,13 @@ S|SL73|Kg Laksamana (Utara)
 S|SL78|Kg Baru Sg Tua (Timur)
 S|SL67|Wisma Yati Ahmad
 S|SL481|Balai Mukim Batu (Opp)
+S|SL83|Kompleks Sri Siantan (Opp)
+S|SL482|SMK Taman Selayang (Opp)
+S|SL84|SMK Seri Selayang (Opp)
+S|SL86|Petronas Dataran Selayang
+S|SL88|Kompleks Amaniah
+S|SL89|Padang Awam Batu Caves
+S|SL485|Plaza UMNO Batu Caves
 S|SL486|Nissan (Opp)
 S|SL487|Amari Business Park
 S|SL488|KJCF
@@ -4005,6 +3817,11 @@ S|KL629|Hentian Batu Muda
 S|SL491|KJCF (Opp)
 S|SL492|Amari Business Park
 S|SL493|Nissan
+S|SL28|Padang Awam Batu Caves (Opp)
+S|SL29|Kompleks Amaniah (Opp)
+S|SL30|Komersial Taman Selayang
+S|SL31|SK Tmn Selayang
+S|SL33|Kompleks Sri Siantan
 S|SL56|Balai Mukim Batu
 S|SL475|Kg Baru Sg Tua (Barat)
 S|SL68|Kg Baru Sg Tua (Timur)
@@ -4108,7 +3925,7 @@ S|SL175|Jabatan Veterinar
 S|KL904|Batu 5 Gombak
 S|KL905|Pejabat Pos Gombak
 S|KL906|SRA Zaid Harithah
-S|KL907|Residensi Inspiria (Opp)
+S|KL907|Residensi Inspirasi (Opp)
 S|KL908|Ju Xian Miow
 S|KL909|Batu 4 Gombak
 S|KL910|KL Traders Square
@@ -4118,74 +3935,26 @@ S|KL1631|Kg Puah
 S|KL913|Diamond Square
 S|KL55|HKL (Barat)
 S|KL56|HKL (Selatan)
-S|KL669|SJKC Chiao Nan
 S|KL894|Diamond Square (Opp)
 S|KL895|Kg Puah
 S|KL896|SMJK Chong Hwa (Opp)
 S|KL897|Masjid Saad Abi Waqqas
 S|KL898|KL Traders Square (Opp)
 S|KL899|Batu 4 Gombak
-S|KL900|Residensi Inspiria
+S|KL900|Residensi Inspirasi
 S|KL901|Masjid Zaid Harithah
-S|KL902|Petronas Jalan Gombak
+S|KL902|Petronas Jln Gombak
 S|KL903|Batu 5 Gombak
 S|SL101|SK 1 & 2 Gombak
 S|SL102|Masjid As Syakirin
-S||SBP Integrasi Gombak (Opp)
 S|AJ359|Hentian Taman Melawati
-S||SJK Tamil Taman Melawati
-S|AJ17|Loji IWK
-S|AJ18|Flat UTM
-S|AJ20|GSK
-S|AJ21|Sapura
-S|AJ22|S.E.H
-S|AJ23|Texas Instruments
-S|AJ24|Flat Keramat
-S|AJ25|Flat Taman Keramat
-S|AJ26|Taman Keramat (Timur)
-S|AJ27|Taman Keramat (Utara)
-S|AJ28|Datum Jelatek (Barat)
-S|KL2309|Taman Dato Keramat (Selatan)
-S|KL2311|LRT Dato' Keramat
-S|KL203|SK Datok Keramat 1
-S|KL204|Kg Datuk Keramat
-S|KL1645|Gurney Height (Blok A)
-S|KL205|Markas Logistik Tentera Darat
-S|KL1641|Kompleks Sukan Kementerian
-S|KL2254|Mindef Square (Opp)
-S|KL206|UTM KL
-S|KL207|UTM KL (Selatan)
-S|KL208|Semarak Residence
-S|KL209|SK Jln Gurney
-S|KL210|Menara Celcom
-S|KL211|Proton Edar
-S|KL212|UTM (Selatan)
-S|KL213|Pulapol
-S|KL230|JPAM
-S|KL231|Mindef Square
-S|KL232|Markas Logistik Tentera
-S|KL233|Gurney Height Blok A
-S|KL234|Gurney Height Blok C (Opp)
-S|KL235|Kg Datuk Keramat
-S|KL2310|LRT Dato' Keramat/Kuarters JUPEM
-S|KL2312|Taman Datuk Keramat (Utara)
-S|KL2313|Taman Tasik Keramat/LRT Jelatek (Opp)
-S|AJ1|Taman Keramat (Barat)
-S|AJ450|Taman Keramat (Utara)
-S|AJ451|Flat Taman Keramat
-S|AJ2|Flat Keramat (Opp)
-S|AJ3|Petronas AU2 Tmn Keramat
-S|AJ4|S.E.H (Opp)
-S|AJ5|Medan Selera Desa Keramat
-S|AJ6|GSK (Opp)
-S|AJ357|Tadika Wati
-S|AJ358|Taman Melawati H
 S|AJ360|Taman Melawati E
 S|AJ361|Komersial Taman Melawati E
 S|AJ363|Kg Klang Gate
 S|AJ366|ISKL Melawati (Opp)
 S|AJ367|MM Residency
 S||Komersial Taman Melawati (Opp)
+S||SJK Tamil Taman Melawati
 S|KL184|Komersial Wangsa Melawati
 S|KL185|Dataran Wangsa Maju (Opp)
 S|KL192|LRT Wangsa Maju
@@ -4198,6 +3967,8 @@ S|AJ370|KK Club Berhad
 S|AJ371|KL International School (Timur)
 S|AJ372|Komersial Taman Melawati E
 S|AJ373|Taman Melawati I
+S|AJ357|Tadika Wati
+S|AJ358|Taman Melawati H
 S||Taman Bunga Raya/Mali's Corner
 S|KL2100|Surau Tmn Bunga Raya (Opp)
 S||UTAR Pintu 4 (Opp)
@@ -4250,6 +4021,7 @@ S|KL730|Setapak Industrial Area
 S|KL731|Medan Makmur Setapak
 S|KL732|Medan Selera Setapak
 S|KL67|Chowkit (Selatan)
+S|KL669|SJKC Chiao Nan
 S|KL733|Medan Selera Setapak
 S|KL734|Medan Makmur Setapak
 S|KL735|Setapak Industrial Area
@@ -4262,9 +4034,6 @@ S|KL748|SMK Seksyen 5 Wangsa Maju (Opp)
 S||Kompleks Sukan Setiawanga
 S|KL837|Taman Wangsa Jaya
 S||Residen Setiawangsa (Opp)
-S|SL506|Taman Prima Sri Gombak
-S|SL466|Shell Taman Melati (Opp)
-S|SL467|Shell Taman Melati
 S|KL980|Surau Al-Amin
 S|KL981|Indah Apartment
 S|KL970|Danau Kota Apartment (Opp)
@@ -4283,6 +4052,15 @@ S|SJ560|Perindustrian PJS 7
 S|PJ171|Sunway Mentari (Timur)
 S|PJ172|Sunway Mentari (Barat)
 S|PJ177|BRT Mentari
+S|PJ615|Sunway Pyramid
+S|PJ617|Kompleks 3C
+S|SJ54|Seri Kuala Lumpur
+S|SJ55|Subang Jaya Medical Centre
+S|SJ56|Komersial SS15
+S|SJ57|AEON Big Subang Jaya (Opp)
+S|SJ58|Subang Parade (Opp)
+S|SJ49|Petron SS 17
+S|SJ47|Perumahan SS 19
 S|PJ624|Western Digital
 S|PJ632|Taman Bandaran Kelana Jaya
 S|PJ602|KJMC
@@ -4332,7 +4110,23 @@ S|SJ67|Mydin USJ
 S|SJ68|Taman Subang Permai (Utara)
 S|SJ71|Regalia Business Centre
 S|SJ72|SJKC Chee Wen
+S|SJ632|Pusat Industri IKS USJ1
+S|SJ77|Apartment Meranti
+S|SJ78|Pangsapuri Angsana
+S|SJ81|Apartment Angsana (Selatan)
+S|SJ690|Zon Perindustrian USJ1
+S|SJ725|Goodyear Court 6 (Selatan)
+S|SJ82|Goodyear Court 7
+S|SJ550|USJ 14 (Timur)
+S|SJ544|Goodyear Court 10
 S|SJ688|Subang Goodyear 9
+S||Goodyear Court 9C (Opp)
+S|SJ720|Subang Perdana Goodyear Court 6
+S|SJ689|Zon Perindustrian USJ1
+S|SJ84|Apartment Angsana (Selatan)
+S|SJ79|Pangsapuri Jati1/Apartment Angsana (Utara)
+S|SJ628|Medan Selera USJ1/Apartment Meranti (Opp)
+S|SJ80|Pusat Industri IKS USJ1
 S|SJ73|Grand Ville USJ 1
 S|SJ74|Regalia Business Park (Opp)
 S|SJ69|Taman Subang Permai
@@ -4360,46 +4154,23 @@ S|PJ563|Depoh Subang Rapidkl
 S|PJ564|PPR Lembah Subang Blok E
 S|PJ565|PPR Lembah Subang Blok B
 S||D'Aman Ria Condominium
-S|PJ436|LRT Asia Jaya
-S|PJ267|Plaza 33
-S|PJ268|PJ Midtown
-S|PJ269|Nissan Service PJ
-S|PJ239|Pusat Asasi UIA
-S||Perumahan Seksyen 17/26
-S||Perumahan Seksyen 17/21I
-S||The Hub SS2
-S||Pangsapuri Damansara Bistari
-S||Komersial Seksyen 17/45
-S|PJ713|Menara Am First
-S|PJ246|Mahsa Avenue
-S|PJ248|PPUM Main Gate
-S|PJ254|Condominium Ehsan Ria
-S|PJ216|Flat Seksyen 17 (Barat)
-S|PJ217|SK Sri Damai (Selatan)
-S|PJ219|Apartment Happy Mansion
-S|PJ220|Apartment Happy
-S|PJ707|Seventeen Mall
-S|PJ232|Apartment Happy (Opp)
-S|PJ233|Shell Seksyen 17 (Opp)
-S|PJ236|Perumahan Seksyen 16
-S|PJ272|Jaya One Mall
-S|PJ715|Atwater
-S|PJ274|Sin Chew Daily
-S|PJ275|Sin Chew Media
-S|PJ276|Dutch Lady Industries
-S|PJ277|Symphony
-S|PJ440|SK Sri Petaling
 S|KL1440|LRT Universiti (Timur)
 S|KL2147|Midvalley North Court
 S|KL1397|Flat PKNS Kerinchi/KL Gateway
 S|PJ297|LRT Taman Paramount
 S|PJ348|Seksyen 19
+S|PJ713|Menara Am First
+S|PJ246|Mahsa Avenue
+S|PJ248|PPUM Main Gate
 S|PJ249|PPUM (Utara)
 S|PJ258|PPUM
 S|PJ260|Mahsa Avenue (Opp)
 S|PJ263|SMK Sultan Abd Samad
 S|PJ270|Masjid Kolej Islam (Opp)
 S|PJ271|Lembaga Farmasi Malaysia
+S|PJ272|Jaya One Mall
+S|PJ715|Atwater
+S|PJ274|Sin Chew Daily
 S|PJ310|Herbaline Seapark (Opp)
 S|PJ307|Shell Seapark (Opp)
 S|PPJ12|Apartment 5R3 P5
@@ -4427,6 +4198,14 @@ S|SL142|Masjid Zakaria (Opp)
 S|SL496|Batu 8 Gombak Utara
 S|SL144|Lembah Pinggiran Sg Chincin
 S|SL145|Spg Jln Sg Pusu
+S|SL166|Kg Sg Chincin (Timur)
+S|SL167|Masjid Sg Chinchin (Opp)
+S|SL168|Kg Sg Chinchin
+S|SL169|Kg Sg Chinchin (Utara)
+S|SL500|Kg Gombak Utara
+S|SL170|SK Gombak Utara
+S|SL171|SK Sg Pusu
+S|SL172|Ayuman Suites
 S|KL2119|Kg Padang Balang
 S|KL987|Kg Padang Balang
 S|KL988|Kg Chubadak Hulu (Utara)
@@ -4442,6 +4221,14 @@ S|KL992|Kg Chubadak Tambahan
 S|KL993|Kg Chubadak Hulu
 S|KL994|Kg Chubadak Hulu (Utara)
 S|KL995|Kg Padang Balang
+S|SL510|Ayuman Suites (Opp)
+S|SL106|SK Sg Pusu (Opp)
+S|SL107|SK Gombak Utara (Opp)
+S|SL498|Kg Sg Pusu (Utara)
+S|SL499|Kg Sg Chincin (Selatan)
+S|SL108|Kg Sg Chinchin
+S|SL113|Masjid Sg Chinchin
+S|SL114|Kg Sg Chincin (Timur)
 S|SL115|Batu 8 Gombak
 S|SL116|Lembah Pinggiran Sg Chincin
 S|SL497|Batu 8 Gombak Utara
@@ -4460,6 +4247,7 @@ S|SL786|Medan Selera Pinggiran
 S|SL189|Medan Selera Pinggiran
 S|SL191|Pinggiran Bt Caves (Selatan)
 S|SL205|SK Taman Seri Gombak 2 (Opp)
+S|SL506|Taman Prima Sri Gombak
 S|SL470|Masjid Ar-Rahimah
 S|SL471|SRA Rakyat Darul Mujahidin
 S|KL1796|Taman Koperasi Polis 1
@@ -4683,6 +4471,8 @@ S|SA405|Hab Taman Sri Muda
 S|SA407|Apartment Andorra
 S|SA408|Komersial Seksyen 25
 S|SA406|SMK Taman Sri Muda (Timur)
+S|SJ629|Taman Perindustrian USJ1
+S|SJ630|SJKC Chee Wen (Opp)
 S|SJ537|IPD Subang Jaya (Opp)
 S|SJ546|LRT Taipan
 S|SJ692|BRT USJ 7
@@ -4690,17 +4480,22 @@ S|SJ633|Da Men Mall (Opp)
 S|SJ634|Summit USJ (Opp)
 S|SJ695|Flat SS13 (Opp)
 S|SJ636|Kompleks 3K (Opp)
+S|PJ229|Kompleks 3C (Opp)
+S|PJ294|Sunway Clio (Opp)
+S|PJ614|Masjid Al-Husna
 S|PJ178|BRT Mentari
 S|PJ179|Sunway Mentari (Barat)
 S|PJ180|Sunway Mentari (Timur)
 S|PJ560|Icon City
 S|KL2213|Pasar Seni (Platform B5 - B6)
+S|PJ622|Perumahan PJS 6
 S|PJ580|BHP Sunway Mentari
 S|SJ65|Kompleks 3K
 S|SJ686|Segi College
 S|SJ66|Summit USJ
 S|SJ36|USJ 10 Taipan (Barat)
 S|SJ37|USJ 9 (Barat)
+S|SJ28|USJ 9 (Selatan)
 S|PJ137|Terminal Taman Medan
 S|PJ138|PJS 4 (Timur)
 S|PJ139|PJS 4 (Barat)
@@ -4708,6 +4503,12 @@ S|PJ140|PJCC
 S|PJ141|PJ South City
 S|PJ143|Surau Madrasatul Imaniya
 S|PJ730|Flat Desa Mentari
+S|PJ731|KTM Kg Dato Harun (Utara)
+S|PJ733|Taman Maju Jaya
+S|PJ734|Taman Petaling Utama
+S|PJ412|Apt Inai Court
+S|PJ413|UiTM PJ (Opp)
+S|PJ415|Terminal Bas (Opp)
 S|PJ456|Perpustakaan Komuniti PJ (Opp)
 S|PJ460|Kompleks Arena PJ (Opp)
 S|PJ432|Wisma PERKESO (Opp)
@@ -4720,6 +4521,12 @@ S|PJ757|Wisma IEM
 S|PJ451|Wisma PERKESO
 S|PJ452|Kompleks Arena PJ
 S|PJ453|Perpustakaan Komuniti PJ
+S|PJ469|Terminal Bas
+S|PJ455|Mahkamah Syariah
+S|PJ411|Apt Inai Court (Opp)
+S|PJ737|Flat Taman Peransang
+S|PJ739|Taman Dato Harun
+S|PJ741|Desa Mentari Fasa 4 (Utara)
 S|PJ145|Gerai PJS 2C
 S|PJ742|PJ South City
 S|PJ147|PJCC
@@ -4981,6 +4788,10 @@ S||Inwood Residences
 S|KL1438|Bangsar South
 S|KL1439|Nexus Bangsar South
 S|KL2134|Flat PKNS Kerinchi
+S|KL2311|LRT Dato' Keramat
+S|KL2310|LRT Dato' Keramat/Kuarters JUPEM
+S|KL2312|Taman Datuk Keramat (Utara)
+S|KL2313|Taman Tasik Keramat/LRT Jelatek (Opp)
 S|AJ403|LRT Jelatek
 S|KL2315|PPR DBKL Jelatek
 S|KL217|Wickham Residence
@@ -5000,6 +4811,7 @@ S|KL2269|Katana II Condominium
 S||Ampang 971 (Opp)
 S|KL264|Villa Aman Condominium
 S|KL2314|Picasso Residence
+S|KL2309|Taman Dato Keramat (Selatan)
 S|KL1100|LRT Kerinchi
 S|KL2139|PPR Sri Pantai (Barat)
 S|KL2140|KTM Pantai Dalam
@@ -5020,6 +4832,7 @@ S|KL1344|Caltex Taman Kuchai
 S|KL1345|Masjid Jamek Petaling
 S|KL1346|Pangsapuri Sri Jati (Opp)
 S|KL1347|Masjid Abdul Rahman (Opp)
+S|KL1271|Taman Yarl (Utara)
 S|KL1933|Pasar Seni (Platform E1 - E3)
 S|KL1270|Taman Yarl (Utara)
 S|KL1348|Masjid Abdul Rahman
@@ -5626,6 +5439,12 @@ S|KL1014|Perumahan Sentul Impian
 S|KL1821|Pasar Seni (Platform A1 - A2)
 S|KL996|Perumahan Sentul Impian
 S|SL287|Stadium MPS (Barat)
+S|SL289|Taman Selayang Segar
+S|SL290|Taman Selayang Indah
+S|SL37|Selayang Baru (Barat)
+S|SL536|Selayang Baru (Utara)
+S|SL43|Perumahan Selayang Baru
+S|SL44|Balai Polis Selayang Baru (Opp)
 S|SL34|Giant Selayang
 S|SL538|Pos Malaysia Selayang
 S|SL539|Flat Pasar Borong
@@ -5647,6 +5466,13 @@ S|SL531|Selayang Pandang
 S|SL532|Selayang Pandang
 S|SL533|Pos Malaysia Selayang (Opp)
 S|SL55|Giant Selayang
+S|SL45|Balai Polis Selayang Baru
+S|SL46|Perumahan Selayang Baru
+S|SL51|Selayang Baru (Utara)
+S|SL52|Selayang Baru (Barat)
+S|SL291|Taman Selayang Indah
+S|SL292|Taman Selayang Segar
+S|SL293|Bulatan Beringin
 S|KL764|Terminal Desa Petaling
 S|KL766|Pangsaria
 S|KL767|SK Desa Petaling
@@ -5780,6 +5606,8 @@ S|PJ298|Komersial Seksyen 20 (Barat)
 S|PJ299|Komersial Seksyen 20 (Timur)
 S|PJ300|The Crest
 S|PJ301|Dataran 32
+S|PJ277|Symphony
+S|PJ440|SK Sri Petaling
 S||Pasar Seni (Platform D1 - D3)
 S||Petron Brickfields
 S|PJ283|Masjid Tun Abdul Aziz
@@ -5888,6 +5716,174 @@ S|KL1551|Maybank TPM
 S|KL2018|Calvary Convention Centre
 S|KL2019|Anjung Hijau Greenfields
 S|KL1743|Green Avenue Condominium
+S|SL311|LRT Gombak
+S||Ecrl Terminal Bersepadu Gombak
+S|SL162|Hub UIA
+S|SL152|UIAM (Timur)
+S|SL153|KENMS
+S|SL154|Mahallah Safiyyah
+S|SL155|UIAM (Selatan)
+S|SL156|KAED UIAM
+S|SL157|Kuliyah Engineering UIAM
+S|SL158|Kuliyah Education UIAM
+S|SL159|UIAM (Utara)
+S|SL160|Irkhs
+S|SL161|Perpustakaan UIAM
+S|KL153|Flat Taman Melati A9
+S|SL163|Kolej Vokasional Gombak
+S|SL164|Kuarters Guru Batu 8
+S|SL165|SBP Integrasi Gombak
+S||SBP Integrasi Gombak (Opp)
+S|SL146|SK Integrasi Gombak
+S|SL147|Kuarters Institut Pendidikan
+S|SL148|International Islamic School
+S||Hentian Selayang Mutiara
+S||Kg Selayang Permai
+S||Spg Jln Mutiara 6
+S||Selayang Segar 2
+S|SL286|Stadium Selayang
+S|SL267|MPS
+S|SL268|Apt Dahlia Blok B
+S|SL272|Apt Dahlia Blok A
+S|SL527|Puncak Templer
+S|SL528|Ki Park Selayang
+S|SL278|Majlis Peperiksaan Msia
+S||Pejabat Tanah Daerah Gombak
+S|SL515|Surau Firdaus Taman Bidara
+S|SL85|SK Taman Selayang (Opp)
+S|SL87|Masjid Al-Amaniah
+S|SL465|Komersial Sri Gombak
+S||Pintu Utama UIA
+S|SL234|Hentian Greenwood
+S||Banjaria Court
+S||Giant Batu Caves
+S|SL494|Plaza UMNO Batu Caves
+S|SL483|Dataran Selayang (Opp)
+S|SL443|SMK Seri Selayang
+S|SL32|SMK Taman Selayang
+S|SL18|Pangsapuri Merak
+S|SL281|Majlis Peperiksaan Msia
+S|SL525|Ki Park Selayang
+S|SL526|Puncak Templer
+S|SL273|Apt Dahlia Blok A
+S|SL276|Apt Dahlia Blok B
+S|SL277|MPS
+S||Selayang Segar 1
+S||Spg Jln Mutiara 5/7
+S||Kg Selayang Mutiara 4
+S|PJ429|IPD PJ
+S|PJ430|Seksyen 8 (Selatan)
+S|PJ464|Balai Bomba Jln Penchala (Opp)
+S|PJ465|Seksyen 51 (Utara)
+S|PJ466|Seksyen 4
+S|PJ468|Pasar PJ Old Town
+S|PJ126|Hab Bas Seri Manja
+S|PJ768|Spg Sri Manja 5
+S|PJ769|Surau Al-Islah (Opp)
+S|PJ129|Pangsapuri Permai (Opp)
+S|PJ416|Pasar PJ Old Town (Opp)
+S|PJ751|PJ Old Town Seksyen 2
+S|PJ417|Seksyen 51 (Selatan)
+S|PJ420|Kompleks Wan Kien
+S|PJ436|LRT Asia Jaya
+S|PJ267|Plaza 33
+S|PJ268|PJ Midtown
+S|PJ269|Nissan Service PJ
+S|PJ239|Pusat Asasi UIA
+S||Perumahan Seksyen 17/26
+S||Perumahan Seksyen 17/21I
+S||The Hub SS2
+S||Pangsapuri Damansara Bistari
+S||Komersial Seksyen 17/45
+S|PJ254|Condominium Ehsan Ria
+S|PJ216|Flat Seksyen 17 (Barat)
+S|PJ217|SK Sri Damai (Selatan)
+S|PJ219|Apartment Happy Mansion
+S|PJ220|Apartment Happy
+S|PJ707|Seventeen Mall
+S|PJ232|Apartment Happy (Opp)
+S|PJ233|Shell Seksyen 17 (Opp)
+S|PJ236|Perumahan Seksyen 16
+S|PJ275|Sin Chew Media
+S|PJ276|Dutch Lady Industries
+S|SJ63|LRT Subang Jaya
+S|SJ60|AEON Big Subang Jaya
+S|SJ637|Casa Tiara Suite
+S|SJ64|Subang Jaya Medical Centre
+S|SJ2|Sime Darby Health Care
+S|PJ561|Sunway Pyramid (Opp)
+S|PJ164|Arena Selera Lindungan
+S|PJ165|Komersial Lindungan
+S|PJ167|Kampung Lindungan
+S|PJ168|Petronas Desa Mentari (Opp)
+S|PJ169|Taman Desaria
+S|PJ170|Menara Ann Joo (Opp)
+S|KL2155|Seksyen 18 (Timur)
+S|KL2154|Seksyen 18
+S|PJ736|Taman Petaling Utama
+S|PJ153|Menara Ann Joo
+S|PJ157|Taman Desaria (Barat)
+S|PJ358|Kontena Nasional
+S|SJ48|Wisma Consplant
+S|SJ29|USJ 9 (Selatan)
+S|SJ30|Arcadia Apartment (Opp)
+S|SJ33|SMK USJ 12
+S|SJ34|USJ 11 (USJ 4/9)
+S|SJ40|USJ 5 (Utara)
+S|SJ41|Perumahan USJ 3
+S|SJ45|Pangsapuri SS19
+S|SJ51|Balai Bomba SS17 (Selatan)
+S|SJ52|LRT SS15
+S|SJ698|First Subang
+S|SJ59|Subang Parade
+S|SJ697|Inti Subang Jaya (Opp)
+S|SJ53|LRT SS15
+S|SJ592|Balai Bomba SS17 (Opp)
+S|SJ17|SS18
+S|SJ18|USJ 2
+S|SJ20|USJ 5 (Selatan)
+S|SJ25|USJ 11 Park
+S|SJ26|SMK USJ 12 (Opp)
+S|SJ27|Arcadia Apartment
+S|AJ17|Loji IWK
+S|AJ18|Flat UTM
+S|AJ20|GSK
+S|AJ21|Sapura
+S|AJ22|S.E.H
+S|AJ23|Texas Instruments
+S|AJ24|Flat Keramat
+S|AJ25|Flat Taman Keramat
+S|AJ26|Taman Keramat (Timur)
+S|AJ27|Taman Keramat (Utara)
+S|AJ28|Datum Jelatek (Barat)
+S|KL203|SK Datok Keramat 1
+S|KL204|Kg Datuk Keramat
+S|KL1645|Gurney Height (Blok A)
+S|KL205|Markas Logistik Tentera Darat
+S|KL1641|Kompleks Sukan Kementerian
+S|KL2254|Mindef Square (Opp)
+S|KL206|UTM KL
+S|KL207|UTM KL (Selatan)
+S|KL208|Semarak Residence
+S|KL209|SK Jln Gurney
+S|KL210|Menara Celcom
+S|KL211|Proton Edar
+S|KL212|UTM (Selatan)
+S|KL213|Pulapol
+S|KL230|JPAM
+S|KL231|Mindef Square
+S|KL232|Markas Logistik Tentera
+S|KL233|Gurney Height Blok A
+S|KL234|Gurney Height Blok C (Opp)
+S|KL235|Kg Datuk Keramat
+S|AJ1|Taman Keramat (Barat)
+S|AJ450|Taman Keramat (Utara)
+S|AJ451|Flat Taman Keramat
+S|AJ2|Flat Keramat (Opp)
+S|AJ3|Petronas AU2 Tmn Keramat
+S|AJ4|S.E.H (Opp)
+S|AJ5|Medan Selera Desa Keramat
+S|AJ6|GSK (Opp)
 S||Rumah No 18
 S|PJ209|Perumahan SS 3
 S|PJ325|Kedai Hardware
@@ -6013,162 +6009,161 @@ B|MPS4|b|0|M3ecccJMcccIMcccccc3Lcc4LcRDccQDcccccRLcULccccZCPbHNbcc-Kccca1NccSMcJ
 B|PAVILION BUKIT JALIL (PAVBJ)|b|0|44ecb
 B|AJ2A|b|0|UKecSuccccccccccccccccTv
 B|SA08|b|0|-5ecccccccccccccccccccccccccccficcccccccNc
-B|T851|b|0|O8eccbb
-B|MPS1|b|0|U8eccccXe0eccccccHQcec-Pc3eZCk6BciGfcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc9ic9DccQDZLccGVc5Uc0QcOecccccVjRLc-UcccTf
-B|651|b|0|-HfcccccccL7bO7bccccccccccJ8bcQ7bcL7b-7bcccXk0kTb
-B|652|b|0|44e2kccccccccccccc76b-6b76bc86bcccccccccccccccccccccccccccccccXn
-B|MPS2A|b|0|SMfccccccccccccccccccccccccccccccccccLbbQbcXb0bJccccccc6bRc
-B|420|b|0|6Of_Hbjc37c67ccMIbccccLJbOJbccccccccc13e43eccccccccccccccccccccccccccccccc3Lbe2LbcccccccRLbcccc2Hb
-B|421|b|0|QSfccccccccccccccccccccc5dcccgcceccecccccc0cccccccccccccccccLvOvcVc
-B|581|b|0|Gl8Jfccccccccccccccc5Kf
-B|T303|b|0|8VfccccTdcUdccccccJccKccccccHb
-B|253|b|0|GXfcccccccccccccccccccccTcWccccccccccccccccccccccc3c
-B|P105|b|0|83dmcccccccccc-6bcccccccccc_Yccc-YcccccccHbcc18bccccccccM9bH9b
-B|P108|b|0|-_ccc-0ccccccccHbc_Yccc-Ycdc_Yccc-YcGbccccccZZccRc
-B|P102|b|0|-1fcccccccccccccccVcc_Yccc-YcUcccccNb
-B|P101|b|0|O3fc91cccc2vccccccccM9bH9bccS_bcccccX_becccccccccc8-bRdc_Yccc-Ycdc6c
-B|254|b|0|63fcccccccccccccccccccccccccccccc7b
-B|T754|b|0|45fccccccccccccccccccccccccccc1b
-B|T571|b|0|W7fcccccccccccc17eI2c2dGIccXLc2Kc
-B|303|b|0|U8fccccccccccccccccXmcHb0nccccccccccccccccccccccccccccccccccccJMbccJvM7bH7bK7bccccccc7d
-B|AJ01|b|0|SGgcccccccccccccccccccc
-B|AJ01|b|1|0Hgccccccccccccccccccccccc1c
-B|AJ03|b|0|KJgH8bcI8bNxcHHeccM4eLAOAcJ4eM4ec95ec-5ecc
-B|AJ03|b|1|2JgccP4ecQ4eccc_9bccc89bcV9bcW9bcLb
-B|T223|b|0|SKgccccccc_scGtcNtcOtccccB
-B|T350|b|0|KJgMcccccccN6eQ6ecNcQccccccccccccccRHcUHc78ecW7c4MbcRLbccK8b
-B|T351|b|0|KJg_7b2Hb_Hb2-b_-bc37c67ccMIbcccOAcJ4ecK7c_6cQ6ecP6ecO7eccV9eY9eJdccc_9bc2LbcccccccRLbccK8b
-B|822|b|0|INgcccccccccccccccccccccccTb
-B|302|b|0|YOg9pcc8pccccccHlccGlccccccc1qc2p
-B|T601|b|0|85d2Vcccc_VccGWccccc7Wc-Wccccccc
-B|T601|b|1|WQgcccccccccccccccccccccccHYc
-B|T603|b|0|QQgccYbcccccc7bcccccccWbLcOcLc
-B|T640|b|0|YNeGLccccccccccccccccccccccccccccccccccHcKcJNc
-B|T604|b|0|4Ugccccccccccccccccccccccccccccccc
-B|T604|b|1|2WgccccccccccPbSbccccccccccccccVd
-B|650|b|0|QYgcccccccc7Tbccccc__b0TdcccccccccccccZTdY-bcccc8Ubccccc3b
-B|T581|b|0|KRdc-OdcccccccccccccccccJQd
-B|T600|b|0|YVgGcc0dccccccccccccXgcc
-B|T200|b|0|M_ec62bccccccccccX3bc
-B|T202|b|0|42gcccccccccP3bcQ3bcccccccccccccccccL6bcM6bcccccccccccccH6bK6bcc3c
-B|T251|b|0|Y5gcccccccccccccccccHb
-B|T715|b|0|26gccccccccccccccccccc
-B|T715|b|1|87gccccccccccccccc
-B|T302|b|0|88gccHGbccccccccXmF4p
-B|T302|b|1|0_fccJMbcccGMbH7bK7bMDch
-B|T300|b|0|M9gcccccccccccccccNUb4pYEcccccccccccccccc_b
-B|BTG1|b|0|SXe8TcccccccccccccccccccccccccccccccccccccccccccccZWc
-B|PJ06|b|0|8RecR4cFWVfccJVfceGVfcccc_0ecG1eccJSeMSeccc1Re4ReccccccccHXfKXfc1XfSbY4c
-B|641|b|0|2JhccccccccccccccccVwYwccccNIcccccIIcccccccccccccccccccccZc
-B|T304|b|0|M9gcKjcLPbcccXmF4pccJMbccc2SccNj0bcccc_b
-B|541|b|0|YPdcc-8d58d88dcc58dc68d18dcc08dccccccccccc5scccccTPdccccc27dFcX6dY7dccP-d
-B|300|b|0|-NhccN_b_Hb2-bcccUIbccccccccccJJdLbc44bcccXmcHb0ncccccccccccccccccccccccccccccWPbTPbccccccJMbccccGVccccXIbcccRHcUHc78ecU7cc6Mb88bcNb
-B|602|b|0|4QgccccccKEccccHAccGcc-xccZWdcc-WccOcLcOcLcccYbcXbcccc
-B|T450|b|0|4PhccccccccccccccccccccccccccccXXfcYXfccRZfUZfX0fc5bI5c74ccK2fcc_1fWbEccWZfcccccccccccccccXcccWcccccccc1d
-B|640|b|0|WThccccccccccccTjccLIccWRc7Pcccccccc8Ubccccc3b
-B|640|b|1|QYgecccccc7TbcccccccVcccIIcc9xccccccc4Gb1Gbccc0F
-B|750|b|0|M7fcccIZb_Yb1b40bccccccccccccXNd0NdVMdYMdccccccc3Ob6Ob_Bccc8B
-B|750|b|1|-VhcXDcccVlcc6Obcccccc7JbKc6HbcccccccccccccX3bcccccQ3bcccccccccccccccccccccV3b
-B|771|b|0|4YhccccccccccccccccccccNqgccccccQbcccOoLoccccGoccccccccccccccccRc
-B|173|b|0|M1hccccccccccccP4ccceecc83ccccccccccccccccccccccR-eU-eccc9-bcc8-bcccccccV5b
-B|173|b|1|Y-fcccS5bccccccccccc9_eGGfcccccNcQcccccccccccccccc55cccegU5c1e4eccccccccc1f
-B|171|b|0|-6hcccccccccccccccccccccccccccccVgccccQgcccccccccccccccJLccc8-bccIg_fccccV5b
-B|171|b|1|Y-fcccS5bccccccccOfcccccccccccccHfcccc8ecccccccccccccccccccccccccRf
-B|200|b|0|Q_eccccccccccY4bcccccYNbcccccccccccc5Occcc2OccZjccIg_fkcecc1_bcccSOcPOcccOOcccccccccccc_Qbcccc94bcccccccQJdNJdccK3bcccccecct32b
-B|202|b|0|-6hcccccccccccccccccecc_9ccM6becc0Nbcccccccccccc5Occcc2OccZjcccccccV5b
-B|202|b|1|Y-fcccS5bccccc1_bccccccOOcccccccccccc_QbccccP3bcI_ccccccccccccccccccccRf
-B|220|b|0|MIiXGcccWGcTGccc1qcccccc2WccTWcWWcccccccccccccccccccccT6bccccKUbcccccccV5b
-B|220|b|1|Y-fcccS5bccccZ_b8pcccc86bccccccccccccccccccccPYccKsc9rccccccGoceWJcc9c
-B|222|b|0|MIiGdcccccHKcccecWGcTGcccVoKYcccc_Xc3c60cc30ccMqYKcccczCcZKcUJcc9c
-B|250|b|0|2Licscccccccccccc5Uccccc2OccZjccIg_fccccV5b
-B|250|b|1|Y-fcccS5bccccc1_bcccccccc8TccccccccccccH0c3c82cccccccXc
-B|251|b|0|QOiZ2c22cccc9TbdcIUbcTUbccSUbPUbSUbccccccccccXcccc5Uccccc2OccOi3WccccSOcPOccccc8TceQccccccc9VbccccccczcccMWbccccV4cccGtcSJc
-B|T201|b|0|-6hcccccccccccccecceccIocNRdc
-B|T201|b|1|M_ecMRdRlccccccecccccccceccRf
-B|T250|b|0|2Licuccc-dcccccTdcUdcccTdcccH0c3c82cccccccXc
-B|783|b|0|KRi9HeGIecccccc5Lbcccccccc6iYCccccx
-B|T222|b|0|SGgccckcGRc9Qcccccc7nKYccSgccTYbccMWbNWbchcYYbcJ7cc6qcccccGQc9PccccccccYPccRPc1c
-B|T774|b|0|WSicccccccccccccccccccccccTb
-B|T776|b|0|GUicccccccccc3BcccccccSbGA9zcccccc0zccccF
-B|T782|b|0|IJcGSgccccccccccccf_RgOSgccccccccPTg
-B|T786|b|0|UWi1Oe4OecccRSiTbWbSSicccccNSiYJecccRLe-Ti7Ti-TiXOeccWOeTOe0Nd7JbKc4Hc
-B|T787|b|0|UWi1OeccHJeWSiccccccccccccccRPe0Nd7JbKc4Hc
-B|T788|b|0|OYic
-B|T788|b|1|QYicd
-B|T790|b|0|UYi5MeccJNeWJecXJe8TiLQe4OeNSiYJecccRLe-Ti7Ti-TiSbh
-B|T790|b|1|QYi_HbQIbccccHbcc_Pecc0eOMecr
-B|P104|b|0|U3fccW7cT7cW7cccH7eccccc66ec17ecM9bH9bcW7ejccgcnqcc_7ch
-B|201|b|0|4ZicccccccccccccH1dcccccccY4bcccccYNbccccccc6tcccc1xcccYxcXxc5Kf8KfceQx7tcZjccIg_fkccccccccUCJ8cM8ccLxOxLxccccc-wccc5tcccccc_Qbcccc94bccccccc42dcccccccccccc
-B|170|b|0|-6hccccMBcccPBSBRAIoSmcccHcc1xcccYxcXxc5Kf8KfceQx7tcZjccIg_fkccccccccUCJ8cM8ccLxOxLxccccc-wcYbcccHycEQwcccTwcccRf
-B|KJ04|b|0|WTePLcc-Ugccccccccccccccccccccccccccccccc7Nh-NhcTNhWNh7OhG_c_OcINc
-B|753|b|0|45fecccQ3bcccc4NbccccccccccccccccccccccccccccccccccccccRGccccccc
-B|753|b|1|47gcccccc0_bcficcccBEcccVbYbccLccccIccccccc7c-ccccccccHRbccccV3bcccIZb_Yb1b
-B|T605|b|0|Y9icccccccccccccc9OcGPc9Occcc6OcPPccQPccJb
-B|T762|b|0|4-i_Kd40bQWbcccccccccccccccccccccccbeccJVbMVbccNLdIZbX0b6Md9b
-B|T721|b|0|4GjcccccccccccccccccccccccccNbQbcc3b
-B|751|b|0|YIjcccccccccccR0bcccccVNdKbYMdccccccc3Ob6Ob_BcccOVc
-B|751|b|1|QJjPZbXDcc6Wc3WcVlcc6Obcccccc7JbKc6HbecccccWYbcccccccccccccccccc_b
-B|770|b|0|4YhccccccccSXbcccccc_Gcce8GccccH2bVNdKbYMdZBcccccOXc
-B|770|b|1|QLjP1bXDcc6Wc3WccccYDc7JbKc6Hbe9k2_bZ_bc0_bccXxccccSxcHXbcGA9zccccccRc
-B|PJ01|b|0|4LjccccccVHccVwccc63ccc35c65c55cKc_MccccHJeYJecccRLec-TiSb8tcc_5c65c55cKc-3cH_e
-B|PJ01|b|1|YNeGLc65ckccc75cccMyccWHcccccTb
-B|T779|b|0|ONjccccccccccccccccccccNb
-B|T764|b|0|YOjcccccccccccccccccccLb
-B|752|b|0|6PjcccccccccccccccZWecccWWeccccH6bcccccX3b
-B|752|b|1|45f40bcccccQ8bcccccVVecccSVecccccccccccRc
-B|T756|b|0|45f40bcccccQ8bKbHbKbcNicccccc-hcccccccTXeicc
-B|T756|b|1|67ecIXeccccccccccccccNlccccIlcc_cId_cH6bcccccX3b
-B|754|b|0|KUjc3Gb6GbccccccccccccccccccccccccccVIb4Gb
-B|821|b|0|-Vjccccccc1Gccc3Ob6Ob_BcW8ccccZGcXDcccVlcc6ObcYGcccccccJb
-B|T780|b|0|KRiuSLbcccccNWjceKWjcHWjKWjcccccJMbcx
-B|T781|b|0|KRi8Mbcccccccccc9Mbcccx
-B|SA02|b|0|45fccYbIZbQWbc6tccccc7ec3Gb0Lb3Lb6Lb3l6lc9kBc6lcccccccRMb4Gbc3GbSMbccccc1tJVbX3b
-B|SA05|b|0|STi4Gbc3Gb0Lb3Lb-Gbc8fcccc9fcccc4fccccccccc1fccccWfccccXfcOdJMbKHbc5Gb
-B|SA07|b|0|OZj9kBc6lccGcccc3kcc2kccc9hGi9h3cc2kccc1ccc0cXcpc
-B|T789|b|0|OYi5Ib8McccHZjKZjcLKbOKbcccccc9fFGhcc9Kb
-B|T224|b|0|IJiQbcc4YbcX5d05dccccccccccccccc16d46dR1bc
-B|T791|b|0|U4j7OccIHc6hccc9hc-h_bcccc_gc4iZicccLGcOOc
-B|600|b|0|85dBSWdcUVcTPdcUPdcccc1Odcc0OdccccccZ0cNIccWRc7Pcccccccc8Ubccccc0Ld
-B|600|b|1|25jPNdccccccc7TbcccccccVccc42ecccccRPdecOPdccc3OdcIy2WcVGg
-B|T719|b|0|U6jccccNzccMzcccccccccccccccccccccccc5b
-B|T725|b|0|Q8jcccccccccccccccccccccccccccc3b
-B|T765|b|0|K-jc5Gb8Gbccd5GbcHRbc-RccccccNHb5RbccGTc9Sccccccc0Scx
-B|190|b|0|--jccccccccccccccccccJNhU-eccc9-bcc8-bccecMOccccc
-B|190|b|1|SGkcNOccccccccccc9_e0NhccccHbKbccccccccc_6jcW4j
-B|T850|b|0|INgS6dccc55d85dcX7j07j56jlO7jJ7jM7jH7jK7jZ8j0IgcVIgcU8jcZ5dTb
-B|T406B|b|0|MIkT1jW1jcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccNf
-B|T406|b|0|MIkT1jW1jccccccccccccccccccccccccccccccccccccGdcccccccccbecjmcccccTdccccccccccccccccccccOcLcccccccccccccccccNf
-B|T301|b|0|U8fcMSeccccc1IeccKIbcccQGdcccccHSeccXmF4p
-B|T301|b|1|0_fccJMbcvUWfcccccc7Gdc8GdccccccccHQe7d
-B|T512B|b|0|-_ccUQhccT1eW1ecZ0eccccccccM0e50ec60ecJ1eM1ec3OhcRc
-B|T400B|b|0|GSbI_iccccccccccccccc93jG4jcccccccccVbccUb1Gj
-B|KJ03|b|0|4SkccccccccdgcccccccccccccxAFcGbcccccc7b
-B|T753|b|0|45f40bQWb8VbcccccHVbcIVbcccccH0ecc1b
-B|T722|b|0|Q8jccccc6sccccccccccccccccccccccccccccccZuSb3b
-B|T728|b|0|SXkcccX3b03bcccccccccccccccccH2bK2bcccccccccccccccccc12bM0b
-B|T729|b|0|YXkX3b03bcccKcccLccMccccccccccccccccccc1bccccWbcccZb12bM0bccc
-B|P106|b|0|QZic76eI9gcccccN1hQ1hcccN1hccccccccccc-Ycdc6c--eccccc70hU0hcoc90hG1hccccc1Jc
-B|P103|b|0|I3kcccccccccccccc3bc70hccc-Ycdc6c--ecWbcccccccccccccVb
-B|400|b|0|04kcccccccccccccccccccccccTTkWTkJUjcKUjcccccc5PhM5bc0WfcTWfccccccKWfccJWfcccGWfccccNZdQZd5Ok8Okc7Xkc8XkccccccccccccccZdcccccccOdNRkQRkLRkORk7d
-B|450|b|0|WTePLcc3xccNccKUjHNjG5cKUgccccccccccccccccPwccOwcJXkWTkJUjcKUjccccccOd_Zfec8ZfJdc
-B|450|b|1|66kcJWfccccc94e-OkccNZdQZd5Ok8Okc7XkcS0kLXkW1jc2Bccccccc12j42jZ2j22jccccccVPjYPjcccXWjc4Gd_OcINc
-B|180|b|0|O_kNNicMNicHIdcc0xXxc5Kf8KfceJLccc8-bcKg_fcccc2Id0e
-B|180|b|1|S_kVeVAcNOcecccccOfccOxLxcccMHdTNicMNi
-B|151|b|0|6Yc2SiNNgGfcccccGIgcccccc9Odcccc4Od1Od4OdJNiU-e4OdZOdc9-bcc8-bccIg_fcccc2Id0e
-B|151|b|1|S_kAZHfcccS5bceccccccc9_ecGGfcccccINdccccccccc9_fccccccLjccRLc
-B|580|b|0|8Glcccccccccccccc15h45hccccccTXhM5bc0WfcTWfccccccKWfccJWfcccGWfQhcXWh0WhVWhYWhccccL6hO6hJ6hM6hJ6hccI6hccccNc
-B|590|b|0|MJlc57jc67jc7ZkcccSpcK7c35ccI2c2dGIccXLc2Kc-NfXVh0Vhcccccc97he45hgc8bcVZhcceM5bc8ZfJdccJWfcccGWfKjXYhcYYhcTYh0WhVWh2Wh2bcLWhOWhc_VhIWhcHPf-Nf5ThUeYQhVQhcZdKUhccP0kS0kccZ-jc0-jcccccccccccccccc7c
-B|851|b|0|S_kVeOl3Lb6LbcccccV-kY-kcccV-kY-kR-kU-kccccJVdc2Id0e
-B|780|b|0|MNlccccccccccccccVKkYKkcccccccccc12j42jPKkSKkLKkcYNd5Ne2JeWeOMec-1cccc_2ccmJJbcccce3Ob6Ob_BcccK1e
-B|780|b|1|MPlL5dXD62e32eccVlcc6Obcce1Ndccc0Nd7JbKc_McccWHhccc79gcc69g98ghO9gccc79gR4cQ2jccccccccccNdcccIdNGj-8i
-B|772|b|0|YQlccccc7Sk-SkccccccZ-i2-iPXkcQXkLXkOXkcHXkcIXkcZ8dccVNdKbYMdccccce3Ob6Ob_Bccc23e
-B|772|b|1|4Rl37dXD62e32eccVlcc6Obccecc3Hb6HbeccI7dcNXkccMXkcHXkcIXk5Gjc6GjccccccXVk0Vk9bcc8bcJc
-B|782|b|0|GTgc2_eccccccccc10bcTicc1Gce3Ob6Ob_BcURe
-B|782|b|1|S_kRVdXD62e32eccVlcc6ObcYGc6hc60bcccccccccccNNccONcJHf
-B|T580|b|0|44e2kcc0QgcHOgccGOgcX1g01gc3Qgc4Qgccc7QgKc6Ogccccc_7h-YbKPgcccccccccccJ3g
-B|PJ04|b|0e|8OecQbcccWLhcTLhcccccccILh_Khcccccc2KhZKheccJNeYRlHOhcYdcZbPb
-B|300|b|0e|6Of_Hb2-b4Qf1QfccUIbccccccccccJJdLbc44bcccXmcHb0ncccccccccccccccccccccccccccccWPbTPbccccccJMbccccGVccccXIbcccRHcUHc78ecU7cc4Mbc88bPGc
-B|KJ04|b|0e|WTePLcc-Ugccccc64cccccX4cccccccccccG4cchklP_jIOh7Nh-NhcTNhWNh7OhG_c_OcINc
-B|T721|b|0e|4GjcccccccccccccccccccccccccNbQbcc3b
-B|T765|b|0e|K-jc5Gb8Gbccd5GbcHRbc-RccccccHTcccGTc9Sccc6-d3-dccc0Scx
-B|T850|b|0e|INgS6dccc55d85dcX7jsM7jH7jK7jZ8j0IgcG6dcZ5dTb
+B|651|b|0|O8ecccccccV1bY1bccccccccccT2bc01bcV1bO2bccc7e-eTb
+B|652|b|0|44eGfcccccccccccccL1bO1bL1bcM1bccccccccccccccccccccccccccccccc7h
+B|MPS2A|b|0|2GfccccccccccccccccccccccccccccccccccLbbQbcXb0bJccccccc6bRc
+B|420|b|0|KJfPCjc37c67ccWCccccVDYDccccccccc_XeIYecccccccccccccccccccccccccccccccHGbeGGbccccccc1FccccGC
+B|421|b|0|0Mfccccccccccccccccccccc5dcccgcceccecccccc0cccccccccccccccccVpYpcVc
+B|581|b|0|GlM-ecccccccccccccccJ_e
+B|T303|b|0|MQfccccTdcUdccccccJccKccccccHb
+B|253|b|0|QRfcccccccccccccccccccccTcWccccccccccccccccccccccc3c
+B|P105|b|0|83dmccccccccccO1bccccccccccPTcccOTcccccccHbcc_2bccccccccW3bR3b
+B|P108|b|0|-_cccOVccccccccHbcPTcccOTcdcPTcccOTcGbcccccc9TccRc
+B|P102|b|0|OWfcccccccccccccccVccPTcccOTcUcccccNb
+B|P101|b|0|YXfcNWcccc2vccccccccW3bR3bcc25bccccc75beccccccccccM5bRdcPTcccOTcdc6c
+B|254|b|0|KYfcccccccccccccccccccccccccccccc7b
+B|T754|b|0|I0fccccccccccccccccccccccccccc1b
+B|T571|b|0|61fcccccccccccc_1eI2c2dQ8bc7_bG_b
+B|303|b|0|42fccccccccccccccccXmcHb0nccccccccccccccccccccccccccccccccccccTGbccJvW1bR1bU1bccccccc7d
+B|AJ01|b|0|26fcccccccccccccccccccc
+B|AJ01|b|1|-7fccccccccccccccccccccccc1c
+B|AJ03|b|0|U9fR2bcS2bNxcR7dccWYeLAOAcTYeWYecN0ecO0ecc
+B|AJ03|b|1|G-fccZYec0YecccP4bcccM4bc53bc63bcLb
+B|T223|b|0|2-fccccccc_scGtcNtcOtccccB
+B|T350|b|0|U9fMcccccccX0e00ecNcQcccccccccccccc17b47bL3ecW7cIHbc1FccU2b
+B|T351|b|0|U9fP2bGCPCG5bP5bc37c67ccWCcccOAcTYecK7c_6c00ecZ0ecY1ecc53e83eJdcccP4bcGGbccccccc1FccU2b
+B|822|b|0|SHgcccccccccccccccccccccccTb
+B|302|b|0|8Ig9pcc8pccccccHlccGlccccccc1qc2p
+B|T601|b|0|85dGQccccPQccQQcccccLRcORccccccc
+B|T601|b|1|6KgcccccccccccccccccccccccRSc
+B|T603|b|0|0KgccYbcccccc7bcccccccWbLcOcLc
+B|T604|b|0|8Mgccccccccccccccccccccccccccccccc
+B|T604|b|1|6OgccccccccccPbSbccccccccccccccVd
+B|650|b|0|UQgcccccccc1RbcccccP6b4Ldccccccccccccc3Ld84bcccc2Sbccccc3b
+B|T581|b|0|KRdcIHdcccccccccccccccccNId
+B|T600|b|0|2NgGcc0dccccccccccccXgcc
+B|T202|b|0|MUgcccccccccccccccccccccccccccccccccccccccccccccccccHd
+B|T251|b|0|QXgcccccccccccccccccHb
+B|T715|b|0|UYgccccccccccccccccccc
+B|T715|b|1|0Zgccccccccccccccc
+B|T302|b|0|00gccVDccccccccXmF4p
+B|T302|b|1|-5fccTGbcccQGbR1bU1b0Ach
+B|T300|b|0|-0gccccccccccccccc1Rb4pGCcccccccccccccccc_b
+B|BTG1|b|0|SXe0LcccccccccccccccccccccccccccccccccccccccccccccROc
+B|PJ06|b|0|8RecR4cFONfcc7Mfce4Mfcccc3Sec4Secc7Je-JecccTJeWJecccccccc5Of8OfcTPfSbY4c
+B|T304|b|0|-0gcUgc9JbcccXmF4pccTGbccc4HccXg0bcccc_b
+B|541|b|0|YPdccGYd7Xd-Xdcc7Xdc8Xd3Xdcc2Xdccccccccccc3pcccccXHdccccc4WdFcZVd0WdccRZd
+B|300|b|0|G9gcc_5bPCG5bcccMDccccccccccL4cLbcIZbcccXmcHb0ncccccccccccccccccccccccccccccOKbLKbccccccTGbccccIKccccPDccc17b47bL3ecU7ccKHb03bcNb
+B|602|b|0|ILgcccccc8ycccc_wccGcc8ucc1LdccORccOcLcOcLcccYbcXbcccc
+B|T450|b|0|6-gccccccccccccccccccccccccccccZMfc0MfccTOfWOfZPfc5bI5c74ccMRfccHRfWbEccYOfcccccccccccccccXcccWcccccccc1d
+B|640|b|0|YIhcccccccccccccccTMccUMc5Kcccccccc2Sbccccc3b
+B|640|b|1|UQgecccccc1RbcccccccVcccQMccccccccccccccc9b
+B|750|b|0|W1fccc8Ub5Ub1bYWbcccccccccccc19c49cZ8c28ccccccccXKb0Kb_zccc8z
+B|750|b|1|IMhcXBcccPjcc0KbccccccccccccccccccccccVZbcccccOZbcccccccccccccccccccccTZb
+B|173|b|0|GPhcccccccccccccccccccccccccccccccccccccccccZYe2Yeccc74bcc64bcccccccTZb
+B|173|b|1|84fcccQZbcccccccccccL0eO0ecccccNcQccccccccccccccccccccccTfWfcccccccccTg
+B|171|b|0|WVhccccccccccccccccccccccccccccc5gcccc0gcccccccccccccccR_bcc64bccSgPgccccTZb
+B|171|b|1|84fcccQZbccccccccYfcccccccccccccRfccccMfcccccccccccccccccccccccccRf
+B|202|b|0|WVhcccccccccccccccccecc3GbcceccWKbccccccccccccHJcccc-Icc9jcccccccTZb
+B|202|b|1|84fcccQZbcccccZ5bccccccUIccccccccccccHObcccccc6KbcccccccccccccccccccRf
+B|222|b|0|02hccccccN7bccecG7b96bccVoSPccccNPc3cIScc_RccMq67bcccBEc77b-7bcPb
+B|250|b|0|O3hcwccccccccccccLMccccc-Icc9jccSgPgccccTZb
+B|250|b|1|84fcccQZbcccccZ5bccccccccOLccccccccccccTRc3cOUccccccc1c
+B|251|b|0|G6h_TcIUcccc7NbdcGObcRObccQObNObQObccccccccccXccccLMccccc-IccSfJOccccGOc9NcccccOLceSccccccc9PbccccccczcccMQbcccc9VcccGtc46b
+B|T250|b|0|O3hcyccc6dcccccPdcQdcccPdcccTRc3cOUccccccc1c
+B|783|b|0|28hVZdYZdcccccccccccccccVyYyccccPb
+B|T222|b|0|26fccckc6Ic3Icccccc7nSPcc-gcc5SbccMQbNQbchc-Sbc9Ycc6qccccc6Hc3HccccccccSHccLHc1c
+B|T774|b|0|0-hcccccccccccccccccccccccTb
+B|T776|b|0|KGicccccccccccccccccccccccccccccccc_b
+B|T782|b|0|IJcK_fccccccccccccfJ_fS_fccccccccTGg
+B|T788|b|0|YJic
+B|T788|b|1|0Jicd
+B|T790|b|0|4JiJ4dccJNeWJecXJeM_hV7dY7dH_hYJecccRLe4Gi1Gi4Gicn
+B|T790|b|1|0JiLD2DcccccccZ8dcc0e-3dcD
+B|P104|b|0|4Xfcc8Yc5Yc8Yccc3SecccccWSecRTecW3bR3bcMTejccgcnqccRZch
+B|201|b|0|ULicccccccccccccccccccccX2bcccccUKbcccccccUrccccPvcccMvcLvcR5eU5ece-uVrc9jccSgPgkccccccccSA_ZcI0cc5u8u5ucccccYucccVrccccccHObccccG5bcccccccccccccccccccc
+B|170|b|0|WVhccccQzcccTzWzVyYyccccZccPvcccMvcLvcR5eU5ece-uVrc9jccSgPgkccccccccSA_ZcI0cc5u8u5ucccccYucKccccNwcEUucccXucccRf
+B|KJ04|b|0|WTePLcc2HgcccccccccccccccccccccccccccccccZ6g26gcL6gO6gZ7gG_c_OcINc
+B|753|b|0|I0fecccOZbccccOKbccccccccccccccccccccccccccccccccccccccR7bcccccc
+B|753|b|1|WZgcccccc06bcficcccBEcccVbYbccLccccIccccccc7c-ccccccccXNbccccTZbccc8Ub5Ub1b
+B|T605|b|0|QWiccccccccccccccXJc0JcXJccccUJc9Jcc-JccJb
+B|T762|b|0|WXiT9cYWb-SbcccccccccccccccccccccccbeccZRb2Rbcc19c8UbRWbO_c9b
+B|T721|b|0|WZicccccccccccccccccccccccccNbQbcc3b
+B|751|b|0|Q1iccccccccccc_WbcccccZ9cKb28ccccccccXKb0Kb_zccc8Pc
+B|751|b|1|I2i9VbXBccURcRRcPjcc0KbcccccccccecccccGVbcccccccccccccccccc_b
+B|770|b|0|S3icZwccccccQwccccccccccccc_YbZ9cKb28cZzcccccMSc
+B|770|b|1|S4iNYbXBccURcRRccccYBcccceYXbcPBcQBccXyccccSyccXxccccccccYv
+B|PJ01|b|0|-4icccccccccccccccNZbQZbPZbc_-ccccHJeYJecccRLec4Gic-vccVZbQZbPZbcWZbZYe
+B|PJ01|b|1|YNeI_cQZbkccccccccccccccLc
+B|T779|b|0|M7iccccccccccccccccccccNb
+B|T764|b|0|W8icccccccccccccccccccLb
+B|752|b|0|49icccccccccccccccXKecccUKecccc33bcccccVZb
+B|752|b|1|I0fYWbcccccK6bcccccTJecccQJecccccccccccRc
+B|T756|b|0|I0fYWbcccccK6bKbHbKbcTjccccccKjcccccccRLeicc
+B|T756|b|1|67ecGLeccccccccccccccTmccccOmcc_cId_c33bcccccVZb
+B|754|b|0|IIjcXIb0IbccccccccccccccccccccccccccPKbYIb
+B|821|b|0|8JjcccccccV-bccXKb0Kb_zcQ4ccccT-bXBcccPjcc0KbcS-bccccccJb
+B|T780|b|0|28hMbMNbcccccLKjceIKjc_JjIKjccccc9NbcPb
+B|T781|b|0|28hOPbcccccccccc3ObcccPb
+B|SA02|b|0|I0fccYb8Ub-SbcGvccccc7ecXIbUNbXNb0Nb3l6lc9kBc6lcccccccLObYIbcXIbMObccccc7uZRbVZb
+B|SA05|b|0|W_hYIbcXIbUNbXNb4Ibc8fcccc9fcccc4fccccccccc1fccccWfccccXfcOd9Nb-IbcZIb
+B|SA07|b|0|MNj9kBc6lccGcccc3kcc2kccc9hGi9h3cc2kccc1ccc0cXcpc
+B|T789|b|0|YJi_D2Kccc_MjINjc5Mb8Mbcccccc9fFGhccXNb
+B|T224|b|0|MRjcccccTZdWZdcccccccccccccccX0d00dcTb
+B|T791|b|0|2Sj_Mcc8-bKicccNicOiPccccc_gcIj9iccc_9bSMc
+B|600|b|0|85dBULdc0UcXLdcYLdcccc5Kdcc4Kdccccccc7WecUMc5Kcccccccc2Sbccccc6Hd
+B|600|b|1|GUjVJdccccccc1RbcccccccVccc4WecccccXLdecULdccc9KdcGv-Vc50f
+B|T719|b|0|4Ujcccc5Acc4Acccccccccccccccccccccccc5b
+B|T725|b|0|0Wjcccccccccccccccccccccccccccc3b
+B|T765|b|0|UYjcRIbUIbccdRIbcXNbcGQcccccc5IbPObccIRc_Qccccccc2Qcx
+B|190|b|0|OZjccccccccccccccccccT7g2Yeccc74bcc64bccecOOccccc
+B|190|b|1|20jcPOcccccccccccL0e-7gccccHbKbcccccccccPVjc6Sj
+B|T850|b|0|SHgS0dccc5Zd8Zdc7Vj-VjJVjlYVjTVjWVjRVjUVj9Wj-8fc58fc4WjcZZdTb
+B|T406B|b|0|W2j3Pj6PjcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccNf
+B|T406|b|0|W2j3Pj6PjccccccccccccccccccccccccccccccccccccGdcccccccccbecjmcccccTdccccccccccccccccccccOcLcccccccccccccccccNf
+B|T301|b|0|42fcMMeccccc18dcc8CcccY_ccccccHMeccXmF4p
+B|T301|b|1|-5fccTGbcv4KfccccccJGdcKGdccccccccHKe7d
+B|T512B|b|0|-_cc4-gccTVeWVecZUeccccccccMUe5Uec6UecJVeMVecH9gcRc
+B|T400B|b|0|GSbSZicccccccccccccccNSjQSjcccccccccVbccUb_0i
+B|KJ03|b|0|IHkccccccccdgcccccccccccccxAFcGbcccccc7b
+B|T753|b|0|I0fYWb-SbUXbcccccZWbc0WbcccccHUecc1b
+B|T722|b|0|0Wjccccc6sccccccccccccccccccccccccccccccZuSb3b
+B|T728|b|0|2LkcccJ5bM5bcccccccccccccccccZ3b23bccccccccccccccccccN4b41b
+B|T729|b|0|8LkJ5bM5bcccKcccLccMccccccccccccccccccc1bccccWbcccZbN4b41bccc
+B|P106|b|0|GLicXSeSXgcccccXPh0PhcccXPhcccccccccccOTcdc6c-4ecccccLPh4OhcocNPhQPhcccccPMc
+B|P103|b|0|SRkcccccccccccccc3bcLPhcccOTcdc6c-4ecWbcccccccccccccVb
+B|400|b|0|-Skccccccccccccccccccccccc3Hk6HkTIjcUIjccccccJ-gWZbc0QfcTQfccccccKQfccJQfcccGQfccccVYdYYdJ9jM9jcLMkcMMkccccccccccccccZdcccccccOdX_j0_jV_jY_j7d
+B|450|b|0|WTePLcc3xccNccUIjR7iG5cUIgccccccccccccccccPwccOwcTLk6HkTIjcUIjccccccOd_Tfec8TfJdc
+B|450|b|1|KVkcJQfcccccNZeO9jccVYdYYdJ9jM9jcLMkc2OkVLk6Pjc2Bccccccc_QjIRj9QjGRjcccccc59i89iccc7Kjc4Gd_OcINc
+B|180|b|0|YZkX7hcW7hc5HdccOvLvcR5eU5eceR_bcc64bcUgPgcccc4Id0e
+B|180|b|1|2ZkVeVAcPOcecccccYfcc8u5uccc-Gd37hcW7h
+B|151|b|0|6YcGHiX7f07fccccccccccccRPdccccMPdJPdMPd57h2YeMPdHPdc74bcc64bccSgPgcccc4Id0e
+B|151|b|1|2ZkMb_7ecccQZbcecccccccL0ecO0ecccccWNdcccccccccccccccc79fccRLc
+B|580|b|0|G2kcccccccccccccc5Uh8UhccccccXMhWZbc0QfcTQfccccccKQfccJQfcccGQfKic1Lh4LhZLh2LhccccPVhSVhNVhQVhNVhccMVhccccNc
+B|590|b|0|Q4kc9Wjc-Wjc_OkcccSpcK7c35ccI2c2dQ8bc7_bG_b4If1Kh4KhccccccHXhe8Uhgc8bcZOhcceWZbc8TfJdccJQfcccGQf-j1Nhc2NhcXNh4LhZLh6Lh2bcPLhSLhcJLhMLhc7Jf4If9IhUe2_gZ_gcZdOJhccTPkWPkcc3Zjc4Zjcccccccccccccccc7c
+B|851|b|0|2ZkVeImXMb0MbcccccZZk2ZkcccZZk2ZkVZkYZkcccc_Vdc4Id0e
+B|780|b|0|Q8kccccccccccccccZ5j25jcccccccccc5Rj8RjT5jW5jP5jcYNd5Ne2JeWe-3dcS5ccccccP6cVEcccceXKb0Kb_zcccOYe
+B|780|b|1|U-kP4dXB-Ze7ZeccPjcc0Kbcce59cccc49ccc_-ccc42gcccJZgccIZgLYghWYgcccJZgR4cYRjccccccccccRdcccMdV1iIYi
+B|772|b|0|6_kcccccJIkMIkcccccc7Zi-ZiXMkcYMkTMkWMkcPMkcQMkc37dccZ9cKb28cccccceXKb0Kb_zccc60e
+B|772|b|1|GHl76dXB-Ze7ZeccPjcc0KbcceccececcI6dcVMkccUMkcPMkcQMkH2icI2icccccc5Kk8Kk9bcc8bcJc
+B|782|b|0|W6icUNcccccccccc11bc3iccV-beXKb0Kb_zc0Ne
+B|782|b|1|2ZkXTdXB-Ze7ZeccPjcc0KbcS-bKic61bccccccccccc9Occ-Oc7Oc
+B|T580|b|0|44eGfccYLgc_Igcc-Igc5Qg8Qgc1Lgc2Lgccc5LgKc4JgcccccNXhOTbIKgcccccccccccRSg
+B|T200|b|0|MLlcbJ0eO0ecccccccccccxb
+B|T201|b|0|WVhcccccccccccccecceccYy08cxb
+B|T201|b|1|MLlcbJ0eYIbcccccceccccccccccccRf
+B|200|b|0|MLlcbJ0eG1ecc7_ccccccccX2bcccccUKbccccccccccccHJcccc-Icc9jccSgPgkceccZ5bcccGOc9NcccUIccccccccccccHObccccG5bcccccccI-ccccHbcccccecccxb
+B|MPS1|b|0|WMlccccZUg2UgccccccJ0iecG0i5UgZCk6Bci07fcccccRQdccS9dP9dS9dP9dccO9dR3ec03bcccccccK-cccIbVbxbJ0eG1ecc7_cccccccc93bc24ecccN5dccM5dJ5dM5dcL5d6MdccccccZ9fc9DccQDZLcc21iV1i20iCcccccLWgRLc01iccHc
+B|T640|b|0|YNeI_cGIecccccTUccc72bcccccccecccWKeccc1VccccYVcccc5IecJ_c
+B|T786|b|0|WPl3Hh6HhcccTLlTbWbULlccccLMdH_hYJecccRLe4Gi1Gi4GiR7dccSHhPHh49ccc6Ie
+B|T787|b|0|WPl3HhccHJeSLlcccccccLMdccKMdcTmcX1g49ccc6Ie
+B|641|b|0|6QlccccJZccKZcHZcKZccccccJYcccIYcLOeccUQc7WeccccQMcc-Nec_Wccc-WcccTZcNBccccccccOUdJb
+B|771|b|0|S3icZwccccccc4Qdcccccccccc3bgJZccKZcHZcKZccuTZcNBcUVdRVdccccMVdcccccccP0cXxeccccccYv
+B|220|b|0|02h16bccG7b96bcc1qccccccQHgcHHgKHgccccccccNHcTb4Icccccccccc9QfccccIObcccccccTZb
+B|220|b|1|84fcccQZbccccX5b8pccccSRfccccccccc7Jccc6JccccccccZIgcKsc9rccccccGoceG8bcPb
+B|PJ04|b|0e|8OecQbcccOLhcLLhccccccc6Kh3KhccccccUKhRKheccJNeQRl5NhcYdcZbPb
+B|300|b|0e|KJfPCG5bMWfJWfccMDccccccccccL4cLbcIZbcccXmcHb0ncccccccccccccccccccccccccccccOKbLKbccccccTGbccccIKccccPDccc17b47bL3ecU7ccIHbc03bH7b
+B|KJ04|b|0e|WTePLcc2Hgccccc6LdccccXLdccccccccccGLdchklH_j66gZ6g26gcL6gO6gZ7gG_c_OcINc
+B|T721|b|0e|WZicccccccccccccccccccccccccNbQbcc3b
+B|T765|b|0e|UYjcRIbUIbccdRIbcXNbcGQccccccJRcccIRc_QcccQOeNOeccc2Qcx
+B|T850|b|0e|SHgS0dccc5Zd8Zdc7VjsWVjRVjUVj9Wj-8fcG0dcZZdTb
